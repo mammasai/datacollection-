@@ -3,7 +3,7 @@
 **Subject 20 — Multimodal Image-to-Structured-Data Dataset**
 Computer Vision Dataset Collection projects 2026–2027, Department of Computer Science,
 University of Echahid Hamma Lakhdar – El Oued. Supervisor: Dr. Mohammed Anouar Naoui.
-Students: **Mamma Sai**, **Zineb Benaceur**.
+Students: **Mamma Sai**, **Zineb Benaceur**,**tohfet elouiheb derouich**.
 
 DZ-I2S contains **300 original images** of charts, tables, fictional forms and diagrams written
 in Arabic, French or both, each paired with the **exact structured data it was generated from**
