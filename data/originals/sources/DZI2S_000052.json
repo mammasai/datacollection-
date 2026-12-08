@@ -1,0 +1,373 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "المادة / Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السعر القديم (دج) / Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الكمية / Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "قهوة (250غ) / Café (250 g)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "251",
+    "value": 251
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "252",
+    "value": 252
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "38",
+    "value": 38
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "سكر (كغ) / Sucre (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "626",
+    "value": 626
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "739",
+    "value": 739
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "19",
+    "value": 19
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "عدس (كغ) / Lentilles (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "597",
+    "value": 597
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "733",
+    "value": 733
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "9",
+    "value": 9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "حليب (ل) / Lait (L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "227",
+    "value": 227
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "291",
+    "value": 291
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "20",
+    "value": 20
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "693",
+    "value": 693
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "754",
+    "value": 754
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "31",
+    "value": 31
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "السعر القديم (دج) / Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "الكمية / Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "المادة / Produit",
+  "rows": [
+   {
+    "label": "قهوة (250غ) / Café (250 g)",
+    "label_ar": "قهوة (250غ)",
+    "label_fr": "Café (250 g)",
+    "value_labels": [
+     "251",
+     "252",
+     "38"
+    ],
+    "values": [
+     251,
+     252,
+     38
+    ]
+   },
+   {
+    "label": "سكر (كغ) / Sucre (kg)",
+    "label_ar": "سكر (كغ)",
+    "label_fr": "Sucre (kg)",
+    "value_labels": [
+     "626",
+     "739",
+     "19"
+    ],
+    "values": [
+     626,
+     739,
+     19
+    ]
+   },
+   {
+    "label": "عدس (كغ) / Lentilles (kg)",
+    "label_ar": "عدس (كغ)",
+    "label_fr": "Lentilles (kg)",
+    "value_labels": [
+     "597",
+     "733",
+     "9"
+    ],
+    "values": [
+     597,
+     733,
+     9
+    ]
+   },
+   {
+    "label": "حليب (ل) / Lait (L)",
+    "label_ar": "حليب (ل)",
+    "label_fr": "Lait (L)",
+    "value_labels": [
+     "227",
+     "291",
+     "20"
+    ],
+    "values": [
+     227,
+     291,
+     20
+    ]
+   },
+   {
+    "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "label_ar": "ماء معدني (1.5ل)",
+    "label_fr": "Eau minérale (1,5 L)",
+    "value_labels": [
+     "693",
+     "754",
+     "31"
+    ],
+    "values": [
+     693,
+     754,
+     31
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "مقارنة الأسعار (بيانات وهمية) / Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606130,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 291,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:3:1"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «حليب (ل)» والعمود «السعر الجديد (دج)»؟"
+  },
+  {
+   "answer": "قهوة (250غ)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «الكمية»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000052",
+ "style": {
+  "borders": "all",
+  "font_size": 15,
+  "theme": "dark_header",
+  "total_row": false,
+  "width": 960,
+  "zebra": true
+ },
+ "subtype": "simple_table"
+}

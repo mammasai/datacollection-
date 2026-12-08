@@ -1,0 +1,387 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "الشهر",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "درجة الحرارة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الدنيا (°م)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "القصوى (°م)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "المتوسط (°م)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "فيفري",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7.2",
+    "value": 7.2
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "22.1",
+    "value": 22.1
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "14.7",
+    "value": 14.7
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "مارس",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "11.9",
+    "value": 11.9
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "26.0",
+    "value": 26.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "18.9",
+    "value": 18.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "أفريل",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "17.4",
+    "value": 17.4
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "31.9",
+    "value": 31.9
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "24.6",
+    "value": 24.6
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "ماي",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "21.2",
+    "value": 21.2
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "35.1",
+    "value": 35.1
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "28.1",
+    "value": 28.1
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "جوان",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "25.0",
+    "value": 25.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "37.8",
+    "value": 37.8
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "31.4",
+    "value": 31.4
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "درجة الحرارة",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "الدنيا (°م)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "القصوى (°م)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "المتوسط (°م)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "الشهر",
+  "rows": [
+   {
+    "label": "فيفري",
+    "label_ar": "فيفري",
+    "label_fr": "février",
+    "value_labels": [
+     "7.2",
+     "22.1",
+     "14.7"
+    ],
+    "values": [
+     7.2,
+     22.1,
+     14.7
+    ]
+   },
+   {
+    "label": "مارس",
+    "label_ar": "مارس",
+    "label_fr": "mars",
+    "value_labels": [
+     "11.9",
+     "26.0",
+     "18.9"
+    ],
+    "values": [
+     11.9,
+     26.0,
+     18.9
+    ]
+   },
+   {
+    "label": "أفريل",
+    "label_ar": "أفريل",
+    "label_fr": "avril",
+    "value_labels": [
+     "17.4",
+     "31.9",
+     "24.6"
+    ],
+    "values": [
+     17.4,
+     31.9,
+     24.6
+    ]
+   },
+   {
+    "label": "ماي",
+    "label_ar": "ماي",
+    "label_fr": "mai",
+    "value_labels": [
+     "21.2",
+     "35.1",
+     "28.1"
+    ],
+    "values": [
+     21.2,
+     35.1,
+     28.1
+    ]
+   },
+   {
+    "label": "جوان",
+    "label_ar": "جوان",
+    "label_fr": "juin",
+    "value_labels": [
+     "25.0",
+     "37.8",
+     "31.4"
+    ],
+    "values": [
+     25.0,
+     37.8,
+     31.4
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "درجات الحرارة في بسكرة",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606306,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 25.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:4:0"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «جوان» والعمود «الدنيا (°م)»؟"
+  },
+  {
+   "answer": "جوان",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «المتوسط (°م)»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000228",
+ "style": {
+  "borders": "all",
+  "font_size": 14,
+  "theme": "sand",
+  "total_row": false,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

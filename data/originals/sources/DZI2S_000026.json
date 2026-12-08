@@ -1,0 +1,179 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "دفع نقدي / Paiement en espèces",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "دفع بالبطاقة / Paiement par carte",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة / Article",
+    "الكمية / Qté",
+    "سعر الوحدة (دج) / P.U. (DA)",
+    "المبلغ (دج) / Montant (DA)"
+   ],
+   "items": [
+    {
+     "amount": 1250,
+     "amount_label": "1,250.00",
+     "label": "تمر (كغ) / Dattes (kg)",
+     "label_fr": "Dattes (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 250,
+     "unit_price_label": "250.00"
+    },
+    {
+     "amount": 3384,
+     "amount_label": "3,384.00",
+     "label": "سميد (كغ) / Semoule (kg)",
+     "label_fr": "Semoule (kg)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 564,
+     "unit_price_label": "564.00"
+    },
+    {
+     "amount": 1218,
+     "amount_label": "1,218.00",
+     "label": "حليب (ل) / Lait (L)",
+     "label_fr": "Lait (L)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 203,
+     "unit_price_label": "203.00"
+    },
+    {
+     "amount": 264,
+     "amount_label": "264.00",
+     "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+     "label_fr": "Eau minérale (1,5 L)",
+     "qty": 4,
+     "qty_label": "4",
+     "unit_price": 66,
+     "unit_price_label": "66.00"
+    },
+    {
+     "amount": 1695,
+     "amount_label": "1,695.00",
+     "label": "طماطم (كغ) / Tomates (kg)",
+     "label_fr": "Tomates (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 339,
+     "unit_price_label": "339.00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم / Total HT",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "7,811.00",
+     "value_normalized": 7811,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19% / TVA 19 %",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "1,484.09",
+     "value_normalized": 1484.09,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم / Total TTC",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "9,295.09",
+     "value_normalized": 9295.09,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-42356",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة / N° de facture",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-42356",
+      "value_normalized": "FICT-42356",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ / Date",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "28/12/2026",
+      "value_normalized": "2026-12-28",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون / Client",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "ياسين وهمي / Yacine FANTÔME",
+      "value_normalized": "Yacine FANTÔME",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة / Informations de la facture"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة / Facture (fictive) — Épicerie En-Nakhla",
+  "watermark": "نموذج وهمي / SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606104,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "FICT-42356",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «رقم الفاتورة»؟"
+  },
+  {
+   "answer": 9295.09,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هو المبلغ الإجمالي بكل الرسوم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000026",
+ "style": {
+  "font_size": 13,
+  "layout": "two_columns",
+  "theme": "sand",
+  "width": 760
+ },
+ "subtype": "invoice"
+}

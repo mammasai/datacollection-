@@ -1,0 +1,491 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "القسم / Département",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السنة الجامعية / Année universitaire",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2024",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2025",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2026",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "الهندسة المدنية / Génie civil",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "2,253",
+    "value": 2253.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "2,119",
+    "value": 2119.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "1,583",
+    "value": 1583.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "الفلاحة / Agronomie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "2,333",
+    "value": 2333.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1,046",
+    "value": 1046.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "2,369",
+    "value": 2369.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "الإعلام الآلي / Informatique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "206",
+    "value": 206.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "462",
+    "value": 462.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "2,317",
+    "value": 2317.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "الري / Hydraulique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,363",
+    "value": 1363.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,244",
+    "value": 1244.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,603",
+    "value": 1603.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "الكيمياء / Chimie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "1,288",
+    "value": 1288.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "2,124",
+    "value": 2124.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "279",
+    "value": 279.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "البيولوجيا / Biologie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "628",
+    "value": 628.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "958",
+    "value": 958.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "1,568",
+    "value": 1568.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 8,
+    "rowspan": 1,
+    "text": "الفيزياء / Physique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "1,086",
+    "value": 1086.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "2,271",
+    "value": 2271.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "1,776",
+    "value": 1776.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "السنة الجامعية / Année universitaire",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "2024",
+    "label_ar": "2024",
+    "label_fr": "2024"
+   },
+   {
+    "label": "2025",
+    "label_ar": "2025",
+    "label_fr": "2025"
+   },
+   {
+    "label": "2026",
+    "label_ar": "2026",
+    "label_fr": "2026"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 9,
+  "row_header_label": "القسم / Département",
+  "rows": [
+   {
+    "label": "الهندسة المدنية / Génie civil",
+    "label_ar": "الهندسة المدنية",
+    "label_fr": "Génie civil",
+    "value_labels": [
+     "2,253",
+     "2,119",
+     "1,583"
+    ],
+    "values": [
+     2253.0,
+     2119.0,
+     1583.0
+    ]
+   },
+   {
+    "label": "الفلاحة / Agronomie",
+    "label_ar": "الفلاحة",
+    "label_fr": "Agronomie",
+    "value_labels": [
+     "2,333",
+     "1,046",
+     "2,369"
+    ],
+    "values": [
+     2333.0,
+     1046.0,
+     2369.0
+    ]
+   },
+   {
+    "label": "الإعلام الآلي / Informatique",
+    "label_ar": "الإعلام الآلي",
+    "label_fr": "Informatique",
+    "value_labels": [
+     "206",
+     "462",
+     "2,317"
+    ],
+    "values": [
+     206.0,
+     462.0,
+     2317.0
+    ]
+   },
+   {
+    "label": "الري / Hydraulique",
+    "label_ar": "الري",
+    "label_fr": "Hydraulique",
+    "value_labels": [
+     "1,363",
+     "1,244",
+     "1,603"
+    ],
+    "values": [
+     1363.0,
+     1244.0,
+     1603.0
+    ]
+   },
+   {
+    "label": "الكيمياء / Chimie",
+    "label_ar": "الكيمياء",
+    "label_fr": "Chimie",
+    "value_labels": [
+     "1,288",
+     "2,124",
+     "279"
+    ],
+    "values": [
+     1288.0,
+     2124.0,
+     279.0
+    ]
+   },
+   {
+    "label": "البيولوجيا / Biologie",
+    "label_ar": "البيولوجيا",
+    "label_fr": "Biologie",
+    "value_labels": [
+     "628",
+     "958",
+     "1,568"
+    ],
+    "values": [
+     628.0,
+     958.0,
+     1568.0
+    ]
+   },
+   {
+    "label": "الفيزياء / Physique",
+    "label_ar": "الفيزياء",
+    "label_fr": "Physique",
+    "value_labels": [
+     "1,086",
+     "2,271",
+     "1,776"
+    ],
+    "values": [
+     1086.0,
+     2271.0,
+     1776.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "تطور عدد الطلبة حسب القسم / Évolution des effectifs par département",
+  "topic": "students_by_dept",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606304,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 958.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:5:1"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «البيولوجيا» والعمود «2025»؟"
+  },
+  {
+   "answer": "الفلاحة",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0",
+    "cell:6:0"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «2024»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000226",
+ "style": {
+  "borders": "all",
+  "font_size": 13,
+  "theme": "pastel",
+  "total_row": false,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

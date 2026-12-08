@@ -1,0 +1,212 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "درجة الحرارة (°م)"
+   ],
+   "rows": [
+    [
+     "مارس",
+     21.5
+    ],
+    [
+     "أفريل",
+     25.1
+    ],
+    [
+     "ماي",
+     25.0
+    ],
+    [
+     "جوان",
+     27.6
+    ],
+    [
+     "جويلية",
+     29.8
+    ],
+    [
+     "أوت",
+     30.1
+    ],
+    [
+     "سبتمبر",
+     27.4
+    ],
+    [
+     "أكتوبر",
+     27.2
+    ],
+    [
+     "نوفمبر",
+     24.1
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "درجة الحرارة (°م)",
+    "name_ar": "درجة الحرارة (°م)",
+    "name_fr": "Température (°C)",
+    "value_labels": [
+     "21.5",
+     "25.1",
+     "25.0",
+     "27.6",
+     "29.8",
+     "30.1",
+     "27.4",
+     "27.2",
+     "24.1"
+    ],
+    "values": [
+     21.5,
+     25.1,
+     25.0,
+     27.6,
+     29.8,
+     30.1,
+     27.4,
+     27.2,
+     24.1
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "مارس",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "درجة الحرارة (°م)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606271,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 24.1,
+   "answer_tolerance": 0.8,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m11"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «نوفمبر»؟"
+  },
+  {
+   "answer": 3.6,
+   "answer_tolerance": 1.6,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04",
+    "mark:0:m03"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "difference",
+   "question": "ما مقدار الفرق بين قيمة «أفريل» وقيمة «مارس»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000193",
+ "style": {
+  "font_size": 12,
+  "gridlines": false,
+  "height": 560,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "bar_vertical"
+}

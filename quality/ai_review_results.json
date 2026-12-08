@@ -1,0 +1,110 @@
+{
+ "reviewer": "AI model (Claude Opus 5.5) - not a human reviewer",
+ "n_reviewed": 60,
+ "selection": "stratified random 20 % per subtype, seed 2026 (quality/reviewed_sample_ids.csv)",
+ "pass1": {
+  "rendering_ok": {
+   "ok": 58,
+   "ok_rate": 96.7
+  },
+  "text_legible": {
+   "ok": 59,
+   "ok_rate": 98.3
+  },
+  "values_match": {
+   "ok": 59,
+   "ok_rate": 98.3
+  },
+  "structure_ok": {
+   "ok": 58,
+   "ok_rate": 96.7
+  },
+  "qa_correct": {
+   "ok": 49,
+   "ok_rate": 81.7
+  },
+  "samples_all_ok": 46
+ },
+ "pass2": {
+  "rendering_ok": {
+   "ok": 60,
+   "ok_rate": 100.0
+  },
+  "text_legible": {
+   "ok": 60,
+   "ok_rate": 100.0
+  },
+  "values_match": {
+   "ok": 60,
+   "ok_rate": 100.0
+  },
+  "structure_ok": {
+   "ok": 60,
+   "ok_rate": 100.0
+  },
+  "qa_correct": {
+   "ok": 60,
+   "ok_rate": 100.0
+  },
+  "samples_all_ok": 60
+ },
+ "pass1_failing_samples": [
+  "DZI2S_000049",
+  "DZI2S_000055",
+  "DZI2S_000152",
+  "DZI2S_000153",
+  "DZI2S_000156",
+  "DZI2S_000174",
+  "DZI2S_000193",
+  "DZI2S_000196",
+  "DZI2S_000202",
+  "DZI2S_000235",
+  "DZI2S_000239",
+  "DZI2S_000259",
+  "DZI2S_000266",
+  "DZI2S_000270"
+ ],
+ "samples_with_any_finding": [
+  "DZI2S_000049",
+  "DZI2S_000055",
+  "DZI2S_000062",
+  "DZI2S_000063",
+  "DZI2S_000076",
+  "DZI2S_000122",
+  "DZI2S_000140",
+  "DZI2S_000152",
+  "DZI2S_000153",
+  "DZI2S_000156",
+  "DZI2S_000174",
+  "DZI2S_000193",
+  "DZI2S_000196",
+  "DZI2S_000202",
+  "DZI2S_000228",
+  "DZI2S_000235",
+  "DZI2S_000239",
+  "DZI2S_000249",
+  "DZI2S_000252",
+  "DZI2S_000259",
+  "DZI2S_000266",
+  "DZI2S_000267",
+  "DZI2S_000270",
+  "DZI2S_000278",
+  "DZI2S_000289",
+  "DZI2S_000297"
+ ],
+ "fix_ids": [
+  "F1",
+  "F10",
+  "F11",
+  "F12",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9"
+ ],
+ "automated_checks_on_pass1_failures": "all passed at the time (the AI review found issues the automated suite could not see)"
+}

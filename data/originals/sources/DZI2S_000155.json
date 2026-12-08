@@ -1,0 +1,435 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "الولاية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الأصناف",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "دقلة نور",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "غرس",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "مش دقلة",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "الأغواط",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٣٬٢٠١",
+    "value": 3201.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٤٬٢٣٤",
+    "value": 4234.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٥٬٤٤٩",
+    "value": 5449.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "غرداية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٩٬٠٠٠",
+    "value": 9000.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٧٢٣",
+    "value": 723.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٦٬٧٤٠",
+    "value": 6740.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "تقرت",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "١٬٠٧٠",
+    "value": 1070.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٦٬٧٩٦",
+    "value": 6796.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٦٬٨٣٥",
+    "value": 6835.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "بسكرة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٬٦٥٢",
+    "value": 2652.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٬١٦٠",
+    "value": 2160.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٬٣٢٧",
+    "value": 2327.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "المغير",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٥٬١٩٩",
+    "value": 5199.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٦٬٨٣٣",
+    "value": 6833.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٤٬١٥١",
+    "value": 4151.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "المجموع",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "٢١٬١٢٢",
+    "value": 21122.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "٢٠٬٧٤٦",
+    "value": 20746.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "٢٥٬٥٠٢",
+    "value": 25502.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "الأصناف",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "دقلة نور",
+    "label_ar": "دقلة نور",
+    "label_fr": "Deglet Nour"
+   },
+   {
+    "label": "غرس",
+    "label_ar": "غرس",
+    "label_fr": "Ghars"
+   },
+   {
+    "label": "مش دقلة",
+    "label_ar": "مش دقلة",
+    "label_fr": "Mech Degla"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "الولاية",
+  "rows": [
+   {
+    "label": "الأغواط",
+    "label_ar": "الأغواط",
+    "label_fr": "Laghouat",
+    "value_labels": [
+     "٣٬٢٠١",
+     "٤٬٢٣٤",
+     "٥٬٤٤٩"
+    ],
+    "values": [
+     3201.0,
+     4234.0,
+     5449.0
+    ]
+   },
+   {
+    "label": "غرداية",
+    "label_ar": "غرداية",
+    "label_fr": "Ghardaïa",
+    "value_labels": [
+     "٩٬٠٠٠",
+     "٧٢٣",
+     "٦٬٧٤٠"
+    ],
+    "values": [
+     9000.0,
+     723.0,
+     6740.0
+    ]
+   },
+   {
+    "label": "تقرت",
+    "label_ar": "تقرت",
+    "label_fr": "Touggourt",
+    "value_labels": [
+     "١٬٠٧٠",
+     "٦٬٧٩٦",
+     "٦٬٨٣٥"
+    ],
+    "values": [
+     1070.0,
+     6796.0,
+     6835.0
+    ]
+   },
+   {
+    "label": "بسكرة",
+    "label_ar": "بسكرة",
+    "label_fr": "Biskra",
+    "value_labels": [
+     "٢٬٦٥٢",
+     "٢٬١٦٠",
+     "٢٬٣٢٧"
+    ],
+    "values": [
+     2652.0,
+     2160.0,
+     2327.0
+    ]
+   },
+   {
+    "label": "المغير",
+    "label_ar": "المغير",
+    "label_fr": "El M'Ghair",
+    "value_labels": [
+     "٥٬١٩٩",
+     "٦٬٨٣٣",
+     "٤٬١٥١"
+    ],
+    "values": [
+     5199.0,
+     6833.0,
+     4151.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "إنتاج التمور حسب الصنف (طن)",
+  "topic": "dates_by_wilaya",
+  "total": {
+   "label": "المجموع",
+   "value_labels": [
+    "٢١٬١٢٢",
+    "٢٠٬٧٤٦",
+    "٢٥٬٥٠٢"
+   ],
+   "values": [
+    21122.0,
+    20746.0,
+    25502.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606233,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 6740.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:1:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «غرداية» والعمود «مش دقلة»؟"
+  },
+  {
+   "answer": "تقرت",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «مش دقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000155",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 15,
+  "theme": "pastel",
+  "total_row": true,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

@@ -1,0 +1,200 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "الوادي",
+     134.5
+    ],
+    [
+     "تقرت",
+     101.2
+    ],
+    [
+     "غرداية",
+     436.9
+    ],
+    [
+     "الأغواط",
+     44.3
+    ],
+    [
+     "ورقلة",
+     134.9
+    ],
+    [
+     "أدرار",
+     141.6
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "134.5",
+     "101.2",
+     "436.9",
+     "44.3",
+     "134.9",
+     "141.6"
+    ],
+    "values": [
+     134.5,
+     101.2,
+     436.9,
+     44.3,
+     134.9,
+     141.6
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "el_oued",
+    "label": "الوادي",
+    "percent": 13.5,
+    "percent_label": "13.5%",
+    "value": 134.5
+   },
+   {
+    "key": "touggourt",
+    "label": "تقرت",
+    "percent": 10.2,
+    "percent_label": "10.2%",
+    "value": 101.2
+   },
+   {
+    "key": "ghardaïa",
+    "label": "غرداية",
+    "percent": 44.0,
+    "percent_label": "44.0%",
+    "value": 436.9
+   },
+   {
+    "key": "laghouat",
+    "label": "الأغواط",
+    "percent": 4.5,
+    "percent_label": "4.5%",
+    "value": 44.3
+   },
+   {
+    "key": "ouargla",
+    "label": "ورقلة",
+    "percent": 13.6,
+    "percent_label": "13.6%",
+    "value": 134.9
+   },
+   {
+    "key": "adrar",
+    "label": "أدرار",
+    "percent": 14.3,
+    "percent_label": "14.3%",
+    "value": 141.6
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "el_oued",
+     "label": "الوادي",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "غرداية",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "laghouat",
+     "label": "الأغواط",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "ouargla",
+     "label": "ورقلة",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    },
+    {
+     "key": "adrar",
+     "label": "أدرار",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606373,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 10.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:touggourt"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «تقرت»؟"
+  },
+  {
+   "answer": "غرداية",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:el_oued",
+    "slice:touggourt",
+    "slice:ghardaïa",
+    "slice:laghouat",
+    "slice:ouargla",
+    "slice:adrar"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000295",
+ "style": {
+  "font_size": 15,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

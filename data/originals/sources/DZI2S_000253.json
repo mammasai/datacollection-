@@ -1,0 +1,143 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "طالب جديد",
+    "label_fr": "Nouvel inscrit"
+   },
+   {
+    "checked": false,
+    "label": "منحة",
+    "label_fr": "Boursier"
+   },
+   {
+    "checked": true,
+    "label": "إقامة جامعية",
+    "label_fr": "Résidence universitaire"
+   }
+  ],
+  "form_type": "registration_form",
+  "reference": "FICT-78417",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "رياض نموذجي",
+      "value_normalized": "Riad MODÈLE",
+      "value_type": "text"
+     },
+     {
+      "key": "تاريخ الميلاد",
+      "key_ar": "تاريخ الميلاد",
+      "key_fr": "Date de naissance",
+      "value": "27/07/2004",
+      "value_normalized": "2004-07-27",
+      "value_type": "date"
+     },
+     {
+      "key": "ولاية الإقامة",
+      "key_ar": "ولاية الإقامة",
+      "key_fr": "Wilaya de résidence",
+      "value": "بشار",
+      "value_normalized": "Béchar",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم التسجيل",
+      "key_ar": "رقم التسجيل",
+      "key_fr": "N° d'inscription",
+      "value": "FICT-78417",
+      "value_normalized": "FICT-78417",
+      "value_type": "id"
+     }
+    ],
+    "title": "المعلومات الشخصية"
+   },
+   {
+    "fields": [
+     {
+      "key": "القسم",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الكيمياء",
+      "value_normalized": "Chimie",
+      "value_type": "text"
+     },
+     {
+      "key": "التخصص",
+      "key_ar": "التخصص",
+      "key_fr": "Spécialité",
+      "value": "الكيمياء التحليلية",
+      "value_normalized": "Chimie analytique",
+      "value_type": "text"
+     },
+     {
+      "key": "المستوى",
+      "key_ar": "المستوى",
+      "key_fr": "Niveau",
+      "value": "ماستر 2",
+      "value_normalized": "Master 2",
+      "value_type": "text"
+     },
+     {
+      "key": "معدل البكالوريا",
+      "key_ar": "معدل البكالوريا",
+      "key_fr": "Moyenne du bac",
+      "value": "11.35",
+      "value_normalized": 11.35,
+      "value_type": "number"
+     }
+    ],
+    "title": "المعلومات البيداغوجية"
+   }
+  ],
+  "title": "استمارة تسجيل جامعي (نموذج وهمي)",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606331,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "الكيمياء",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:4"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «القسم»؟"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "ar",
+   "operation": "checkbox_state",
+   "question": "هل الخانة «طالب جديد» مؤشر عليها؟"
+  }
+ ],
+ "sample_id": "DZI2S_000253",
+ "style": {
+  "font_size": 13,
+  "layout": "one_column",
+  "theme": "mono",
+  "width": 820
+ },
+ "subtype": "registration_form"
+}

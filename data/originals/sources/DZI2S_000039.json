@@ -1,0 +1,179 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "دفع نقدي",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "دفع بالبطاقة",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة",
+    "الكمية",
+    "سعر الوحدة (دج)",
+    "المبلغ (دج)"
+   ],
+   "items": [
+    {
+     "amount": 120,
+     "amount_label": "120.00",
+     "label": "حليب (ل)",
+     "label_fr": "Lait (L)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 24,
+     "unit_price_label": "24.00"
+    },
+    {
+     "amount": 266,
+     "amount_label": "266.00",
+     "label": "زيت (ل)",
+     "label_fr": "Huile (L)",
+     "qty": 1,
+     "qty_label": "1",
+     "unit_price": 266,
+     "unit_price_label": "266.00"
+    },
+    {
+     "amount": 516,
+     "amount_label": "516.00",
+     "label": "شاي (500غ)",
+     "label_fr": "Thé (500 g)",
+     "qty": 3,
+     "qty_label": "3",
+     "unit_price": 172,
+     "unit_price_label": "172.00"
+    },
+    {
+     "amount": 1210,
+     "amount_label": "1,210.00",
+     "label": "سميد (كغ)",
+     "label_fr": "Semoule (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 242,
+     "unit_price_label": "242.00"
+    },
+    {
+     "amount": 1340,
+     "amount_label": "1,340.00",
+     "label": "أرز (كغ)",
+     "label_fr": "Riz (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 268,
+     "unit_price_label": "268.00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "3,452.00",
+     "value_normalized": 3452,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19%",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "655.88",
+     "value_normalized": 655.88,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "4,107.88",
+     "value_normalized": 4107.88,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-94621",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-94621",
+      "value_normalized": "FICT-94621",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "21/12/2026",
+      "value_normalized": "2026-12-21",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "سارة مثالي",
+      "value_normalized": "Sara EXEMPLE",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606117,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "FICT-94621",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «رقم الفاتورة»؟"
+  },
+  {
+   "answer": 4107.88,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هو المبلغ الإجمالي بكل الرسوم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000039",
+ "style": {
+  "font_size": 14,
+  "layout": "one_column",
+  "theme": "pastel",
+  "width": 820
+ },
+ "subtype": "invoice"
+}

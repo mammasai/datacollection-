@@ -1,0 +1,335 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "المادة / Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القيم / Valeurs",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "السعر القديم (دج) / Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الكمية / Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "تمر (كغ) / Dattes (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "507",
+    "value": 507
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "488",
+    "value": 488
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "27",
+    "value": 27
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "سكر (كغ) / Sucre (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "765",
+    "value": 765
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "882",
+    "value": 882
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "39",
+    "value": 39
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "218",
+    "value": 218
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "364",
+    "value": 364
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "17",
+    "value": 17
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "خبز / Pain",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "709",
+    "value": 709
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "856",
+    "value": 856
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "14",
+    "value": 14
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "القيم / Valeurs",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "السعر القديم (دج) / Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "الكمية / Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "المادة / Produit",
+  "rows": [
+   {
+    "label": "تمر (كغ) / Dattes (kg)",
+    "label_ar": "تمر (كغ)",
+    "label_fr": "Dattes (kg)",
+    "value_labels": [
+     "507",
+     "488",
+     "27"
+    ],
+    "values": [
+     507,
+     488,
+     27
+    ]
+   },
+   {
+    "label": "سكر (كغ) / Sucre (kg)",
+    "label_ar": "سكر (كغ)",
+    "label_fr": "Sucre (kg)",
+    "value_labels": [
+     "765",
+     "882",
+     "39"
+    ],
+    "values": [
+     765,
+     882,
+     39
+    ]
+   },
+   {
+    "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "label_ar": "ماء معدني (1.5ل)",
+    "label_fr": "Eau minérale (1,5 L)",
+    "value_labels": [
+     "218",
+     "364",
+     "17"
+    ],
+    "values": [
+     218,
+     364,
+     17
+    ]
+   },
+   {
+    "label": "خبز / Pain",
+    "label_ar": "خبز",
+    "label_fr": "Pain",
+    "value_labels": [
+     "709",
+     "856",
+     "14"
+    ],
+    "values": [
+     709,
+     856,
+     14
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "مقارنة الأسعار (بيانات وهمية) / Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606261,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 364,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:1"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Eau minérale (1,5 L) », colonne « Nouveau prix (DA) » ?"
+  },
+  {
+   "answer": "Sucre (kg)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Ancien prix (DA) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000183",
+ "style": {
+  "borders": "all",
+  "font_size": 13,
+  "theme": "pastel",
+  "total_row": false,
+  "width": 860,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

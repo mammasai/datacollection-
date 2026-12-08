@@ -1,0 +1,159 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "دفع نقدي",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": true,
+    "label": "دفع بالبطاقة",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة",
+    "الكمية",
+    "سعر الوحدة (دج)",
+    "المبلغ (دج)"
+   ],
+   "items": [
+    {
+     "amount": 1698,
+     "amount_label": "١٬٦٩٨٫٠٠",
+     "label": "خبز",
+     "label_fr": "Pain",
+     "qty": 3,
+     "qty_label": "٣",
+     "unit_price": 566,
+     "unit_price_label": "٥٦٦٫٠٠"
+    },
+    {
+     "amount": 288,
+     "amount_label": "٢٨٨٫٠٠",
+     "label": "أرز (كغ)",
+     "label_fr": "Riz (kg)",
+     "qty": 4,
+     "qty_label": "٤",
+     "unit_price": 72,
+     "unit_price_label": "٧٢٫٠٠"
+    },
+    {
+     "amount": 537,
+     "amount_label": "٥٣٧٫٠٠",
+     "label": "شاي (500غ)",
+     "label_fr": "Thé (500 g)",
+     "qty": 3,
+     "qty_label": "٣",
+     "unit_price": 179,
+     "unit_price_label": "١٧٩٫٠٠"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "٢٬٥٢٣٫٠٠",
+     "value_normalized": 2523,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19%",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "٤٧٩٫٣٧",
+     "value_normalized": 479.37,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "٣٬٠٠٢٫٣٧",
+     "value_normalized": 3002.37,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-27886",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-27886",
+      "value_normalized": "FICT-27886",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "٠٥/٠٧/٢٠٢٦",
+      "value_normalized": "2026-07-05",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "أيمن نموذجي",
+      "value_normalized": "Aymen MODÈLE",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606266,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "أيمن نموذجي",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:2"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «الزبون»؟"
+  },
+  {
+   "answer": 3002.37,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هو المبلغ الإجمالي بكل الرسوم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000188",
+ "style": {
+  "font_size": 13,
+  "layout": "one_column",
+  "theme": "classic",
+  "width": 760
+ },
+ "subtype": "invoice"
+}

@@ -1,0 +1,175 @@
+{
+ "n_parents": 60,
+ "by_condition": {
+  "clean": {
+   "n_lines": 1520,
+   "mean_cer": 0.0858,
+   "exact_match_rate": 0.8625
+  },
+  "degraded": {
+   "n_lines": 411,
+   "mean_cer": 0.3274,
+   "exact_match_rate": 0.455,
+   "clean_same_parents_cer": 0.0953,
+   "clean_same_parents_exact": 0.871
+  },
+  "simulated_capture:daylight/curved": {
+   "n_lines": 308,
+   "mean_cer": 0.1725,
+   "exact_match_rate": 0.5812,
+   "clean_same_parents_cer": 0.0132,
+   "clean_same_parents_exact": 0.9286
+  },
+  "simulated_capture:daylight/flat": {
+   "n_lines": 330,
+   "mean_cer": 0.1437,
+   "exact_match_rate": 0.697,
+   "clean_same_parents_cer": 0.123,
+   "clean_same_parents_exact": 0.8394
+  },
+  "simulated_capture:indoor_lamp/flat": {
+   "n_lines": 333,
+   "mean_cer": 0.0553,
+   "exact_match_rate": 0.8168,
+   "clean_same_parents_cer": 0.0338,
+   "clean_same_parents_exact": 0.9249
+  },
+  "simulated_capture:low_light/handheld": {
+   "n_lines": 281,
+   "mean_cer": 0.56,
+   "exact_match_rate": 0.1815,
+   "clean_same_parents_cer": 0.1046,
+   "clean_same_parents_exact": 0.8327
+  },
+  "simulated_capture:mixed/handheld": {
+   "n_lines": 268,
+   "mean_cer": 0.575,
+   "exact_match_rate": 0.153,
+   "clean_same_parents_cer": 0.1682,
+   "clean_same_parents_exact": 0.7687
+  },
+  "simulated_capture (all)": {
+   "n_lines": 1520,
+   "mean_cer": 0.2832,
+   "exact_match_rate": 0.5086,
+   "clean_same_parents_cer": 0.0858,
+   "clean_same_parents_exact": 0.8625
+  }
+ },
+ "by_condition_and_model": {
+  "clean": {
+   "ara": {
+    "n_lines": 576,
+    "mean_cer": 0.2166,
+    "exact_match_rate": 0.6944
+   },
+   "fra": {
+    "n_lines": 944,
+    "mean_cer": 0.006,
+    "exact_match_rate": 0.965
+   }
+  },
+  "degraded": {
+   "ara": {
+    "n_lines": 157,
+    "mean_cer": 0.41,
+    "exact_match_rate": 0.2548
+   },
+   "fra": {
+    "n_lines": 254,
+    "mean_cer": 0.2764,
+    "exact_match_rate": 0.5787
+   }
+  },
+  "simulated_capture:daylight/curved": {
+   "ara": {
+    "n_lines": 86,
+    "mean_cer": 0.1704,
+    "exact_match_rate": 0.3372
+   },
+   "fra": {
+    "n_lines": 222,
+    "mean_cer": 0.1733,
+    "exact_match_rate": 0.6757
+   }
+  },
+  "simulated_capture:daylight/flat": {
+   "ara": {
+    "n_lines": 147,
+    "mean_cer": 0.2983,
+    "exact_match_rate": 0.415
+   },
+   "fra": {
+    "n_lines": 183,
+    "mean_cer": 0.0195,
+    "exact_match_rate": 0.9235
+   }
+  },
+  "simulated_capture:indoor_lamp/flat": {
+   "ara": {
+    "n_lines": 127,
+    "mean_cer": 0.0763,
+    "exact_match_rate": 0.6693
+   },
+   "fra": {
+    "n_lines": 206,
+    "mean_cer": 0.0423,
+    "exact_match_rate": 0.9078
+   }
+  },
+  "simulated_capture:low_light/handheld": {
+   "ara": {
+    "n_lines": 94,
+    "mean_cer": 0.6308,
+    "exact_match_rate": 0.0745
+   },
+   "fra": {
+    "n_lines": 187,
+    "mean_cer": 0.5243,
+    "exact_match_rate": 0.2353
+   }
+  },
+  "simulated_capture:mixed/handheld": {
+   "ara": {
+    "n_lines": 122,
+    "mean_cer": 0.5921,
+    "exact_match_rate": 0.0902
+   },
+   "fra": {
+    "n_lines": 146,
+    "mean_cer": 0.5608,
+    "exact_match_rate": 0.2055
+   }
+  },
+  "simulated_capture (all)": {
+   "ara": {
+    "n_lines": 576,
+    "mean_cer": 0.3467,
+    "exact_match_rate": 0.3351
+   },
+   "fra": {
+    "n_lines": 944,
+    "mean_cer": 0.2444,
+    "exact_match_rate": 0.6144
+   }
+  }
+ },
+ "paired_three_versions": {
+  "n_parents": 16,
+  "clean": {
+   "n_lines": 411,
+   "mean_cer": 0.0953,
+   "exact_match_rate": 0.871
+  },
+  "degraded": {
+   "n_lines": 411,
+   "mean_cer": 0.3274,
+   "exact_match_rate": 0.455
+  },
+  "simulated": {
+   "n_lines": 411,
+   "mean_cer": 0.2972,
+   "exact_match_rate": 0.4964
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "درجة الحرارة (°م) / Température (°C)"
+   ],
+   "rows": [
+    [
+     "مارس / mars",
+     20.2
+    ],
+    [
+     "أفريل / avril",
+     22.8
+    ],
+    [
+     "ماي / mai",
+     25.3
+    ],
+    [
+     "جوان / juin",
+     28.2
+    ],
+    [
+     "جويلية / juillet",
+     30.0
+    ],
+    [
+     "أوت / août",
+     29.2
+    ],
+    [
+     "سبتمبر / septembre",
+     28.7
+    ],
+    [
+     "أكتوبر / octobre",
+     24.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "درجة الحرارة (°م) / Température (°C)",
+    "name_ar": "درجة الحرارة (°م)",
+    "name_fr": "Température (°C)",
+    "value_labels": [
+     "20.2",
+     "22.8",
+     "25.3",
+     "28.2",
+     "30.0",
+     "29.2",
+     "28.7",
+     "24.7"
+    ],
+    "values": [
+     20.2,
+     22.8,
+     25.3,
+     28.2,
+     30.0,
+     29.2,
+     28.7,
+     24.7
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري / Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر / octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "درجة الحرارة (°م) / Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606188,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 24.7,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m10"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «أكتوبر»؟"
+  },
+  {
+   "answer": 209.1,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000110",
+ "style": {
+  "font_size": 15,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "bar_vertical"
+}

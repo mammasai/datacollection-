@@ -1,0 +1,137 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n4",
+    "label": null,
+    "to": "n5"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n6"
+   },
+   {
+    "from": "n6",
+    "label": null,
+    "to": "n7"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "كلية علوم الطبيعة والحياة",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "الكيمياء",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "الكيمياء التحليلية",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "specialty",
+    "label": "كيمياء المواد",
+    "level": 2
+   },
+   {
+    "id": "n4",
+    "kind": "department",
+    "label": "الفلاحة",
+    "level": 1
+   },
+   {
+    "id": "n5",
+    "kind": "specialty",
+    "label": "زراعة النخيل",
+    "level": 2
+   },
+   {
+    "id": "n6",
+    "kind": "department",
+    "label": "البيولوجيا",
+    "level": 1
+   },
+   {
+    "id": "n7",
+    "kind": "specialty",
+    "label": "علم البيئة",
+    "level": 2
+   }
+  ],
+  "title": "الهيكل التنظيمي (نموذج)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606218,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "البيولوجيا",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n6->n7"
+   ],
+   "language": "ar",
+   "operation": "parent",
+   "question": "ما هو العنصر الأب لـ «علم البيئة»؟"
+  },
+  {
+   "answer": 3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n4",
+    "node:n6"
+   ],
+   "language": "ar",
+   "operation": "count",
+   "question": "كم عدد الأقسام في المخطط؟"
+  }
+ ],
+ "sample_id": "DZI2S_000140",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rounded",
+  "theme": "mono",
+  "width": 880
+ },
+ "subtype": "org_tree"
+}

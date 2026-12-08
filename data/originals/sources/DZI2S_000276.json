@@ -1,0 +1,387 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "القسم / Département",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السنة الجامعية / Année universitaire",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2021",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2022",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2023",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "الفيزياء / Physique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "299",
+    "value": 299.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "1,811",
+    "value": 1811.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "528",
+    "value": 528.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "الهندسة المدنية / Génie civil",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1,253",
+    "value": 1253.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "2,000",
+    "value": 2000.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1,752",
+    "value": 1752.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "الفلاحة / Agronomie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "2,451",
+    "value": 2451.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "195",
+    "value": 195.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "675",
+    "value": 675.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "الري / Hydraulique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,496",
+    "value": 1496.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,913",
+    "value": 1913.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,499",
+    "value": 1499.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "الكيمياء / Chimie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "158",
+    "value": 158.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "1,217",
+    "value": 1217.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "825",
+    "value": 825.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "السنة الجامعية / Année universitaire",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "2021",
+    "label_ar": "2021",
+    "label_fr": "2021"
+   },
+   {
+    "label": "2022",
+    "label_ar": "2022",
+    "label_fr": "2022"
+   },
+   {
+    "label": "2023",
+    "label_ar": "2023",
+    "label_fr": "2023"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "القسم / Département",
+  "rows": [
+   {
+    "label": "الفيزياء / Physique",
+    "label_ar": "الفيزياء",
+    "label_fr": "Physique",
+    "value_labels": [
+     "299",
+     "1,811",
+     "528"
+    ],
+    "values": [
+     299.0,
+     1811.0,
+     528.0
+    ]
+   },
+   {
+    "label": "الهندسة المدنية / Génie civil",
+    "label_ar": "الهندسة المدنية",
+    "label_fr": "Génie civil",
+    "value_labels": [
+     "1,253",
+     "2,000",
+     "1,752"
+    ],
+    "values": [
+     1253.0,
+     2000.0,
+     1752.0
+    ]
+   },
+   {
+    "label": "الفلاحة / Agronomie",
+    "label_ar": "الفلاحة",
+    "label_fr": "Agronomie",
+    "value_labels": [
+     "2,451",
+     "195",
+     "675"
+    ],
+    "values": [
+     2451.0,
+     195.0,
+     675.0
+    ]
+   },
+   {
+    "label": "الري / Hydraulique",
+    "label_ar": "الري",
+    "label_fr": "Hydraulique",
+    "value_labels": [
+     "1,496",
+     "1,913",
+     "1,499"
+    ],
+    "values": [
+     1496.0,
+     1913.0,
+     1499.0
+    ]
+   },
+   {
+    "label": "الكيمياء / Chimie",
+    "label_ar": "الكيمياء",
+    "label_fr": "Chimie",
+    "value_labels": [
+     "158",
+     "1,217",
+     "825"
+    ],
+    "values": [
+     158.0,
+     1217.0,
+     825.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "تطور عدد الطلبة حسب القسم / Évolution des effectifs par département",
+  "topic": "students_by_dept",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606354,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 158.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:4:0"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Chimie », colonne « 2021 » ?"
+  },
+  {
+   "answer": "Génie civil",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « 2023 » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000276",
+ "style": {
+  "borders": "all",
+  "font_size": 14,
+  "theme": "pastel",
+  "total_row": false,
+  "width": 860,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

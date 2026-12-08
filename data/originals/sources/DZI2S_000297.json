@@ -1,0 +1,148 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n3",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n3",
+    "label": null,
+    "to": "n5"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n6"
+   },
+   {
+    "from": "n6",
+    "label": null,
+    "to": "n7"
+   },
+   {
+    "from": "n6",
+    "label": null,
+    "to": "n8"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "كلية التكنولوجيا",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "الري",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "التطهير",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "department",
+    "label": "الفيزياء",
+    "level": 1
+   },
+   {
+    "id": "n4",
+    "kind": "specialty",
+    "label": "الطاقات المتجددة",
+    "level": 2
+   },
+   {
+    "id": "n5",
+    "kind": "specialty",
+    "label": "فيزياء المواد",
+    "level": 2
+   },
+   {
+    "id": "n6",
+    "kind": "department",
+    "label": "الهندسة المدنية",
+    "level": 1
+   },
+   {
+    "id": "n7",
+    "kind": "specialty",
+    "label": "المنشآت القاعدية",
+    "level": 2
+   },
+   {
+    "id": "n8",
+    "kind": "specialty",
+    "label": "الهياكل",
+    "level": 2
+   }
+  ],
+  "title": "الهيكل التنظيمي (نموذج)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606375,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "كلية التكنولوجيا",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n0->n6"
+   ],
+   "language": "ar",
+   "operation": "parent",
+   "question": "ما هو العنصر الأب لـ «الهندسة المدنية»؟"
+  },
+  {
+   "answer": 3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n3",
+    "node:n6"
+   ],
+   "language": "ar",
+   "operation": "count",
+   "question": "كم عدد الأقسام في المخطط؟"
+  }
+ ],
+ "sample_id": "DZI2S_000297",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rect",
+  "theme": "classic",
+  "width": 1080
+ },
+ "subtype": "org_tree"
+}

@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "Oui",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "Non",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "a"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "Début"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "Remplir le formulaire"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "Étude du dossier"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "Conditions remplies ?"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "Bourse accordée"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "Notification de l'étudiant"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "Demande rejetée"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "Fin"
+   }
+  ],
+  "title": "Demande de bourse"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606120,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Étude du dossier",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "fr",
+   "operation": "next_step",
+   "question": "Quelle étape suit « Remplir le formulaire » ?"
+  },
+  {
+   "answer": "Demande rejetée",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "fr",
+   "operation": "branch",
+   "question": "Que se passe-t-il si la réponse est « Non » à « Conditions remplies ? » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000042",
+ "style": {
+  "font_size": 13,
+  "node_shape": "rect",
+  "theme": "sand",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

@@ -1,0 +1,387 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "المادة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القيم",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "السعر القديم (دج)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "السعر الجديد (دج)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الكمية",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "شاي (500غ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "566",
+    "value": 566
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "648",
+    "value": 648
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "16",
+    "value": 16
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "سميد (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "643",
+    "value": 643
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "672",
+    "value": 672
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "26",
+    "value": 26
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "أرز (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "263",
+    "value": 263
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "411",
+    "value": 411
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "10",
+    "value": 10
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "خبز",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "43",
+    "value": 43
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "161",
+    "value": 161
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "12",
+    "value": 12
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "طماطم (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "236",
+    "value": 236
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "364",
+    "value": 364
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "32",
+    "value": 32
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "القيم",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "السعر القديم (دج)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "السعر الجديد (دج)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "الكمية",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "المادة",
+  "rows": [
+   {
+    "label": "شاي (500غ)",
+    "label_ar": "شاي (500غ)",
+    "label_fr": "Thé (500 g)",
+    "value_labels": [
+     "566",
+     "648",
+     "16"
+    ],
+    "values": [
+     566,
+     648,
+     16
+    ]
+   },
+   {
+    "label": "سميد (كغ)",
+    "label_ar": "سميد (كغ)",
+    "label_fr": "Semoule (kg)",
+    "value_labels": [
+     "643",
+     "672",
+     "26"
+    ],
+    "values": [
+     643,
+     672,
+     26
+    ]
+   },
+   {
+    "label": "أرز (كغ)",
+    "label_ar": "أرز (كغ)",
+    "label_fr": "Riz (kg)",
+    "value_labels": [
+     "263",
+     "411",
+     "10"
+    ],
+    "values": [
+     263,
+     411,
+     10
+    ]
+   },
+   {
+    "label": "خبز",
+    "label_ar": "خبز",
+    "label_fr": "Pain",
+    "value_labels": [
+     "43",
+     "161",
+     "12"
+    ],
+    "values": [
+     43,
+     161,
+     12
+    ]
+   },
+   {
+    "label": "طماطم (كغ)",
+    "label_ar": "طماطم (كغ)",
+    "label_fr": "Tomates (kg)",
+    "value_labels": [
+     "236",
+     "364",
+     "32"
+    ],
+    "values": [
+     236,
+     364,
+     32
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "مقارنة الأسعار (بيانات وهمية)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606358,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 411,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:1"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «أرز (كغ)» والعمود «السعر الجديد (دج)»؟"
+  },
+  {
+   "answer": "سميد (كغ)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1",
+    "cell:4:1"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «السعر الجديد (دج)»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000280",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 13,
+  "theme": "dark_header",
+  "total_row": false,
+  "width": 860,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

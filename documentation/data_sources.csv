@@ -1,0 +1,6 @@
+source_name,official_url,authors,year,task,license_checked,access_date,access_restrictions,used_for,notes
+ChartQA,https://aclanthology.org/2022.findings-acl.177/,Masry; Long; Tan; Joty; Hoque,2022,chart question answering,no - verify on GitHub repository,2026-12-02,public paper; data via authors' repository,comparison_only,20882 charts; 9608 human-written + 23111 generated questions
+PlotQA,https://arxiv.org/abs/1909.00997,Methani; Ganguly; Khapra; Kumar,2020,plot question answering,no - verify on GitHub repository,2026-12-02,public,comparison_only,224377 plots; 28.9M QA pairs; 74 templates
+KITAB-Bench,https://mbzuai-oryx.github.io/KITAB-Bench/,Heakl et al.,2025,Arabic OCR and document understanding incl. chart-to-JSON,no - verify on project page,2026-12-02,public,comparison_only,8809 samples; 9 domains; 36 sub-domains; 21 chart types (handbook main reference)
+Datasheets for Datasets,https://arxiv.org/abs/1803.09010,Gebru et al.,2021,documentation method,n/a,2026-12-02,public,documentation_template,structure of dataset_card.md
+Data Cards,https://arxiv.org/abs/2204.01075,Pushkarna et al.,2022,documentation method,n/a,2026-12-02,public,documentation_template,structure of dataset_card.md

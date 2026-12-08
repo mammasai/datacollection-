@@ -1,0 +1,327 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "2025",
+    "2026",
+    "2027"
+   ],
+   "rows": [
+    [
+     "janvier",
+     14.3,
+     12.1,
+     13.9
+    ],
+    [
+     "février",
+     16.2,
+     13.9,
+     16.6
+    ],
+    [
+     "mars",
+     18.0,
+     16.3,
+     18.5
+    ],
+    [
+     "avril",
+     20.8,
+     18.2,
+     20.3
+    ],
+    [
+     "mai",
+     22.3,
+     21.1,
+     21.0
+    ],
+    [
+     "juin",
+     23.9,
+     22.2,
+     22.5
+    ],
+    [
+     "juillet",
+     24.4,
+     23.7,
+     26.3
+    ],
+    [
+     "août",
+     26.3,
+     22.9,
+     25.9
+    ],
+    [
+     "septembre",
+     22.6,
+     22.8,
+     24.2
+    ],
+    [
+     "octobre",
+     20.4,
+     19.0,
+     21.4
+    ],
+    [
+     "novembre",
+     20.5,
+     19.1,
+     19.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "2025",
+    "name_ar": "2025",
+    "name_fr": "2025",
+    "value_labels": [
+     "14,3",
+     "16,2",
+     "18,0",
+     "20,8",
+     "22,3",
+     "23,9",
+     "24,4",
+     "26,3",
+     "22,6",
+     "20,4",
+     "20,5"
+    ],
+    "values": [
+     14.3,
+     16.2,
+     18.0,
+     20.8,
+     22.3,
+     23.9,
+     24.4,
+     26.3,
+     22.6,
+     20.4,
+     20.5
+    ]
+   },
+   {
+    "name": "2026",
+    "name_ar": "2026",
+    "name_fr": "2026",
+    "value_labels": [
+     "12,1",
+     "13,9",
+     "16,3",
+     "18,2",
+     "21,1",
+     "22,2",
+     "23,7",
+     "22,9",
+     "22,8",
+     "19,0",
+     "19,1"
+    ],
+    "values": [
+     12.1,
+     13.9,
+     16.3,
+     18.2,
+     21.1,
+     22.2,
+     23.7,
+     22.9,
+     22.8,
+     19.0,
+     19.1
+    ]
+   },
+   {
+    "name": "2027",
+    "name_ar": "2027",
+    "name_fr": "2027",
+    "value_labels": [
+     "13,9",
+     "16,6",
+     "18,5",
+     "20,3",
+     "21,0",
+     "22,5",
+     "26,3",
+     "25,9",
+     "24,2",
+     "21,4",
+     "19,4"
+    ],
+    "values": [
+     13.9,
+     16.6,
+     18.5,
+     20.3,
+     21.0,
+     22.5,
+     26.3,
+     25.9,
+     24.2,
+     21.4,
+     19.4
+    ]
+   }
+  ],
+  "title": "Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m01",
+     "label": "janvier",
+     "label_ar": "جانفي",
+     "label_fr": "janvier"
+    },
+    {
+     "key": "m02",
+     "label": "février",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 30,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "title": "Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606172,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 14.3,
+   "answer_tolerance": 0.6,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m01"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « janvier » pour la série « 2025 » ?"
+  },
+  {
+   "answer": "janvier",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m01",
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "language": "fr",
+   "operation": "argmin",
+   "question": "Quelle catégorie a la valeur la plus faible pour « 2025 » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000094",
+ "style": {
+  "font_size": 12,
+  "gridlines": false,
+  "height": 560,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "line"
+}

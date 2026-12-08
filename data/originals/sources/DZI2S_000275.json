@@ -1,0 +1,491 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Module",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Notes /20",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Examen",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "TD",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Moyenne",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Réseaux",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "6,00",
+    "value": 6.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "16,75",
+    "value": 16.75
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "10,30",
+    "value": 10.3
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Statistique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "15,00",
+    "value": 15.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "14,75",
+    "value": 14.75
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "14,90",
+    "value": 14.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Apprentissage automatique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "16,25",
+    "value": 16.25
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "8,00",
+    "value": 8.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "12,95",
+    "value": 12.95
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Anglais",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "9,00",
+    "value": 9.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "12,00",
+    "value": 12.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "10,20",
+    "value": 10.2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Algorithmique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "18,75",
+    "value": 18.75
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "11,50",
+    "value": 11.5
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "15,85",
+    "value": 15.85
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "Bases de données",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "14,00",
+    "value": 14.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "8,25",
+    "value": 8.25
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "11,70",
+    "value": 11.7
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 8,
+    "rowspan": 1,
+    "text": "Vision par ordinateur",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "18,50",
+    "value": 18.5
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "13,75",
+    "value": 13.75
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "16,60",
+    "value": 16.6
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Notes /20",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "Examen",
+    "label_ar": "الامتحان",
+    "label_fr": "Examen"
+   },
+   {
+    "label": "TD",
+    "label_ar": "الأعمال الموجهة",
+    "label_fr": "TD"
+   },
+   {
+    "label": "Moyenne",
+    "label_ar": "المعدل",
+    "label_fr": "Moyenne"
+   }
+  ],
+  "decimals": 2,
+  "n_cols": 4,
+  "n_rows": 9,
+  "row_header_label": "Module",
+  "rows": [
+   {
+    "label": "Réseaux",
+    "label_ar": "الشبكات",
+    "label_fr": "Réseaux",
+    "value_labels": [
+     "6,00",
+     "16,75",
+     "10,30"
+    ],
+    "values": [
+     6.0,
+     16.75,
+     10.3
+    ]
+   },
+   {
+    "label": "Statistique",
+    "label_ar": "الإحصاء",
+    "label_fr": "Statistique",
+    "value_labels": [
+     "15,00",
+     "14,75",
+     "14,90"
+    ],
+    "values": [
+     15.0,
+     14.75,
+     14.9
+    ]
+   },
+   {
+    "label": "Apprentissage automatique",
+    "label_ar": "التعلم الآلي",
+    "label_fr": "Apprentissage automatique",
+    "value_labels": [
+     "16,25",
+     "8,00",
+     "12,95"
+    ],
+    "values": [
+     16.25,
+     8.0,
+     12.95
+    ]
+   },
+   {
+    "label": "Anglais",
+    "label_ar": "اللغة الإنجليزية",
+    "label_fr": "Anglais",
+    "value_labels": [
+     "9,00",
+     "12,00",
+     "10,20"
+    ],
+    "values": [
+     9.0,
+     12.0,
+     10.2
+    ]
+   },
+   {
+    "label": "Algorithmique",
+    "label_ar": "الخوارزميات",
+    "label_fr": "Algorithmique",
+    "value_labels": [
+     "18,75",
+     "11,50",
+     "15,85"
+    ],
+    "values": [
+     18.75,
+     11.5,
+     15.85
+    ]
+   },
+   {
+    "label": "Bases de données",
+    "label_ar": "قواعد البيانات",
+    "label_fr": "Bases de données",
+    "value_labels": [
+     "14,00",
+     "8,25",
+     "11,70"
+    ],
+    "values": [
+     14.0,
+     8.25,
+     11.7
+    ]
+   },
+   {
+    "label": "Vision par ordinateur",
+    "label_ar": "الرؤية الحاسوبية",
+    "label_fr": "Vision par ordinateur",
+    "value_labels": [
+     "18,50",
+     "13,75",
+     "16,60"
+    ],
+    "values": [
+     18.5,
+     13.75,
+     16.6
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Relevé de notes d'un étudiant fictif",
+  "topic": "grades",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606353,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 15.85,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:4:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Algorithmique », colonne « Moyenne » ?"
+  },
+  {
+   "answer": "Réseaux",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1",
+    "cell:4:1",
+    "cell:5:1",
+    "cell:6:1"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « TD » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000275",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 15,
+  "theme": "dark_header",
+  "total_row": false,
+  "width": 860,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

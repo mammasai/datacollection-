@@ -1,0 +1,477 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الولاية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "دقلة بيضاء",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "غرس",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "تانتبوشت",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "المغير",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "6,741",
+    "value": 6741.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "6,140",
+    "value": 6140.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "8,109",
+    "value": 8109.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "تمنراست",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7,201",
+    "value": 7201.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "2,599",
+    "value": 2599.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7,513",
+    "value": 7513.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "ورقلة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "3,850",
+    "value": 3850.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "7,078",
+    "value": 7078.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "3,540",
+    "value": 3540.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "غرداية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "856",
+    "value": 856.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "1,361",
+    "value": 1361.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "7,431",
+    "value": 7431.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "تقرت",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "8,878",
+    "value": 8878.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "5,086",
+    "value": 5086.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1,991",
+    "value": 1991.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "الوادي",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "4,283",
+    "value": 4283.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "8,881",
+    "value": 8881.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "5,138",
+    "value": 5138.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "أدرار",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "4,569",
+    "value": 4569.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "4,156",
+    "value": 4156.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "8,782",
+    "value": 8782.0
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "دقلة بيضاء",
+    "label_ar": "دقلة بيضاء",
+    "label_fr": "Degla Beida"
+   },
+   {
+    "label": "غرس",
+    "label_ar": "غرس",
+    "label_fr": "Ghars"
+   },
+   {
+    "label": "تانتبوشت",
+    "label_ar": "تانتبوشت",
+    "label_fr": "Tantbouchte"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "الولاية",
+  "rows": [
+   {
+    "label": "المغير",
+    "label_ar": "المغير",
+    "label_fr": "El M'Ghair",
+    "value_labels": [
+     "6,741",
+     "6,140",
+     "8,109"
+    ],
+    "values": [
+     6741.0,
+     6140.0,
+     8109.0
+    ]
+   },
+   {
+    "label": "تمنراست",
+    "label_ar": "تمنراست",
+    "label_fr": "Tamanrasset",
+    "value_labels": [
+     "7,201",
+     "2,599",
+     "7,513"
+    ],
+    "values": [
+     7201.0,
+     2599.0,
+     7513.0
+    ]
+   },
+   {
+    "label": "ورقلة",
+    "label_ar": "ورقلة",
+    "label_fr": "Ouargla",
+    "value_labels": [
+     "3,850",
+     "7,078",
+     "3,540"
+    ],
+    "values": [
+     3850.0,
+     7078.0,
+     3540.0
+    ]
+   },
+   {
+    "label": "غرداية",
+    "label_ar": "غرداية",
+    "label_fr": "Ghardaïa",
+    "value_labels": [
+     "856",
+     "1,361",
+     "7,431"
+    ],
+    "values": [
+     856.0,
+     1361.0,
+     7431.0
+    ]
+   },
+   {
+    "label": "تقرت",
+    "label_ar": "تقرت",
+    "label_fr": "Touggourt",
+    "value_labels": [
+     "8,878",
+     "5,086",
+     "1,991"
+    ],
+    "values": [
+     8878.0,
+     5086.0,
+     1991.0
+    ]
+   },
+   {
+    "label": "الوادي",
+    "label_ar": "الوادي",
+    "label_fr": "El Oued",
+    "value_labels": [
+     "4,283",
+     "8,881",
+     "5,138"
+    ],
+    "values": [
+     4283.0,
+     8881.0,
+     5138.0
+    ]
+   },
+   {
+    "label": "أدرار",
+    "label_ar": "أدرار",
+    "label_fr": "Adrar",
+    "value_labels": [
+     "4,569",
+     "4,156",
+     "8,782"
+    ],
+    "values": [
+     4569.0,
+     4156.0,
+     8782.0
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "إنتاج التمور حسب الصنف (طن)",
+  "topic": "dates_by_wilaya",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606189,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 8881.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:5:1"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «الوادي» والعمود «غرس»؟"
+  },
+  {
+   "answer": "تقرت",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0",
+    "cell:6:0"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «دقلة بيضاء»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000111",
+ "style": {
+  "borders": "all",
+  "font_size": 14,
+  "theme": "mono",
+  "total_row": false,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

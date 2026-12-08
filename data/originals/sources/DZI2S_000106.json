@@ -1,0 +1,176 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "المقياس / Module",
+    "2025",
+    "2026"
+   ],
+   "rows": [
+    [
+     "الخوارزميات / Algorithmique",
+     47.9,
+     55.7
+    ],
+    [
+     "الإحصاء / Statistique",
+     41.6,
+     50.3
+    ],
+    [
+     "قواعد البيانات / Bases de données",
+     85.0,
+     38.2
+    ],
+    [
+     "التعلم الآلي / Apprentissage automatique",
+     37.7,
+     37.0
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "2025",
+    "name_ar": "2025",
+    "name_fr": "2025",
+    "value_labels": [
+     "47.9",
+     "41.6",
+     "85.0",
+     "37.7"
+    ],
+    "values": [
+     47.9,
+     41.6,
+     85.0,
+     37.7
+    ]
+   },
+   {
+    "name": "2026",
+    "name_ar": "2026",
+    "name_fr": "2026",
+    "value_labels": [
+     "55.7",
+     "50.3",
+     "38.2",
+     "37.0"
+    ],
+    "values": [
+     55.7,
+     50.3,
+     38.2,
+     37.0
+    ]
+   }
+  ],
+  "title": "نسبة النجاح حسب المقياس / Taux de réussite par module",
+  "topic": "pass_rate",
+  "unit": "%",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "algorithmique",
+     "label": "الخوارزميات / Algorithmique",
+     "label_ar": "الخوارزميات",
+     "label_fr": "Algorithmique"
+    },
+    {
+     "key": "statistique",
+     "label": "الإحصاء / Statistique",
+     "label_ar": "الإحصاء",
+     "label_fr": "Statistique"
+    },
+    {
+     "key": "bases_de_données",
+     "label": "قواعد البيانات / Bases de données",
+     "label_ar": "قواعد البيانات",
+     "label_fr": "Bases de données"
+    },
+    {
+     "key": "apprentissage_automatique",
+     "label": "التعلم الآلي / Apprentissage automatique",
+     "label_ar": "التعلم الآلي",
+     "label_fr": "Apprentissage automatique"
+    }
+   ],
+   "title": "المقياس / Module"
+  },
+  "y_axis": {
+   "max": 100,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "20",
+    "40",
+    "60",
+    "80",
+    "100"
+   ],
+   "ticks": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100
+   ],
+   "title": "نسبة النجاح (%) / Taux de réussite (%)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606184,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 85.0,
+   "answer_tolerance": 2.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:bases_de_données"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «قواعد البيانات» في السلسلة «2025»؟"
+  },
+  {
+   "answer": 6.3,
+   "answer_tolerance": 4.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:algorithmique",
+    "mark:0:statistique"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "difference",
+   "question": "ما مقدار الفرق بين قيمة «الخوارزميات» وقيمة «الإحصاء» في «2025»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000106",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": false,
+  "width": 760
+ },
+ "subtype": "bar_grouped"
+}

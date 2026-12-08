@@ -1,0 +1,126 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n3",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n5"
+   },
+   {
+    "from": "n5",
+    "label": null,
+    "to": "n6"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "كلية علوم الطبيعة والحياة",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "البيولوجيا",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "علم الأحياء الدقيقة",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "department",
+    "label": "الفلاحة",
+    "level": 1
+   },
+   {
+    "id": "n4",
+    "kind": "specialty",
+    "label": "إنتاج نباتي",
+    "level": 2
+   },
+   {
+    "id": "n5",
+    "kind": "department",
+    "label": "الكيمياء",
+    "level": 1
+   },
+   {
+    "id": "n6",
+    "kind": "specialty",
+    "label": "الكيمياء التحليلية",
+    "level": 2
+   }
+  ],
+  "title": "الهيكل التنظيمي (نموذج)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606182,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "البيولوجيا",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n1->n2"
+   ],
+   "language": "ar",
+   "operation": "parent",
+   "question": "ما هو العنصر الأب لـ «علم الأحياء الدقيقة»؟"
+  },
+  {
+   "answer": 3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n3",
+    "node:n5"
+   ],
+   "language": "ar",
+   "operation": "count",
+   "question": "كم عدد الأقسام في المخطط؟"
+  }
+ ],
+ "sample_id": "DZI2S_000104",
+ "style": {
+  "font_size": 13,
+  "node_shape": "rect",
+  "theme": "pastel",
+  "width": 760
+ },
+ "subtype": "org_tree"
+}

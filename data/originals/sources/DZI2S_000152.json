@@ -1,0 +1,210 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "Température (°C)"
+   ],
+   "rows": [
+    [
+     "mars",
+     21.6
+    ],
+    [
+     "avril",
+     22.5
+    ],
+    [
+     "mai",
+     23.8
+    ],
+    [
+     "juin",
+     27.6
+    ],
+    [
+     "juillet",
+     29.4
+    ],
+    [
+     "août",
+     29.3
+    ],
+    [
+     "septembre",
+     27.6
+    ],
+    [
+     "octobre",
+     25.6
+    ],
+    [
+     "novembre",
+     23.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Température (°C)",
+    "name_ar": "درجة الحرارة (°م)",
+    "name_fr": "Température (°C)",
+    "value_labels": [
+     "21,6",
+     "22,5",
+     "23,8",
+     "27,6",
+     "29,4",
+     "29,3",
+     "27,6",
+     "25,6",
+     "23,4"
+    ],
+    "values": [
+     21.6,
+     22.5,
+     23.8,
+     27.6,
+     29.4,
+     29.3,
+     27.6,
+     25.6,
+     23.4
+    ]
+   }
+  ],
+  "title": "Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 30,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "title": "Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606230,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 29.3,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m08"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « août » ?"
+  },
+  {
+   "answer": 6.8,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04",
+    "mark:0:m08"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "difference",
+   "question": "Quel est l'écart entre « avril » et « août » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000152",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 560,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_vertical"
+}

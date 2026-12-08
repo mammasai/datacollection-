@@ -1,0 +1,159 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "دفع نقدي / Paiement en espèces",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "دفع بالبطاقة / Paiement par carte",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة / Article",
+    "الكمية / Qté",
+    "سعر الوحدة (دج) / P.U. (DA)",
+    "المبلغ (دج) / Montant (DA)"
+   ],
+   "items": [
+    {
+     "amount": 1600,
+     "amount_label": "1,600.00",
+     "label": "خبز / Pain",
+     "label_fr": "Pain",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 320,
+     "unit_price_label": "320.00"
+    },
+    {
+     "amount": 1450,
+     "amount_label": "1,450.00",
+     "label": "تمر (كغ) / Dattes (kg)",
+     "label_fr": "Dattes (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 290,
+     "unit_price_label": "290.00"
+    },
+    {
+     "amount": 221,
+     "amount_label": "221.00",
+     "label": "سكر (كغ) / Sucre (kg)",
+     "label_fr": "Sucre (kg)",
+     "qty": 1,
+     "qty_label": "1",
+     "unit_price": 221,
+     "unit_price_label": "221.00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم / Total HT",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "3,271.00",
+     "value_normalized": 3271,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19% / TVA 19 %",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "621.49",
+     "value_normalized": 621.49,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم / Total TTC",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "3,892.49",
+     "value_normalized": 3892.49,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-31025",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة / N° de facture",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-31025",
+      "value_normalized": "FICT-31025",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ / Date",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "02/07/2026",
+      "value_normalized": "2026-07-02",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون / Client",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "خديجة نموذجي / Khadidja MODÈLE",
+      "value_normalized": "Khadidja MODÈLE",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة / Informations de la facture"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة / Facture (fictive) — Épicerie En-Nakhla",
+  "watermark": "نموذج وهمي / SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606368,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "FICT-31025",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « N° de facture » ?"
+  },
+  {
+   "answer": 3892.49,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le montant total TTC ?"
+  }
+ ],
+ "sample_id": "DZI2S_000290",
+ "style": {
+  "font_size": 14,
+  "layout": "two_columns",
+  "theme": "mono",
+  "width": 900
+ },
+ "subtype": "invoice"
+}

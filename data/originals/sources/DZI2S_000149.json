@@ -1,0 +1,179 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "Paiement en espèces",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "Paiement par carte",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "Article",
+    "Qté",
+    "P.U. (DA)",
+    "Montant (DA)"
+   ],
+   "items": [
+    {
+     "amount": 1122,
+     "amount_label": "1 122,00",
+     "label": "Thé (500 g)",
+     "label_fr": "Thé (500 g)",
+     "qty": 3,
+     "qty_label": "3",
+     "unit_price": 374,
+     "unit_price_label": "374,00"
+    },
+    {
+     "amount": 1836,
+     "amount_label": "1 836,00",
+     "label": "Dattes (kg)",
+     "label_fr": "Dattes (kg)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 306,
+     "unit_price_label": "306,00"
+    },
+    {
+     "amount": 444,
+     "amount_label": "444,00",
+     "label": "Riz (kg)",
+     "label_fr": "Riz (kg)",
+     "qty": 2,
+     "qty_label": "2",
+     "unit_price": 222,
+     "unit_price_label": "222,00"
+    },
+    {
+     "amount": 804,
+     "amount_label": "804,00",
+     "label": "Semoule (kg)",
+     "label_fr": "Semoule (kg)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 134,
+     "unit_price_label": "134,00"
+    },
+    {
+     "amount": 1024,
+     "amount_label": "1 024,00",
+     "label": "Pain",
+     "label_fr": "Pain",
+     "qty": 4,
+     "qty_label": "4",
+     "unit_price": 256,
+     "unit_price_label": "256,00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "Total HT",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "5 230,00",
+     "value_normalized": 5230,
+     "value_type": "number"
+    },
+    {
+     "key": "TVA 19 %",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "993,70",
+     "value_normalized": 993.7,
+     "value_type": "number"
+    },
+    {
+     "key": "Total TTC",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "6 223,70",
+     "value_normalized": 6223.7,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-29847",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "N° de facture",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-29847",
+      "value_normalized": "FICT-29847",
+      "value_type": "id"
+     },
+     {
+      "key": "Date",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "04/04/2026",
+      "value_normalized": "2026-04-04",
+      "value_type": "date"
+     },
+     {
+      "key": "Client",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "Imane EXEMPLE",
+      "value_normalized": "Imane EXEMPLE",
+      "value_type": "text"
+     }
+    ],
+    "title": "Informations de la facture"
+   }
+  ],
+  "title": "Facture (fictive) — Épicerie En-Nakhla",
+  "watermark": "SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606227,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "04/04/2026",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:1"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « Date » ?"
+  },
+  {
+   "answer": 6223.7,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le montant total TTC ?"
+  }
+ ],
+ "sample_id": "DZI2S_000149",
+ "style": {
+  "font_size": 15,
+  "layout": "two_columns",
+  "theme": "dark_header",
+  "width": 760
+ },
+ "subtype": "invoice"
+}

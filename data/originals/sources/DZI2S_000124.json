@@ -1,0 +1,387 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "المقياس",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "العلامات /20",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الامتحان",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الأعمال الموجهة",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "المعدل",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "الخوارزميات",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7.75",
+    "value": 7.75
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7.50",
+    "value": 7.5
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7.65",
+    "value": 7.65
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "قواعد البيانات",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "19.25",
+    "value": 19.25
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "12.00",
+    "value": 12.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "16.35",
+    "value": 16.35
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "الرؤية الحاسوبية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "18.00",
+    "value": 18.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "12.25",
+    "value": 12.25
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "15.70",
+    "value": 15.7
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "الإحصاء",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "7.25",
+    "value": 7.25
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "6.25",
+    "value": 6.25
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "6.85",
+    "value": 6.85
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "الشبكات",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "7.75",
+    "value": 7.75
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "6.50",
+    "value": 6.5
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "7.25",
+    "value": 7.25
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "العلامات /20",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "الامتحان",
+    "label_ar": "الامتحان",
+    "label_fr": "Examen"
+   },
+   {
+    "label": "الأعمال الموجهة",
+    "label_ar": "الأعمال الموجهة",
+    "label_fr": "TD"
+   },
+   {
+    "label": "المعدل",
+    "label_ar": "المعدل",
+    "label_fr": "Moyenne"
+   }
+  ],
+  "decimals": 2,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "المقياس",
+  "rows": [
+   {
+    "label": "الخوارزميات",
+    "label_ar": "الخوارزميات",
+    "label_fr": "Algorithmique",
+    "value_labels": [
+     "7.75",
+     "7.50",
+     "7.65"
+    ],
+    "values": [
+     7.75,
+     7.5,
+     7.65
+    ]
+   },
+   {
+    "label": "قواعد البيانات",
+    "label_ar": "قواعد البيانات",
+    "label_fr": "Bases de données",
+    "value_labels": [
+     "19.25",
+     "12.00",
+     "16.35"
+    ],
+    "values": [
+     19.25,
+     12.0,
+     16.35
+    ]
+   },
+   {
+    "label": "الرؤية الحاسوبية",
+    "label_ar": "الرؤية الحاسوبية",
+    "label_fr": "Vision par ordinateur",
+    "value_labels": [
+     "18.00",
+     "12.25",
+     "15.70"
+    ],
+    "values": [
+     18.0,
+     12.25,
+     15.7
+    ]
+   },
+   {
+    "label": "الإحصاء",
+    "label_ar": "الإحصاء",
+    "label_fr": "Statistique",
+    "value_labels": [
+     "7.25",
+     "6.25",
+     "6.85"
+    ],
+    "values": [
+     7.25,
+     6.25,
+     6.85
+    ]
+   },
+   {
+    "label": "الشبكات",
+    "label_ar": "الشبكات",
+    "label_fr": "Réseaux",
+    "value_labels": [
+     "7.75",
+     "6.50",
+     "7.25"
+    ],
+    "values": [
+     7.75,
+     6.5,
+     7.25
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "نتائج طالب افتراضي",
+  "topic": "grades",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606202,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 7.65,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:0:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «الخوارزميات» والعمود «المعدل»؟"
+  },
+  {
+   "answer": "قواعد البيانات",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «الامتحان»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000124",
+ "style": {
+  "borders": "all",
+  "font_size": 13,
+  "theme": "sand",
+  "total_row": false,
+  "width": 860,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

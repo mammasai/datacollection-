@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "نعم",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "لا",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "b"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "بداية"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "إدخال اسم المستخدم"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "إدخال الرمز"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "الرمز صحيح؟"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "فتح الحساب"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "عرض الدروس"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "رسالة خطأ"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "نهاية"
+   }
+  ],
+  "title": "تسجيل الدخول إلى المنصة"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606115,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "إدخال الرمز",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "ar",
+   "operation": "next_step",
+   "question": "ما هي الخطوة الموالية لـ «إدخال اسم المستخدم»؟"
+  },
+  {
+   "answer": "رسالة خطأ",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "ar",
+   "operation": "branch",
+   "question": "ماذا يحدث إذا كان الجواب «لا» عند «الرمز صحيح؟»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000037",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rect",
+  "theme": "sand",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

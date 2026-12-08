@@ -1,0 +1,373 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Eau minérale (1,5 L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "499",
+    "value": 499
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "641",
+    "value": 641
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "6",
+    "value": 6
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Dattes (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "100",
+    "value": 100
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "179",
+    "value": 179
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "22",
+    "value": 22
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Tomates (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "85",
+    "value": 85
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "226",
+    "value": 226
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "38",
+    "value": 38
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Lentilles (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "910",
+    "value": 910
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "940",
+    "value": 940
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "2",
+    "value": 2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Huile (L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "40",
+    "value": 40
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "55",
+    "value": 55
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "35",
+    "value": 35
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "Produit",
+  "rows": [
+   {
+    "label": "Eau minérale (1,5 L)",
+    "label_ar": "ماء معدني (1.5ل)",
+    "label_fr": "Eau minérale (1,5 L)",
+    "value_labels": [
+     "499",
+     "641",
+     "6"
+    ],
+    "values": [
+     499,
+     641,
+     6
+    ]
+   },
+   {
+    "label": "Dattes (kg)",
+    "label_ar": "تمر (كغ)",
+    "label_fr": "Dattes (kg)",
+    "value_labels": [
+     "100",
+     "179",
+     "22"
+    ],
+    "values": [
+     100,
+     179,
+     22
+    ]
+   },
+   {
+    "label": "Tomates (kg)",
+    "label_ar": "طماطم (كغ)",
+    "label_fr": "Tomates (kg)",
+    "value_labels": [
+     "85",
+     "226",
+     "38"
+    ],
+    "values": [
+     85,
+     226,
+     38
+    ]
+   },
+   {
+    "label": "Lentilles (kg)",
+    "label_ar": "عدس (كغ)",
+    "label_fr": "Lentilles (kg)",
+    "value_labels": [
+     "910",
+     "940",
+     "2"
+    ],
+    "values": [
+     910,
+     940,
+     2
+    ]
+   },
+   {
+    "label": "Huile (L)",
+    "label_ar": "زيت (ل)",
+    "label_fr": "Huile (L)",
+    "value_labels": [
+     "40",
+     "55",
+     "35"
+    ],
+    "values": [
+     40,
+     55,
+     35
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606257,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 22,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:1:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Dattes (kg) », colonne « Quantité » ?"
+  },
+  {
+   "answer": "Lentilles (kg)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Ancien prix (DA) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000179",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 14,
+  "theme": "mono",
+  "total_row": false,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

@@ -1,0 +1,487 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Département",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Année universitaire",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2024",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2025",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2026",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Mathématiques",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "1 475",
+    "value": 1475.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "1 813",
+    "value": 1813.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "1 566",
+    "value": 1566.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Chimie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1 877",
+    "value": 1877.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "231",
+    "value": 231.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1 536",
+    "value": 1536.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Physique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "1 129",
+    "value": 1129.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "1 949",
+    "value": 1949.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "1 079",
+    "value": 1079.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Informatique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "467",
+    "value": 467.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "635",
+    "value": 635.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "238",
+    "value": 238.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Hydraulique",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "1 653",
+    "value": 1653.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "1 642",
+    "value": 1642.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "731",
+    "value": 731.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "Biologie",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "2 248",
+    "value": 2248.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "264",
+    "value": 264.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "1 267",
+    "value": 1267.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 8,
+    "rowspan": 1,
+    "text": "Total",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "8 849",
+    "value": 8849.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "6 534",
+    "value": 6534.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "6 417",
+    "value": 6417.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Année universitaire",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "2024",
+    "label_ar": "2024",
+    "label_fr": "2024"
+   },
+   {
+    "label": "2025",
+    "label_ar": "2025",
+    "label_fr": "2025"
+   },
+   {
+    "label": "2026",
+    "label_ar": "2026",
+    "label_fr": "2026"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 9,
+  "row_header_label": "Département",
+  "rows": [
+   {
+    "label": "Mathématiques",
+    "label_ar": "الرياضيات",
+    "label_fr": "Mathématiques",
+    "value_labels": [
+     "1 475",
+     "1 813",
+     "1 566"
+    ],
+    "values": [
+     1475.0,
+     1813.0,
+     1566.0
+    ]
+   },
+   {
+    "label": "Chimie",
+    "label_ar": "الكيمياء",
+    "label_fr": "Chimie",
+    "value_labels": [
+     "1 877",
+     "231",
+     "1 536"
+    ],
+    "values": [
+     1877.0,
+     231.0,
+     1536.0
+    ]
+   },
+   {
+    "label": "Physique",
+    "label_ar": "الفيزياء",
+    "label_fr": "Physique",
+    "value_labels": [
+     "1 129",
+     "1 949",
+     "1 079"
+    ],
+    "values": [
+     1129.0,
+     1949.0,
+     1079.0
+    ]
+   },
+   {
+    "label": "Informatique",
+    "label_ar": "الإعلام الآلي",
+    "label_fr": "Informatique",
+    "value_labels": [
+     "467",
+     "635",
+     "238"
+    ],
+    "values": [
+     467.0,
+     635.0,
+     238.0
+    ]
+   },
+   {
+    "label": "Hydraulique",
+    "label_ar": "الري",
+    "label_fr": "Hydraulique",
+    "value_labels": [
+     "1 653",
+     "1 642",
+     "731"
+    ],
+    "values": [
+     1653.0,
+     1642.0,
+     731.0
+    ]
+   },
+   {
+    "label": "Biologie",
+    "label_ar": "البيولوجيا",
+    "label_fr": "Biologie",
+    "value_labels": [
+     "2 248",
+     "264",
+     "1 267"
+    ],
+    "values": [
+     2248.0,
+     264.0,
+     1267.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Évolution des effectifs par département",
+  "topic": "students_by_dept",
+  "total": {
+   "label": "Total",
+   "value_labels": [
+    "8 849",
+    "6 534",
+    "6 417"
+   ],
+   "values": [
+    8849.0,
+    6534.0,
+    6417.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606209,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 1079.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Physique », colonne « 2026 » ?"
+  },
+  {
+   "answer": "Biologie",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « 2024 » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000131",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 15,
+  "theme": "dark_header",
+  "total_row": true,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

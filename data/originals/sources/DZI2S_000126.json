@@ -1,0 +1,154 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "Produit",
+    "Prix (DA)"
+   ],
+   "rows": [
+    [
+     "Eau minérale (1,5 L)",
+     411.0
+    ],
+    [
+     "Semoule (kg)",
+     416.0
+    ],
+    [
+     "Thé (500 g)",
+     404.0
+    ],
+    [
+     "Sucre (kg)",
+     445.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "Prix (DA)",
+    "name_ar": "السعر (دج)",
+    "name_fr": "Prix (DA)",
+    "value_labels": [
+     "411",
+     "416",
+     "404",
+     "445"
+    ],
+    "values": [
+     411.0,
+     416.0,
+     404.0,
+     445.0
+    ]
+   }
+  ],
+  "title": "Prix moyens de quelques produits",
+  "topic": "prices",
+  "unit": "DZD",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "eau_minérale_(1,5_l)",
+     "label": "Eau minérale (1,5 L)",
+     "label_ar": "ماء معدني (1.5ل)",
+     "label_fr": "Eau minérale (1,5 L)"
+    },
+    {
+     "key": "semoule_(kg)",
+     "label": "Semoule (kg)",
+     "label_ar": "سميد (كغ)",
+     "label_fr": "Semoule (kg)"
+    },
+    {
+     "key": "thé_(500_g)",
+     "label": "Thé (500 g)",
+     "label_ar": "شاي (500غ)",
+     "label_fr": "Thé (500 g)"
+    },
+    {
+     "key": "sucre_(kg)",
+     "label": "Sucre (kg)",
+     "label_ar": "سكر (كغ)",
+     "label_fr": "Sucre (kg)"
+    }
+   ],
+   "title": "Produit"
+  },
+  "y_axis": {
+   "max": 500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "title": "Prix (DA)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606204,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 411.0,
+   "answer_tolerance": 10.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:eau_minérale_(1,5_l)"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Eau minérale (1,5 L) » ?"
+  },
+  {
+   "answer": "Sucre (kg)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:eau_minérale_(1,5_l)",
+    "mark:0:semoule_(kg)",
+    "mark:0:thé_(500_g)",
+    "mark:0:sucre_(kg)"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la valeur la plus élevée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000126",
+ "style": {
+  "font_size": 14,
+  "gridlines": false,
+  "height": 520,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": false,
+  "width": 760
+ },
+ "subtype": "bar_vertical"
+}

@@ -1,0 +1,439 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "المادة / Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القيم / Valeurs",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "السعر القديم (دج) / Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الكمية / Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "شاي (500غ) / Thé (500 g)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "229",
+    "value": 229
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "250",
+    "value": 250
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "2",
+    "value": 2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "زيت (ل) / Huile (L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "908",
+    "value": 908
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "912",
+    "value": 912
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "15",
+    "value": 15
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "قهوة (250غ) / Café (250 g)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "725",
+    "value": 725
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "807",
+    "value": 807
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "25",
+    "value": 25
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "سكر (كغ) / Sucre (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "570",
+    "value": 570
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "687",
+    "value": 687
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "10",
+    "value": 10
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "طماطم (كغ) / Tomates (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "409",
+    "value": 409
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "447",
+    "value": 447
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "22",
+    "value": 22
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "566",
+    "value": 566
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "553",
+    "value": 553
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "34",
+    "value": 34
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "القيم / Valeurs",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "السعر القديم (دج) / Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "الكمية / Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "المادة / Produit",
+  "rows": [
+   {
+    "label": "شاي (500غ) / Thé (500 g)",
+    "label_ar": "شاي (500غ)",
+    "label_fr": "Thé (500 g)",
+    "value_labels": [
+     "229",
+     "250",
+     "2"
+    ],
+    "values": [
+     229,
+     250,
+     2
+    ]
+   },
+   {
+    "label": "زيت (ل) / Huile (L)",
+    "label_ar": "زيت (ل)",
+    "label_fr": "Huile (L)",
+    "value_labels": [
+     "908",
+     "912",
+     "15"
+    ],
+    "values": [
+     908,
+     912,
+     15
+    ]
+   },
+   {
+    "label": "قهوة (250غ) / Café (250 g)",
+    "label_ar": "قهوة (250غ)",
+    "label_fr": "Café (250 g)",
+    "value_labels": [
+     "725",
+     "807",
+     "25"
+    ],
+    "values": [
+     725,
+     807,
+     25
+    ]
+   },
+   {
+    "label": "سكر (كغ) / Sucre (kg)",
+    "label_ar": "سكر (كغ)",
+    "label_fr": "Sucre (kg)",
+    "value_labels": [
+     "570",
+     "687",
+     "10"
+    ],
+    "values": [
+     570,
+     687,
+     10
+    ]
+   },
+   {
+    "label": "طماطم (كغ) / Tomates (kg)",
+    "label_ar": "طماطم (كغ)",
+    "label_fr": "Tomates (kg)",
+    "value_labels": [
+     "409",
+     "447",
+     "22"
+    ],
+    "values": [
+     409,
+     447,
+     22
+    ]
+   },
+   {
+    "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "label_ar": "ماء معدني (1.5ل)",
+    "label_fr": "Eau minérale (1,5 L)",
+    "value_labels": [
+     "566",
+     "553",
+     "34"
+    ],
+    "values": [
+     566,
+     553,
+     34
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "مقارنة الأسعار (بيانات وهمية) / Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606341,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 25,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Café (250 g) », colonne « Quantité » ?"
+  },
+  {
+   "answer": "Huile (L)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1",
+    "cell:4:1",
+    "cell:5:1"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Nouveau prix (DA) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000263",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 13,
+  "theme": "sand",
+  "total_row": false,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

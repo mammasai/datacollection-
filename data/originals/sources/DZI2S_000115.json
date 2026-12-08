@@ -1,0 +1,143 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "Nouvel inscrit",
+    "label_fr": "Nouvel inscrit"
+   },
+   {
+    "checked": false,
+    "label": "Boursier",
+    "label_fr": "Boursier"
+   },
+   {
+    "checked": true,
+    "label": "Résidence universitaire",
+    "label_fr": "Résidence universitaire"
+   }
+  ],
+  "form_type": "registration_form",
+  "reference": "FICT-92556",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "Nom et prénom",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "Imane VIRTUEL",
+      "value_normalized": "Imane VIRTUEL",
+      "value_type": "text"
+     },
+     {
+      "key": "Date de naissance",
+      "key_ar": "تاريخ الميلاد",
+      "key_fr": "Date de naissance",
+      "value": "05/03/2006",
+      "value_normalized": "2006-03-05",
+      "value_type": "date"
+     },
+     {
+      "key": "Wilaya de résidence",
+      "key_ar": "ولاية الإقامة",
+      "key_fr": "Wilaya de résidence",
+      "value": "Adrar",
+      "value_normalized": "Adrar",
+      "value_type": "text"
+     },
+     {
+      "key": "N° d'inscription",
+      "key_ar": "رقم التسجيل",
+      "key_fr": "N° d'inscription",
+      "value": "FICT-92556",
+      "value_normalized": "FICT-92556",
+      "value_type": "id"
+     }
+    ],
+    "title": "Informations personnelles"
+   },
+   {
+    "fields": [
+     {
+      "key": "Département",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "Informatique",
+      "value_normalized": "Informatique",
+      "value_type": "text"
+     },
+     {
+      "key": "Spécialité",
+      "key_ar": "التخصص",
+      "key_fr": "Spécialité",
+      "value": "Intelligence artificielle",
+      "value_normalized": "Intelligence artificielle",
+      "value_type": "text"
+     },
+     {
+      "key": "Niveau",
+      "key_ar": "المستوى",
+      "key_fr": "Niveau",
+      "value": "Master 2",
+      "value_normalized": "Master 2",
+      "value_type": "text"
+     },
+     {
+      "key": "Moyenne du bac",
+      "key_ar": "معدل البكالوريا",
+      "key_fr": "Moyenne du bac",
+      "value": "12,56",
+      "value_normalized": 12.56,
+      "value_type": "number"
+     }
+    ],
+    "title": "Informations pédagogiques"
+   }
+  ],
+  "title": "Fiche d'inscription universitaire (spécimen)",
+  "watermark": "SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606193,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Imane VIRTUEL",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « Nom et prénom » ?"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "fr",
+   "operation": "checkbox_state",
+   "question": "La case « Nouvel inscrit » est-elle cochée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000115",
+ "style": {
+  "font_size": 13,
+  "layout": "two_columns",
+  "theme": "sand",
+  "width": 760
+ },
+ "subtype": "registration_form"
+}

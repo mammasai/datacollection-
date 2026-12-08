@@ -1,0 +1,167 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "المادة / Produit",
+    "السعر (دج) / Prix (DA)"
+   ],
+   "rows": [
+    [
+     "خبز / Pain",
+     564.0
+    ],
+    [
+     "قهوة (250غ) / Café (250 g)",
+     252.0
+    ],
+    [
+     "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+     258.0
+    ],
+    [
+     "سميد (كغ) / Semoule (kg)",
+     498.0
+    ],
+    [
+     "عدس (كغ) / Lentilles (kg)",
+     629.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "السعر (دج) / Prix (DA)",
+    "name_ar": "السعر (دج)",
+    "name_fr": "Prix (DA)",
+    "value_labels": [
+     "564",
+     "252",
+     "258",
+     "498",
+     "629"
+    ],
+    "values": [
+     564.0,
+     252.0,
+     258.0,
+     498.0,
+     629.0
+    ]
+   }
+  ],
+  "title": "متوسط أسعار بعض المواد / Prix moyens de quelques produits",
+  "topic": "prices",
+  "unit": "DZD",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "pain",
+     "label": "خبز / Pain",
+     "label_ar": "خبز",
+     "label_fr": "Pain"
+    },
+    {
+     "key": "café_(250_g)",
+     "label": "قهوة (250غ) / Café (250 g)",
+     "label_ar": "قهوة (250غ)",
+     "label_fr": "Café (250 g)"
+    },
+    {
+     "key": "eau_minérale_(1,5_l)",
+     "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+     "label_ar": "ماء معدني (1.5ل)",
+     "label_fr": "Eau minérale (1,5 L)"
+    },
+    {
+     "key": "semoule_(kg)",
+     "label": "سميد (كغ) / Semoule (kg)",
+     "label_ar": "سميد (كغ)",
+     "label_fr": "Semoule (kg)"
+    },
+    {
+     "key": "lentilles_(kg)",
+     "label": "عدس (كغ) / Lentilles (kg)",
+     "label_ar": "عدس (كغ)",
+     "label_fr": "Lentilles (kg)"
+    }
+   ],
+   "title": "المادة / Produit"
+  },
+  "y_axis": {
+   "max": 800,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600",
+    "800"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600,
+    800
+   ],
+   "title": "السعر (دج) / Prix (DA)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606231,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 629.0,
+   "answer_tolerance": 16.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:lentilles_(kg)"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «عدس (كغ)»؟"
+  },
+  {
+   "answer": 2201.0,
+   "answer_tolerance": 80.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:pain",
+    "mark:0:café_(250_g)",
+    "mark:0:eau_minérale_(1,5_l)",
+    "mark:0:semoule_(kg)",
+    "mark:0:lentilles_(kg)"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000153",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "bar_vertical"
+}

@@ -1,0 +1,217 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "التساقط (ملم)"
+   ],
+   "rows": [
+    [
+     "مارس",
+     21.5
+    ],
+    [
+     "أفريل",
+     25.1
+    ],
+    [
+     "ماي",
+     27.9
+    ],
+    [
+     "جوان",
+     11.3
+    ],
+    [
+     "جويلية",
+     20.7
+    ],
+    [
+     "أوت",
+     30.4
+    ],
+    [
+     "سبتمبر",
+     14.5
+    ],
+    [
+     "أكتوبر",
+     19.8
+    ],
+    [
+     "نوفمبر",
+     2.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "التساقط (ملم)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "21.5",
+     "25.1",
+     "27.9",
+     "11.3",
+     "20.7",
+     "30.4",
+     "14.5",
+     "19.8",
+     "2.7"
+    ],
+    "values": [
+     21.5,
+     25.1,
+     27.9,
+     11.3,
+     20.7,
+     30.4,
+     14.5,
+     19.8,
+     2.7
+    ]
+   }
+  ],
+  "title": "التساقط الشهري",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "مارس",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "التساقط (ملم)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606124,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 19.8,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m10"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «أكتوبر»؟"
+  },
+  {
+   "answer": "أوت",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة ذات القيمة الأعلى؟"
+  }
+ ],
+ "sample_id": "DZI2S_000046",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "line"
+}

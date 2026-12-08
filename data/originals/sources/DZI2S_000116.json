@@ -1,0 +1,260 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "التساقط (ملم)"
+   ],
+   "rows": [
+    [
+     "جانفي",
+     14.1
+    ],
+    [
+     "فيفري",
+     34.2
+    ],
+    [
+     "مارس",
+     25.3
+    ],
+    [
+     "أفريل",
+     7.0
+    ],
+    [
+     "ماي",
+     22.4
+    ],
+    [
+     "جوان",
+     24.0
+    ],
+    [
+     "جويلية",
+     9.3
+    ],
+    [
+     "أوت",
+     32.1
+    ],
+    [
+     "سبتمبر",
+     17.8
+    ],
+    [
+     "أكتوبر",
+     43.6
+    ],
+    [
+     "نوفمبر",
+     41.5
+    ],
+    [
+     "ديسمبر",
+     44.8
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "التساقط (ملم)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "١٤٫١",
+     "٣٤٫٢",
+     "٢٥٫٣",
+     "٧٫٠",
+     "٢٢٫٤",
+     "٢٤٫٠",
+     "٩٫٣",
+     "٣٢٫١",
+     "١٧٫٨",
+     "٤٣٫٦",
+     "٤١٫٥",
+     "٤٤٫٨"
+    ],
+    "values": [
+     14.1,
+     34.2,
+     25.3,
+     7.0,
+     22.4,
+     24.0,
+     9.3,
+     32.1,
+     17.8,
+     43.6,
+     41.5,
+     44.8
+    ]
+   }
+  ],
+  "title": "التساقط الشهري",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m01",
+     "label": "جانفي",
+     "label_ar": "جانفي",
+     "label_fr": "janvier"
+    },
+    {
+     "key": "m02",
+     "label": "فيفري",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "ديسمبر",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 50,
+   "min": 0,
+   "tick_labels": [
+    "٠",
+    "١٠",
+    "٢٠",
+    "٣٠",
+    "٤٠",
+    "٥٠"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "title": "التساقط (ملم)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606194,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 22.4,
+   "answer_tolerance": 1.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m05"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «ماي»؟"
+  },
+  {
+   "answer": 316.1,
+   "answer_tolerance": 12.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m01",
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11",
+    "mark:0:m12"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000116",
+ "style": {
+  "font_size": 14,
+  "gridlines": false,
+  "height": 520,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "bar_vertical"
+}

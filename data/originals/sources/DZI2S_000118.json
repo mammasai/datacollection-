@@ -1,0 +1,539 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Wilaya",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Variétés",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Tantbouchte",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Ghars",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Deglet Nour",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Tamanrasset",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "4 669",
+    "value": 4669.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "3 019",
+    "value": 3019.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "5 536",
+    "value": 5536.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "El Oued",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "2 448",
+    "value": 2448.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "3 570",
+    "value": 3570.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "2 859",
+    "value": 2859.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "El M'Ghair",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "1 709",
+    "value": 1709.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "4 045",
+    "value": 4045.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "742",
+    "value": 742.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Touggourt",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "7 156",
+    "value": 7156.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "462",
+    "value": 462.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "3 663",
+    "value": 3663.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Ghardaïa",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "6 232",
+    "value": 6232.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "7 638",
+    "value": 7638.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "6 586",
+    "value": 6586.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "Laghouat",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "6 396",
+    "value": 6396.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "395",
+    "value": 395.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "7 397",
+    "value": 7397.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 8,
+    "rowspan": 1,
+    "text": "Ouargla",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "6 388",
+    "value": 6388.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "5 867",
+    "value": 5867.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "7 190",
+    "value": 7190.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 9,
+    "rowspan": 1,
+    "text": "Total",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 9,
+    "rowspan": 1,
+    "text": "34 998",
+    "value": 34998.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 9,
+    "rowspan": 1,
+    "text": "24 996",
+    "value": 24996.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 9,
+    "rowspan": 1,
+    "text": "33 973",
+    "value": 33973.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Variétés",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "Tantbouchte",
+    "label_ar": "تانتبوشت",
+    "label_fr": "Tantbouchte"
+   },
+   {
+    "label": "Ghars",
+    "label_ar": "غرس",
+    "label_fr": "Ghars"
+   },
+   {
+    "label": "Deglet Nour",
+    "label_ar": "دقلة نور",
+    "label_fr": "Deglet Nour"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 10,
+  "row_header_label": "Wilaya",
+  "rows": [
+   {
+    "label": "Tamanrasset",
+    "label_ar": "تمنراست",
+    "label_fr": "Tamanrasset",
+    "value_labels": [
+     "4 669",
+     "3 019",
+     "5 536"
+    ],
+    "values": [
+     4669.0,
+     3019.0,
+     5536.0
+    ]
+   },
+   {
+    "label": "El Oued",
+    "label_ar": "الوادي",
+    "label_fr": "El Oued",
+    "value_labels": [
+     "2 448",
+     "3 570",
+     "2 859"
+    ],
+    "values": [
+     2448.0,
+     3570.0,
+     2859.0
+    ]
+   },
+   {
+    "label": "El M'Ghair",
+    "label_ar": "المغير",
+    "label_fr": "El M'Ghair",
+    "value_labels": [
+     "1 709",
+     "4 045",
+     "742"
+    ],
+    "values": [
+     1709.0,
+     4045.0,
+     742.0
+    ]
+   },
+   {
+    "label": "Touggourt",
+    "label_ar": "تقرت",
+    "label_fr": "Touggourt",
+    "value_labels": [
+     "7 156",
+     "462",
+     "3 663"
+    ],
+    "values": [
+     7156.0,
+     462.0,
+     3663.0
+    ]
+   },
+   {
+    "label": "Ghardaïa",
+    "label_ar": "غرداية",
+    "label_fr": "Ghardaïa",
+    "value_labels": [
+     "6 232",
+     "7 638",
+     "6 586"
+    ],
+    "values": [
+     6232.0,
+     7638.0,
+     6586.0
+    ]
+   },
+   {
+    "label": "Laghouat",
+    "label_ar": "الأغواط",
+    "label_fr": "Laghouat",
+    "value_labels": [
+     "6 396",
+     "395",
+     "7 397"
+    ],
+    "values": [
+     6396.0,
+     395.0,
+     7397.0
+    ]
+   },
+   {
+    "label": "Ouargla",
+    "label_ar": "ورقلة",
+    "label_fr": "Ouargla",
+    "value_labels": [
+     "6 388",
+     "5 867",
+     "7 190"
+    ],
+    "values": [
+     6388.0,
+     5867.0,
+     7190.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Production de dattes par variété (t)",
+  "topic": "dates_by_wilaya",
+  "total": {
+   "label": "Total",
+   "value_labels": [
+    "34 998",
+    "24 996",
+    "33 973"
+   ],
+   "values": [
+    34998.0,
+    24996.0,
+    33973.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606196,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 2448.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:1:0"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « El Oued », colonne « Tantbouchte » ?"
+  },
+  {
+   "answer": "Touggourt",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0",
+    "cell:6:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Tantbouchte » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000118",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 14,
+  "theme": "dark_header",
+  "total_row": true,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

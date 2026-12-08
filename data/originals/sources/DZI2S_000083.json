@@ -1,0 +1,182 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "الولاية",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "ورقلة",
+     328.8
+    ],
+    [
+     "تمنراست",
+     430.9
+    ],
+    [
+     "غرداية",
+     180.8
+    ],
+    [
+     "الوادي",
+     73.3
+    ],
+    [
+     "تقرت",
+     186.2
+    ],
+    [
+     "المغير",
+     261.1
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "328.8",
+     "430.9",
+     "180.8",
+     "73.3",
+     "186.2",
+     "261.1"
+    ],
+    "values": [
+     328.8,
+     430.9,
+     180.8,
+     73.3,
+     186.2,
+     261.1
+    ]
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "ouargla",
+     "label": "ورقلة",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "غرداية",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "el_oued",
+     "label": "الوادي",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "el_m'ghair",
+     "label": "المغير",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    }
+   ],
+   "title": "الولاية"
+  },
+  "y_axis": {
+   "max": 500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "title": "الإنتاج (ألف طن)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606161,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 186.2,
+   "answer_tolerance": 10.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:touggourt"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «تقرت»؟"
+  },
+  {
+   "answer": 1461.1,
+   "answer_tolerance": 60.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:ouargla",
+    "mark:0:tamanrasset",
+    "mark:0:ghardaïa",
+    "mark:0:el_oued",
+    "mark:0:touggourt",
+    "mark:0:el_m'ghair"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000083",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 520,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "bar_horizontal"
+}

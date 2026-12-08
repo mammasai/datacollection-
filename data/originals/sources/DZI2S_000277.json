@@ -1,0 +1,425 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "المادة / Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السعر القديم (دج) / Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الكمية / Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "خبز / Pain",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "580",
+    "value": 580
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "685",
+    "value": 685
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2",
+    "value": 2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "774",
+    "value": 774
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "843",
+    "value": 843
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "12",
+    "value": 12
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "طماطم (كغ) / Tomates (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "949",
+    "value": 949
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1,087",
+    "value": 1087
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "30",
+    "value": 30
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "سميد (كغ) / Semoule (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "603",
+    "value": 603
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "639",
+    "value": 639
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "21",
+    "value": 21
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "أرز (كغ) / Riz (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "689",
+    "value": 689
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "703",
+    "value": 703
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "4",
+    "value": 4
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "زيت (ل) / Huile (L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "507",
+    "value": 507
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "581",
+    "value": 581
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "26",
+    "value": 26
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "السعر القديم (دج) / Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "السعر الجديد (دج) / Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "الكمية / Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "المادة / Produit",
+  "rows": [
+   {
+    "label": "خبز / Pain",
+    "label_ar": "خبز",
+    "label_fr": "Pain",
+    "value_labels": [
+     "580",
+     "685",
+     "2"
+    ],
+    "values": [
+     580,
+     685,
+     2
+    ]
+   },
+   {
+    "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+    "label_ar": "ماء معدني (1.5ل)",
+    "label_fr": "Eau minérale (1,5 L)",
+    "value_labels": [
+     "774",
+     "843",
+     "12"
+    ],
+    "values": [
+     774,
+     843,
+     12
+    ]
+   },
+   {
+    "label": "طماطم (كغ) / Tomates (kg)",
+    "label_ar": "طماطم (كغ)",
+    "label_fr": "Tomates (kg)",
+    "value_labels": [
+     "949",
+     "1,087",
+     "30"
+    ],
+    "values": [
+     949,
+     1087,
+     30
+    ]
+   },
+   {
+    "label": "سميد (كغ) / Semoule (kg)",
+    "label_ar": "سميد (كغ)",
+    "label_fr": "Semoule (kg)",
+    "value_labels": [
+     "603",
+     "639",
+     "21"
+    ],
+    "values": [
+     603,
+     639,
+     21
+    ]
+   },
+   {
+    "label": "أرز (كغ) / Riz (kg)",
+    "label_ar": "أرز (كغ)",
+    "label_fr": "Riz (kg)",
+    "value_labels": [
+     "689",
+     "703",
+     "4"
+    ],
+    "values": [
+     689,
+     703,
+     4
+    ]
+   },
+   {
+    "label": "زيت (ل) / Huile (L)",
+    "label_ar": "زيت (ل)",
+    "label_fr": "Huile (L)",
+    "value_labels": [
+     "507",
+     "581",
+     "26"
+    ],
+    "values": [
+     507,
+     581,
+     26
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "مقارنة الأسعار (بيانات وهمية) / Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606355,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 26,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:5:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Huile (L) », colonne « Quantité » ?"
+  },
+  {
+   "answer": "Tomates (kg)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Ancien prix (DA) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000277",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 13,
+  "theme": "pastel",
+  "total_row": false,
+  "width": 960,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

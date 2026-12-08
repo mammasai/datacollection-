@@ -1,0 +1,477 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Wilaya",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Degla Beida",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Deglet Nour",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Mech Degla",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Biskra",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "5 960",
+    "value": 5960.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "6 917",
+    "value": 6917.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "5 225",
+    "value": 5225.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Tamanrasset",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7 742",
+    "value": 7742.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "5 323",
+    "value": 5323.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "6 034",
+    "value": 6034.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Touggourt",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "6 725",
+    "value": 6725.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "5 884",
+    "value": 5884.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "6 074",
+    "value": 6074.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "El Oued",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "2 760",
+    "value": 2760.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "7 220",
+    "value": 7220.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "3 664",
+    "value": 3664.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Adrar",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "1 050",
+    "value": 1050.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "4 871",
+    "value": 4871.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "3 250",
+    "value": 3250.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Ouargla",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "376",
+    "value": 376.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "4 394",
+    "value": 4394.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "6 880",
+    "value": 6880.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "El M'Ghair",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "6 436",
+    "value": 6436.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "6 892",
+    "value": 6892.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "3 836",
+    "value": 3836.0
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "Degla Beida",
+    "label_ar": "دقلة بيضاء",
+    "label_fr": "Degla Beida"
+   },
+   {
+    "label": "Deglet Nour",
+    "label_ar": "دقلة نور",
+    "label_fr": "Deglet Nour"
+   },
+   {
+    "label": "Mech Degla",
+    "label_ar": "مش دقلة",
+    "label_fr": "Mech Degla"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "Wilaya",
+  "rows": [
+   {
+    "label": "Biskra",
+    "label_ar": "بسكرة",
+    "label_fr": "Biskra",
+    "value_labels": [
+     "5 960",
+     "6 917",
+     "5 225"
+    ],
+    "values": [
+     5960.0,
+     6917.0,
+     5225.0
+    ]
+   },
+   {
+    "label": "Tamanrasset",
+    "label_ar": "تمنراست",
+    "label_fr": "Tamanrasset",
+    "value_labels": [
+     "7 742",
+     "5 323",
+     "6 034"
+    ],
+    "values": [
+     7742.0,
+     5323.0,
+     6034.0
+    ]
+   },
+   {
+    "label": "Touggourt",
+    "label_ar": "تقرت",
+    "label_fr": "Touggourt",
+    "value_labels": [
+     "6 725",
+     "5 884",
+     "6 074"
+    ],
+    "values": [
+     6725.0,
+     5884.0,
+     6074.0
+    ]
+   },
+   {
+    "label": "El Oued",
+    "label_ar": "الوادي",
+    "label_fr": "El Oued",
+    "value_labels": [
+     "2 760",
+     "7 220",
+     "3 664"
+    ],
+    "values": [
+     2760.0,
+     7220.0,
+     3664.0
+    ]
+   },
+   {
+    "label": "Adrar",
+    "label_ar": "أدرار",
+    "label_fr": "Adrar",
+    "value_labels": [
+     "1 050",
+     "4 871",
+     "3 250"
+    ],
+    "values": [
+     1050.0,
+     4871.0,
+     3250.0
+    ]
+   },
+   {
+    "label": "Ouargla",
+    "label_ar": "ورقلة",
+    "label_fr": "Ouargla",
+    "value_labels": [
+     "376",
+     "4 394",
+     "6 880"
+    ],
+    "values": [
+     376.0,
+     4394.0,
+     6880.0
+    ]
+   },
+   {
+    "label": "El M'Ghair",
+    "label_ar": "المغير",
+    "label_fr": "El M'Ghair",
+    "value_labels": [
+     "6 436",
+     "6 892",
+     "3 836"
+    ],
+    "values": [
+     6436.0,
+     6892.0,
+     3836.0
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "Production de dattes par variété (t)",
+  "topic": "dates_by_wilaya",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606165,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 6725.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:0"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Touggourt », colonne « Degla Beida » ?"
+  },
+  {
+   "answer": "Tamanrasset",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0",
+    "cell:6:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Degla Beida » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000087",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 15,
+  "theme": "mono",
+  "total_row": false,
+  "width": 960,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

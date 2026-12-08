@@ -1,0 +1,163 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "Pluie (mm)"
+   ],
+   "rows": [
+    [
+     "avril",
+     8.8
+    ],
+    [
+     "mai",
+     27.3
+    ],
+    [
+     "juin",
+     28.9
+    ],
+    [
+     "juillet",
+     7.9
+    ],
+    [
+     "août",
+     6.2
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Pluie (mm)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "8,8",
+     "27,3",
+     "28,9",
+     "7,9",
+     "6,2"
+    ],
+    "values": [
+     8.8,
+     27.3,
+     28.9,
+     7.9,
+     6.2
+    ]
+   }
+  ],
+  "title": "Pluviométrie mensuelle",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 30,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "title": "Pluie (mm)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606364,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 8.8,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « avril » ?"
+  },
+  {
+   "answer": "août",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08"
+   ],
+   "language": "fr",
+   "operation": "argmin",
+   "question": "Quelle catégorie a la valeur la plus faible ?"
+  }
+ ],
+ "sample_id": "DZI2S_000286",
+ "style": {
+  "font_size": 12,
+  "gridlines": false,
+  "height": 480,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_horizontal"
+}

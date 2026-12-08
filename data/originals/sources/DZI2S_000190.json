@@ -1,0 +1,477 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Riz (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "700",
+    "value": 700
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "839",
+    "value": 839
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "17",
+    "value": 17
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Dattes (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "195",
+    "value": 195
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "282",
+    "value": 282
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "38",
+    "value": 38
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Huile (L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "472",
+    "value": 472
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "566",
+    "value": 566
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "13",
+    "value": 13
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Tomates (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "235",
+    "value": 235
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "311",
+    "value": 311
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "20",
+    "value": 20
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Lentilles (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "361",
+    "value": 361
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "380",
+    "value": 380
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "40",
+    "value": 40
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Semoule (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "29",
+    "value": 29
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "177",
+    "value": 177
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "22",
+    "value": 22
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "Thé (500 g)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "397",
+    "value": 397
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "379",
+    "value": 379
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "38",
+    "value": 38
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "Produit",
+  "rows": [
+   {
+    "label": "Riz (kg)",
+    "label_ar": "أرز (كغ)",
+    "label_fr": "Riz (kg)",
+    "value_labels": [
+     "700",
+     "839",
+     "17"
+    ],
+    "values": [
+     700,
+     839,
+     17
+    ]
+   },
+   {
+    "label": "Dattes (kg)",
+    "label_ar": "تمر (كغ)",
+    "label_fr": "Dattes (kg)",
+    "value_labels": [
+     "195",
+     "282",
+     "38"
+    ],
+    "values": [
+     195,
+     282,
+     38
+    ]
+   },
+   {
+    "label": "Huile (L)",
+    "label_ar": "زيت (ل)",
+    "label_fr": "Huile (L)",
+    "value_labels": [
+     "472",
+     "566",
+     "13"
+    ],
+    "values": [
+     472,
+     566,
+     13
+    ]
+   },
+   {
+    "label": "Tomates (kg)",
+    "label_ar": "طماطم (كغ)",
+    "label_fr": "Tomates (kg)",
+    "value_labels": [
+     "235",
+     "311",
+     "20"
+    ],
+    "values": [
+     235,
+     311,
+     20
+    ]
+   },
+   {
+    "label": "Lentilles (kg)",
+    "label_ar": "عدس (كغ)",
+    "label_fr": "Lentilles (kg)",
+    "value_labels": [
+     "361",
+     "380",
+     "40"
+    ],
+    "values": [
+     361,
+     380,
+     40
+    ]
+   },
+   {
+    "label": "Semoule (kg)",
+    "label_ar": "سميد (كغ)",
+    "label_fr": "Semoule (kg)",
+    "value_labels": [
+     "29",
+     "177",
+     "22"
+    ],
+    "values": [
+     29,
+     177,
+     22
+    ]
+   },
+   {
+    "label": "Thé (500 g)",
+    "label_ar": "شاي (500غ)",
+    "label_fr": "Thé (500 g)",
+    "value_labels": [
+     "397",
+     "379",
+     "38"
+    ],
+    "values": [
+     397,
+     379,
+     38
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606268,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 839,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:0:1"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Riz (kg) », colonne « Nouveau prix (DA) » ?"
+  },
+  {
+   "answer": "Lentilles (kg)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2",
+    "cell:5:2",
+    "cell:6:2"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Quantité » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000190",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 13,
+  "theme": "classic",
+  "total_row": false,
+  "width": 960,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

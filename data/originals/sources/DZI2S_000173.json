@@ -1,0 +1,191 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "Consommation (MWh)"
+   ],
+   "rows": [
+    [
+     "mai",
+     153.0
+    ],
+    [
+     "juin",
+     1088.0
+    ],
+    [
+     "juillet",
+     1635.0
+    ],
+    [
+     "août",
+     1454.0
+    ],
+    [
+     "septembre",
+     369.0
+    ],
+    [
+     "octobre",
+     1692.0
+    ],
+    [
+     "novembre",
+     1744.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "Consommation (MWh)",
+    "name_ar": "الاستهلاك (ميغاواط ساعي)",
+    "name_fr": "Consommation (MWh)",
+    "value_labels": [
+     "153",
+     "1 088",
+     "1 635",
+     "1 454",
+     "369",
+     "1 692",
+     "1 744"
+    ],
+    "values": [
+     153.0,
+     1088.0,
+     1635.0,
+     1454.0,
+     369.0,
+     1692.0,
+     1744.0
+    ]
+   }
+  ],
+  "title": "Consommation mensuelle d'électricité",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1 000",
+    "1 500",
+    "2 000"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "Consommation (MWh)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606251,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 1088.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m06"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « juin » ?"
+  },
+  {
+   "answer": "novembre",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la valeur la plus élevée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000173",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "line"
+}

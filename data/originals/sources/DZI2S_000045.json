@@ -1,0 +1,180 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "الولاية",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "بسكرة",
+     298.9
+    ],
+    [
+     "غرداية",
+     232.9
+    ],
+    [
+     "تمنراست",
+     230.0
+    ],
+    [
+     "الأغواط",
+     422.8
+    ],
+    [
+     "أدرار",
+     420.7
+    ],
+    [
+     "تقرت",
+     333.1
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "298.9",
+     "232.9",
+     "230.0",
+     "422.8",
+     "420.7",
+     "333.1"
+    ],
+    "values": [
+     298.9,
+     232.9,
+     230.0,
+     422.8,
+     420.7,
+     333.1
+    ]
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "biskra",
+     "label": "بسكرة",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "غرداية",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "laghouat",
+     "label": "الأغواط",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "adrar",
+     "label": "أدرار",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    }
+   ],
+   "title": "الولاية"
+  },
+  "y_axis": {
+   "max": 500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "title": "الإنتاج (ألف طن)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606123,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 420.7,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:adrar"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «أدرار»؟"
+  },
+  {
+   "answer": "تمنراست",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:biskra",
+    "mark:0:ghardaïa",
+    "mark:0:tamanrasset",
+    "mark:0:laghouat",
+    "mark:0:adrar",
+    "mark:0:touggourt"
+   ],
+   "language": "ar",
+   "operation": "argmin",
+   "question": "ما هي الفئة ذات القيمة الأدنى؟"
+  }
+ ],
+ "sample_id": "DZI2S_000045",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "bar_horizontal"
+}

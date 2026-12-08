@@ -1,0 +1,140 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "Catégorie",
+    "Touristes (milliers)"
+   ],
+   "rows": [
+    [
+     "2016",
+     109.2
+    ],
+    [
+     "2017",
+     80.0
+    ],
+    [
+     "2018",
+     63.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Touristes (milliers)",
+    "name_ar": "السياح (بالآلاف)",
+    "name_fr": "Touristes (milliers)",
+    "value_labels": [
+     "109,2",
+     "80,0",
+     "63,7"
+    ],
+    "values": [
+     109.2,
+     80.0,
+     63.7
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "2016",
+    "label": "2016",
+    "percent": 43.2,
+    "percent_label": "43,2%",
+    "value": 109.2
+   },
+   {
+    "key": "2017",
+    "label": "2017",
+    "percent": 31.6,
+    "percent_label": "31,6%",
+    "value": 80.0
+   },
+   {
+    "key": "2018",
+    "label": "2018",
+    "percent": 25.2,
+    "percent_label": "25,2%",
+    "value": 63.7
+   }
+  ],
+  "title": "Arrivées touristiques",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2016",
+     "label": "2016",
+     "label_ar": "2016",
+     "label_fr": "2016"
+    },
+    {
+     "key": "2017",
+     "label": "2017",
+     "label_ar": "2017",
+     "label_fr": "2017"
+    },
+    {
+     "key": "2018",
+     "label": "2018",
+     "label_ar": "2018",
+     "label_fr": "2018"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606097,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 43.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:2016"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le pourcentage de « 2016 » ?"
+  },
+  {
+   "answer": "2016",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:2016",
+    "slice:2017",
+    "slice:2018"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la plus grande part ?"
+  }
+ ],
+ "sample_id": "DZI2S_000019",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 480,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "pie"
+}

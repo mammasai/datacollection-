@@ -1,0 +1,250 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "السنة",
+    "ورقلة",
+    "وهران",
+    "الجزائر"
+   ],
+   "rows": [
+    [
+     "2019",
+     200.2,
+     226.2,
+     68.1
+    ],
+    [
+     "2020",
+     327.7,
+     356.6,
+     229.9
+    ],
+    [
+     "2021",
+     244.4,
+     558.0,
+     312.8
+    ],
+    [
+     "2022",
+     256.3,
+     303.1,
+     587.6
+    ],
+    [
+     "2023",
+     216.0,
+     229.2,
+     301.8
+    ],
+    [
+     "2024",
+     438.7,
+     362.2,
+     571.1
+    ],
+    [
+     "2025",
+     621.5,
+     89.0,
+     318.6
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "ورقلة",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "200.2",
+     "327.7",
+     "244.4",
+     "256.3",
+     "216.0",
+     "438.7",
+     "621.5"
+    ],
+    "values": [
+     200.2,
+     327.7,
+     244.4,
+     256.3,
+     216.0,
+     438.7,
+     621.5
+    ]
+   },
+   {
+    "name": "وهران",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "226.2",
+     "356.6",
+     "558.0",
+     "303.1",
+     "229.2",
+     "362.2",
+     "89.0"
+    ],
+    "values": [
+     226.2,
+     356.6,
+     558.0,
+     303.1,
+     229.2,
+     362.2,
+     89.0
+    ]
+   },
+   {
+    "name": "الجزائر",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "68.1",
+     "229.9",
+     "312.8",
+     "587.6",
+     "301.8",
+     "571.1",
+     "318.6"
+    ],
+    "values": [
+     68.1,
+     229.9,
+     312.8,
+     587.6,
+     301.8,
+     571.1,
+     318.6
+    ]
+   }
+  ],
+  "title": "مشتركو الإنترنت",
+  "topic": "internet",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    },
+    {
+     "key": "2024",
+     "label": "2024",
+     "label_ar": "2024",
+     "label_fr": "2024"
+    },
+    {
+     "key": "2025",
+     "label": "2025",
+     "label_ar": "2025",
+     "label_fr": "2025"
+    }
+   ],
+   "title": "السنة"
+  },
+  "y_axis": {
+   "max": 800,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600",
+    "800"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600,
+    800
+   ],
+   "title": "المشتركون (بالآلاف)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606181,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 216.0,
+   "answer_tolerance": 16.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2023"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «2023» في السلسلة «ورقلة»؟"
+  },
+  {
+   "answer": 405.5,
+   "answer_tolerance": 32.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2023",
+    "mark:0:2025"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "difference",
+   "question": "ما مقدار الفرق بين قيمة «2023» وقيمة «2025» في «ورقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000103",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "line"
+}

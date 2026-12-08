@@ -1,0 +1,373 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Mois",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Min (°C)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Max (°C)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Moy. (°C)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "mai",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "23,2",
+    "value": 23.2
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "37,3",
+    "value": 37.3
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "30,2",
+    "value": 30.2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "juin",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "25,9",
+    "value": 25.9
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "38,7",
+    "value": 38.7
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "32,3",
+    "value": 32.3
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "juillet",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "28,6",
+    "value": 28.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "39,8",
+    "value": 39.8
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "34,2",
+    "value": 34.2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "août",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "26,6",
+    "value": 26.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "41,6",
+    "value": 41.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "34,1",
+    "value": 34.1
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "septembre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "23,1",
+    "value": 23.1
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "38,2",
+    "value": 38.2
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "30,7",
+    "value": 30.7
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "Min (°C)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "Max (°C)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "Moy. (°C)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "Mois",
+  "rows": [
+   {
+    "label": "mai",
+    "label_ar": "ماي",
+    "label_fr": "mai",
+    "value_labels": [
+     "23,2",
+     "37,3",
+     "30,2"
+    ],
+    "values": [
+     23.2,
+     37.3,
+     30.2
+    ]
+   },
+   {
+    "label": "juin",
+    "label_ar": "جوان",
+    "label_fr": "juin",
+    "value_labels": [
+     "25,9",
+     "38,7",
+     "32,3"
+    ],
+    "values": [
+     25.9,
+     38.7,
+     32.3
+    ]
+   },
+   {
+    "label": "juillet",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "28,6",
+     "39,8",
+     "34,2"
+    ],
+    "values": [
+     28.6,
+     39.8,
+     34.2
+    ]
+   },
+   {
+    "label": "août",
+    "label_ar": "أوت",
+    "label_fr": "août",
+    "value_labels": [
+     "26,6",
+     "41,6",
+     "34,1"
+    ],
+    "values": [
+     26.6,
+     41.6,
+     34.1
+    ]
+   },
+   {
+    "label": "septembre",
+    "label_ar": "سبتمبر",
+    "label_fr": "septembre",
+    "value_labels": [
+     "23,1",
+     "38,2",
+     "30,7"
+    ],
+    "values": [
+     23.1,
+     38.2,
+     30.7
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "Températures à Ghardaïa",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606367,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 23.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:0:0"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « mai », colonne « Min (°C) » ?"
+  },
+  {
+   "answer": "août",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1",
+    "cell:4:1"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Max (°C) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000289",
+ "style": {
+  "borders": "all",
+  "font_size": 13,
+  "theme": "dark_header",
+  "total_row": false,
+  "width": 860,
+  "zebra": true
+ },
+ "subtype": "simple_table"
+}

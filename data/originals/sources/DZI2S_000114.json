@@ -1,0 +1,169 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "دفع نقدي",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": true,
+    "label": "دفع بالبطاقة",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة",
+    "الكمية",
+    "سعر الوحدة (دج)",
+    "المبلغ (دج)"
+   ],
+   "items": [
+    {
+     "amount": 395,
+     "amount_label": "٣٩٥٫٠٠",
+     "label": "عدس (كغ)",
+     "label_fr": "Lentilles (kg)",
+     "qty": 1,
+     "qty_label": "١",
+     "unit_price": 395,
+     "unit_price_label": "٣٩٥٫٠٠"
+    },
+    {
+     "amount": 266,
+     "amount_label": "٢٦٦٫٠٠",
+     "label": "سميد (كغ)",
+     "label_fr": "Semoule (kg)",
+     "qty": 1,
+     "qty_label": "١",
+     "unit_price": 266,
+     "unit_price_label": "٢٦٦٫٠٠"
+    },
+    {
+     "amount": 392,
+     "amount_label": "٣٩٢٫٠٠",
+     "label": "خبز",
+     "label_fr": "Pain",
+     "qty": 4,
+     "qty_label": "٤",
+     "unit_price": 98,
+     "unit_price_label": "٩٨٫٠٠"
+    },
+    {
+     "amount": 322,
+     "amount_label": "٣٢٢٫٠٠",
+     "label": "تمر (كغ)",
+     "label_fr": "Dattes (kg)",
+     "qty": 1,
+     "qty_label": "١",
+     "unit_price": 322,
+     "unit_price_label": "٣٢٢٫٠٠"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "١٬٣٧٥٫٠٠",
+     "value_normalized": 1375,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19%",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "٢٦١٫٢٥",
+     "value_normalized": 261.25,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "١٬٦٣٦٫٢٥",
+     "value_normalized": 1636.25,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-40508",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-40508",
+      "value_normalized": "FICT-40508",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "٠١/٠٨/٢٠٢٦",
+      "value_normalized": "2026-08-01",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "إسحاق افتراضي",
+      "value_normalized": "Ishak VIRTUEL",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606192,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "٠١/٠٨/٢٠٢٦",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:1"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «التاريخ»؟"
+  },
+  {
+   "answer": 1636.25,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هو المبلغ الإجمالي بكل الرسوم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000114",
+ "style": {
+  "font_size": 15,
+  "layout": "one_column",
+  "theme": "sand",
+  "width": 820
+ },
+ "subtype": "invoice"
+}

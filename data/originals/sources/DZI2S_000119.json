@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "نعم",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "لا",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "f"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "بداية"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "البحث في الفهرس"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "طلب الكتاب"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "الكتاب متوفر؟"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "تسجيل الإعارة"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "استلام الكتاب"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "الحجز في قائمة الانتظار"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "نهاية"
+   }
+  ],
+  "title": "استعارة كتاب"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606197,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "طلب الكتاب",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "ar",
+   "operation": "next_step",
+   "question": "ما هي الخطوة الموالية لـ «البحث في الفهرس»؟"
+  },
+  {
+   "answer": "الحجز في قائمة الانتظار",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "ar",
+   "operation": "branch",
+   "question": "ماذا يحدث إذا كان الجواب «لا» عند «الكتاب متوفر؟»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000119",
+ "style": {
+  "font_size": 13,
+  "node_shape": "rounded",
+  "theme": "classic",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

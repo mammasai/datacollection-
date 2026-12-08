@@ -1,0 +1,127 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "استلام شخصي",
+    "label_fr": "Retrait en personne"
+   },
+   {
+    "checked": false,
+    "label": "إرسال إلكتروني",
+    "label_fr": "Envoi électronique"
+   },
+   {
+    "checked": false,
+    "label": "مستعجل",
+    "label_fr": "Urgent"
+   }
+  ],
+  "form_type": "request_form",
+  "reference": "FICT-78164",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "إيمان وهمي",
+      "value_normalized": "Imane FANTÔME",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم الطالب",
+      "key_ar": "رقم الطالب",
+      "key_fr": "Matricule",
+      "value": "FICT-78164",
+      "value_normalized": "FICT-78164",
+      "value_type": "id"
+     },
+     {
+      "key": "القسم",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الري",
+      "value_normalized": "Hydraulique",
+      "value_type": "text"
+     }
+    ],
+    "title": "صاحب الطلب"
+   },
+   {
+    "fields": [
+     {
+      "key": "الوثيقة المطلوبة",
+      "key_ar": "الوثيقة المطلوبة",
+      "key_fr": "Document demandé",
+      "value": "بطاقة طالب",
+      "value_normalized": "Carte d'étudiant",
+      "value_type": "text"
+     },
+     {
+      "key": "عدد النسخ",
+      "key_ar": "عدد النسخ",
+      "key_fr": "Nombre de copies",
+      "value": "٤",
+      "value_normalized": 4,
+      "value_type": "number"
+     },
+     {
+      "key": "تاريخ الطلب",
+      "key_ar": "تاريخ الطلب",
+      "key_fr": "Date de la demande",
+      "value": "١٢/٠٥/٢٠٢٦",
+      "value_normalized": "2026-05-12",
+      "value_type": "date"
+     }
+    ],
+    "title": "موضوع الطلب"
+   }
+  ],
+  "title": "طلب وثيقة إدارية (نموذج وهمي)",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606180,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "إيمان وهمي",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «الاسم واللقب»؟"
+  },
+  {
+   "answer": true,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "ar",
+   "operation": "checkbox_state",
+   "question": "هل الخانة «استلام شخصي» مؤشر عليها؟"
+  }
+ ],
+ "sample_id": "DZI2S_000102",
+ "style": {
+  "font_size": 13,
+  "layout": "two_columns",
+  "theme": "sand",
+  "width": 900
+ },
+ "subtype": "request_form"
+}

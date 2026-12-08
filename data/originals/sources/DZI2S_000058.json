@@ -1,0 +1,254 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "2023",
+    "2024"
+   ],
+   "rows": [
+    [
+     "مارس",
+     1860.0,
+     1865.0
+    ],
+    [
+     "أفريل",
+     1340.0,
+     801.0
+    ],
+    [
+     "ماي",
+     585.0,
+     1119.0
+    ],
+    [
+     "جوان",
+     390.0,
+     894.0
+    ],
+    [
+     "جويلية",
+     191.0,
+     1090.0
+    ],
+    [
+     "أوت",
+     676.0,
+     1119.0
+    ],
+    [
+     "سبتمبر",
+     1727.0,
+     831.0
+    ],
+    [
+     "أكتوبر",
+     1125.0,
+     1423.0
+    ],
+    [
+     "نوفمبر",
+     422.0,
+     656.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "2023",
+    "name_ar": "2023",
+    "name_fr": "2023",
+    "value_labels": [
+     "١٬٨٦٠",
+     "١٬٣٤٠",
+     "٥٨٥",
+     "٣٩٠",
+     "١٩١",
+     "٦٧٦",
+     "١٬٧٢٧",
+     "١٬١٢٥",
+     "٤٢٢"
+    ],
+    "values": [
+     1860.0,
+     1340.0,
+     585.0,
+     390.0,
+     191.0,
+     676.0,
+     1727.0,
+     1125.0,
+     422.0
+    ]
+   },
+   {
+    "name": "2024",
+    "name_ar": "2024",
+    "name_fr": "2024",
+    "value_labels": [
+     "١٬٨٦٥",
+     "٨٠١",
+     "١٬١١٩",
+     "٨٩٤",
+     "١٬٠٩٠",
+     "١٬١١٩",
+     "٨٣١",
+     "١٬٤٢٣",
+     "٦٥٦"
+    ],
+    "values": [
+     1865.0,
+     801.0,
+     1119.0,
+     894.0,
+     1090.0,
+     1119.0,
+     831.0,
+     1423.0,
+     656.0
+    ]
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "مارس",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "٠",
+    "٥٠٠",
+    "١٬٠٠٠",
+    "١٬٥٠٠",
+    "٢٬٠٠٠"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "الاستهلاك (ميغاواط ساعي)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606136,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 191.0,
+   "answer_tolerance": 40.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m07"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «جويلية» في السلسلة «2023»؟"
+  },
+  {
+   "answer": "مارس",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة ذات القيمة الأعلى في «2023»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000058",
+ "style": {
+  "font_size": 12,
+  "gridlines": false,
+  "height": 480,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "line"
+}

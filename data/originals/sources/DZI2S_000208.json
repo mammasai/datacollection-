@@ -1,0 +1,373 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الشهر",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الدنيا (°م)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القصوى (°م)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "المتوسط (°م)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "ماي",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "٢١٫١",
+    "value": 21.1
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "٣٦٫٦",
+    "value": 36.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "٢٨٫٩",
+    "value": 28.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "جوان",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٢٨٫٣",
+    "value": 28.3
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٤١٫٩",
+    "value": 41.9
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٣٥٫١",
+    "value": 35.1
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "جويلية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٢٩٫٦",
+    "value": 29.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٤٢٫٩",
+    "value": 42.9
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٣٦٫٢",
+    "value": 36.2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "أوت",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٢٥٫١",
+    "value": 25.1
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٣٨٫٩",
+    "value": 38.9
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٣٢٫٠",
+    "value": 32.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "سبتمبر",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٠٫٦",
+    "value": 20.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٣٤٫٦",
+    "value": 34.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٧٫٦",
+    "value": 27.6
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "الدنيا (°م)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "القصوى (°م)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "المتوسط (°م)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "الشهر",
+  "rows": [
+   {
+    "label": "ماي",
+    "label_ar": "ماي",
+    "label_fr": "mai",
+    "value_labels": [
+     "٢١٫١",
+     "٣٦٫٦",
+     "٢٨٫٩"
+    ],
+    "values": [
+     21.1,
+     36.6,
+     28.9
+    ]
+   },
+   {
+    "label": "جوان",
+    "label_ar": "جوان",
+    "label_fr": "juin",
+    "value_labels": [
+     "٢٨٫٣",
+     "٤١٫٩",
+     "٣٥٫١"
+    ],
+    "values": [
+     28.3,
+     41.9,
+     35.1
+    ]
+   },
+   {
+    "label": "جويلية",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "٢٩٫٦",
+     "٤٢٫٩",
+     "٣٦٫٢"
+    ],
+    "values": [
+     29.6,
+     42.9,
+     36.2
+    ]
+   },
+   {
+    "label": "أوت",
+    "label_ar": "أوت",
+    "label_fr": "août",
+    "value_labels": [
+     "٢٥٫١",
+     "٣٨٫٩",
+     "٣٢٫٠"
+    ],
+    "values": [
+     25.1,
+     38.9,
+     32.0
+    ]
+   },
+   {
+    "label": "سبتمبر",
+    "label_ar": "سبتمبر",
+    "label_fr": "septembre",
+    "value_labels": [
+     "٢٠٫٦",
+     "٣٤٫٦",
+     "٢٧٫٦"
+    ],
+    "values": [
+     20.6,
+     34.6,
+     27.6
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "درجات الحرارة في الأغواط",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606286,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 25.1,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:3:0"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «أوت» والعمود «الدنيا (°م)»؟"
+  },
+  {
+   "answer": "جويلية",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «الدنيا (°م)»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000208",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 13,
+  "theme": "classic",
+  "total_row": false,
+  "width": 860,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

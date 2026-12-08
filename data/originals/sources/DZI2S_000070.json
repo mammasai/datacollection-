@@ -1,0 +1,190 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "المادة / Produit",
+    "السعر (دج) / Prix (DA)"
+   ],
+   "rows": [
+    [
+     "طماطم (كغ) / Tomates (kg)",
+     866.0
+    ],
+    [
+     "أرز (كغ) / Riz (kg)",
+     834.0
+    ],
+    [
+     "سكر (كغ) / Sucre (kg)",
+     119.0
+    ],
+    [
+     "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+     453.0
+    ],
+    [
+     "شاي (500غ) / Thé (500 g)",
+     297.0
+    ],
+    [
+     "حليب (ل) / Lait (L)",
+     494.0
+    ],
+    [
+     "قهوة (250غ) / Café (250 g)",
+     218.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "السعر (دج) / Prix (DA)",
+    "name_ar": "السعر (دج)",
+    "name_fr": "Prix (DA)",
+    "value_labels": [
+     "866",
+     "834",
+     "119",
+     "453",
+     "297",
+     "494",
+     "218"
+    ],
+    "values": [
+     866.0,
+     834.0,
+     119.0,
+     453.0,
+     297.0,
+     494.0,
+     218.0
+    ]
+   }
+  ],
+  "title": "متوسط أسعار بعض المواد / Prix moyens de quelques produits",
+  "topic": "prices",
+  "unit": "DZD",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "tomates_(kg)",
+     "label": "طماطم (كغ) / Tomates (kg)",
+     "label_ar": "طماطم (كغ)",
+     "label_fr": "Tomates (kg)"
+    },
+    {
+     "key": "riz_(kg)",
+     "label": "أرز (كغ) / Riz (kg)",
+     "label_ar": "أرز (كغ)",
+     "label_fr": "Riz (kg)"
+    },
+    {
+     "key": "sucre_(kg)",
+     "label": "سكر (كغ) / Sucre (kg)",
+     "label_ar": "سكر (كغ)",
+     "label_fr": "Sucre (kg)"
+    },
+    {
+     "key": "eau_minérale_(1,5_l)",
+     "label": "ماء معدني (1.5ل) / Eau minérale (1,5 L)",
+     "label_ar": "ماء معدني (1.5ل)",
+     "label_fr": "Eau minérale (1,5 L)"
+    },
+    {
+     "key": "thé_(500_g)",
+     "label": "شاي (500غ) / Thé (500 g)",
+     "label_ar": "شاي (500غ)",
+     "label_fr": "Thé (500 g)"
+    },
+    {
+     "key": "lait_(l)",
+     "label": "حليب (ل) / Lait (L)",
+     "label_ar": "حليب (ل)",
+     "label_fr": "Lait (L)"
+    },
+    {
+     "key": "café_(250_g)",
+     "label": "قهوة (250غ) / Café (250 g)",
+     "label_ar": "قهوة (250غ)",
+     "label_fr": "Café (250 g)"
+    }
+   ],
+   "title": "المادة / Produit"
+  },
+  "y_axis": {
+   "max": 1000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600",
+    "800",
+    "1,000"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+   ],
+   "title": "السعر (دج) / Prix (DA)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606148,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 297.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:thé_(500_g)"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Thé (500 g) » ?"
+  },
+  {
+   "answer": 375.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:sucre_(kg)",
+    "mark:0:lait_(l)"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "difference",
+   "question": "Quel est l'écart entre « Sucre (kg) » et « Lait (L) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000070",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "bar_horizontal"
+}

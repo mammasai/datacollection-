@@ -1,0 +1,439 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "الشهر / Mois",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "درجة الحرارة / Température",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الدنيا (°م) / Min (°C)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "القصوى (°م) / Max (°C)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "المتوسط (°م) / Moy. (°C)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "جويلية / juillet",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "27.9",
+    "value": 27.9
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "39.9",
+    "value": 39.9
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "33.9",
+    "value": 33.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "أوت / août",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "27.5",
+    "value": 27.5
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "38.6",
+    "value": 38.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "33.0",
+    "value": 33.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "سبتمبر / septembre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "21.8",
+    "value": 21.8
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "34.0",
+    "value": 34.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "27.9",
+    "value": 27.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "أكتوبر / octobre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "16.4",
+    "value": 16.4
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "31.6",
+    "value": 31.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "24.0",
+    "value": 24.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "نوفمبر / novembre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "11.9",
+    "value": 11.9
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "24.0",
+    "value": 24.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "17.9",
+    "value": 17.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "ديسمبر / décembre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "5.4",
+    "value": 5.4
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "17.2",
+    "value": 17.2
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "11.3",
+    "value": 11.3
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "درجة الحرارة / Température",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "الدنيا (°م) / Min (°C)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "القصوى (°م) / Max (°C)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "المتوسط (°م) / Moy. (°C)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "الشهر / Mois",
+  "rows": [
+   {
+    "label": "جويلية / juillet",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "27.9",
+     "39.9",
+     "33.9"
+    ],
+    "values": [
+     27.9,
+     39.9,
+     33.9
+    ]
+   },
+   {
+    "label": "أوت / août",
+    "label_ar": "أوت",
+    "label_fr": "août",
+    "value_labels": [
+     "27.5",
+     "38.6",
+     "33.0"
+    ],
+    "values": [
+     27.5,
+     38.6,
+     33.0
+    ]
+   },
+   {
+    "label": "سبتمبر / septembre",
+    "label_ar": "سبتمبر",
+    "label_fr": "septembre",
+    "value_labels": [
+     "21.8",
+     "34.0",
+     "27.9"
+    ],
+    "values": [
+     21.8,
+     34.0,
+     27.9
+    ]
+   },
+   {
+    "label": "أكتوبر / octobre",
+    "label_ar": "أكتوبر",
+    "label_fr": "octobre",
+    "value_labels": [
+     "16.4",
+     "31.6",
+     "24.0"
+    ],
+    "values": [
+     16.4,
+     31.6,
+     24.0
+    ]
+   },
+   {
+    "label": "نوفمبر / novembre",
+    "label_ar": "نوفمبر",
+    "label_fr": "novembre",
+    "value_labels": [
+     "11.9",
+     "24.0",
+     "17.9"
+    ],
+    "values": [
+     11.9,
+     24.0,
+     17.9
+    ]
+   },
+   {
+    "label": "ديسمبر / décembre",
+    "label_ar": "ديسمبر",
+    "label_fr": "décembre",
+    "value_labels": [
+     "5.4",
+     "17.2",
+     "11.3"
+    ],
+    "values": [
+     5.4,
+     17.2,
+     11.3
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "درجات الحرارة في المغير / Températures à El M'Ghair",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606087,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 33.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:1:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « août », colonne « Moy. (°C) » ?"
+  },
+  {
+   "answer": "juillet",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2",
+    "cell:5:2"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Moy. (°C) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000009",
+ "style": {
+  "borders": "all",
+  "font_size": 15,
+  "theme": "mono",
+  "total_row": false,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

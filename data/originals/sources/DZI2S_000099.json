@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "Oui",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "Non",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "f"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "Début"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "Mesure de l'humidité du sol"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "Comparaison au seuil"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "Sol sec ?"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "Ouverture de la vanne"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "Enregistrement du volume"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "Attendre la mesure suivante"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "Fin"
+   }
+  ],
+  "title": "Irrigation des palmiers"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606177,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Comparaison au seuil",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "fr",
+   "operation": "next_step",
+   "question": "Quelle étape suit « Mesure de l'humidité du sol » ?"
+  },
+  {
+   "answer": "Attendre la mesure suivante",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "fr",
+   "operation": "branch",
+   "question": "Que se passe-t-il si la réponse est « Non » à « Sol sec ? » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000099",
+ "style": {
+  "font_size": 14,
+  "node_shape": "rect",
+  "theme": "dark_header",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

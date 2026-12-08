@@ -1,0 +1,402 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "DZ-I2S/annotation_schema.json",
+ "title": "DZ-I2S sample record (one line of annotations/labels.jsonl or derived_labels.jsonl)",
+ "type": "object",
+ "required": [
+  "sample_id",
+  "modality",
+  "relative_path",
+  "collected_on",
+  "capture_context",
+  "family",
+  "subtype",
+  "language",
+  "direction",
+  "number_locale",
+  "digit_style",
+  "image_size",
+  "annotations",
+  "verified",
+  "split",
+  "rights_status",
+  "content_is_fictional",
+  "quality_flags"
+ ],
+ "properties": {
+  "sample_id": {
+   "type": "string",
+   "pattern": "^DZI2S_[0-9]{6}(_D[0-9]+|_C[0-9]+|_S[0-9]+)?$"
+  },
+  "parent_id": {
+   "type": "string",
+   "pattern": "^DZI2S_[0-9]{6}$"
+  },
+  "modality": {
+   "const": "image"
+  },
+  "relative_path": {
+   "type": "string",
+   "pattern": "^data/(originals/images|derived/(degraded|captured|simulated_capture))/.+\\.(png|jpg)$"
+  },
+  "source_json": {
+   "type": "string"
+  },
+  "render_html": {
+   "type": "string"
+  },
+  "collected_on": {
+   "type": "string",
+   "pattern": "^20(26|27)-[01][0-9]-[0-3][0-9]$"
+  },
+  "capture_context": {
+   "enum": [
+    "digital_render",
+    "synthetic_degradation",
+    "simulated_capture",
+    "printed_and_photographed"
+   ]
+  },
+  "family": {
+   "enum": [
+    "chart",
+    "table",
+    "form",
+    "diagram"
+   ]
+  },
+  "subtype": {
+   "enum": [
+    "bar_vertical",
+    "bar_grouped",
+    "bar_horizontal",
+    "line",
+    "pie",
+    "simple_table",
+    "hierarchical_table",
+    "registration_form",
+    "invoice",
+    "request_form",
+    "org_tree",
+    "flowchart"
+   ]
+  },
+  "language": {
+   "enum": [
+    "ar",
+    "fr",
+    "ar-fr"
+   ]
+  },
+  "direction": {
+   "enum": [
+    "rtl",
+    "ltr"
+   ]
+  },
+  "number_locale": {
+   "enum": [
+    "ar",
+    "fr"
+   ]
+  },
+  "digit_style": {
+   "enum": [
+    "western",
+    "eastern"
+   ]
+  },
+  "image_size": {
+   "type": "array",
+   "items": {
+    "type": "integer",
+    "minimum": 1
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "verified": {
+   "type": "boolean",
+   "description": "true only if every automated check in scripts/qc_checks.py passed"
+  },
+  "human_review": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "split": {
+   "enum": [
+    "train",
+    "val",
+    "test"
+   ]
+  },
+  "rights_status": {
+   "enum": [
+    "original_work"
+   ]
+  },
+  "content_is_fictional": {
+   "const": true
+  },
+  "quality_flags": {
+   "type": "array",
+   "items": {
+    "enum": [
+     "text_overlap",
+     "mark_partly_hidden",
+     "automated_check_failed",
+     "human_flagged",
+     "capture_blur",
+     "capture_glare",
+     "capture_crop"
+    ]
+   }
+  },
+  "annotations": {
+   "type": "object",
+   "required": [
+    "structured",
+    "ocr_lines",
+    "hierarchy",
+    "questions"
+   ],
+   "properties": {
+    "structured": {
+     "type": "object",
+     "description": "exact machine-known source content (gold)"
+    },
+    "data_table": {
+     "type": "object",
+     "required": [
+      "columns",
+      "rows"
+     ]
+    },
+    "ocr_lines": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/ocr_line"
+     }
+    },
+    "marks": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/mark"
+     }
+    },
+    "cells": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/cell"
+     }
+    },
+    "fields": {
+     "type": "array"
+    },
+    "checkboxes": {
+     "type": "array"
+    },
+    "nodes": {
+     "type": "array"
+    },
+    "edges": {
+     "type": "array"
+    },
+    "hierarchy": {
+     "type": "object",
+     "required": [
+      "type"
+     ]
+    },
+    "questions": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/qa"
+     }
+    }
+   }
+  }
+ },
+ "$defs": {
+  "bbox": {
+   "type": "array",
+   "items": {
+    "type": "number"
+   },
+   "minItems": 4,
+   "maxItems": 4,
+   "description": "[x, y, width, height] in pixels, origin top-left of the image"
+  },
+  "ocr_line": {
+   "type": "object",
+   "required": [
+    "line_id",
+    "text",
+    "role",
+    "ref",
+    "script",
+    "language"
+   ],
+   "properties": {
+    "line_id": {
+     "type": "integer"
+    },
+    "text": {
+     "type": "string",
+     "minLength": 1,
+     "description": "exact string in logical (memory) order"
+    },
+    "bbox": {
+     "$ref": "#/$defs/bbox"
+    },
+    "quad": {
+     "type": "array",
+     "minItems": 4,
+     "maxItems": 4,
+     "description": "4 corner points; differs from bbox for rotated text"
+    },
+    "role": {
+     "enum": [
+      "title",
+      "tick_label",
+      "category_label",
+      "value_label",
+      "axis_title",
+      "legend_label",
+      "cell_text",
+      "field_key",
+      "field_value",
+      "section_title",
+      "checkbox_label",
+      "header_text",
+      "note",
+      "node_text",
+      "edge_label",
+      "signature_label",
+      "watermark"
+     ]
+    },
+    "ref": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "script": {
+     "enum": [
+      "arabic",
+      "latin",
+      "mixed",
+      "arabic_indic_digits",
+      "digits_symbols"
+     ]
+    },
+    "language": {
+     "enum": [
+      "ar",
+      "fr",
+      "ar+fr",
+      "zxx"
+     ]
+    }
+   }
+  },
+  "mark": {
+   "type": "object",
+   "required": [
+    "ref",
+    "type",
+    "value"
+   ],
+   "properties": {
+    "type": {
+     "enum": [
+      "bar",
+      "point",
+      "slice"
+     ]
+    },
+    "value": {
+     "type": "number"
+    },
+    "bbox": {
+     "$ref": "#/$defs/bbox"
+    }
+   }
+  },
+  "cell": {
+   "type": "object",
+   "required": [
+    "ref",
+    "row",
+    "col",
+    "rowspan",
+    "colspan",
+    "text",
+    "is_header"
+   ],
+   "properties": {
+    "row": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "col": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "rowspan": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "colspan": {
+     "type": "integer",
+     "minimum": 1
+    }
+   }
+  },
+  "qa": {
+   "type": "object",
+   "required": [
+    "question",
+    "answer",
+    "answer_type",
+    "operation",
+    "evidence_refs",
+    "language"
+   ],
+   "properties": {
+    "answer_type": {
+     "enum": [
+      "number",
+      "category",
+      "text",
+      "boolean"
+     ]
+    },
+    "operation": {
+     "enum": [
+      "retrieve",
+      "argmax",
+      "argmin",
+      "difference",
+      "sum",
+      "key_value",
+      "checkbox_state",
+      "parent",
+      "count",
+      "next_step",
+      "branch"
+     ]
+    },
+    "language": {
+     "enum": [
+      "ar",
+      "fr"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "Catégorie",
+    "Production (milliers de t)"
+   ],
+   "rows": [
+    [
+     "El Oued",
+     346.6
+    ],
+    [
+     "Touggourt",
+     418.6
+    ],
+    [
+     "Tamanrasset",
+     231.7
+    ],
+    [
+     "Laghouat",
+     448.0
+    ],
+    [
+     "Adrar",
+     297.6
+    ],
+    [
+     "Ouargla",
+     474.2
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Production (milliers de t)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "346,6",
+     "418,6",
+     "231,7",
+     "448,0",
+     "297,6",
+     "474,2"
+    ],
+    "values": [
+     346.6,
+     418.6,
+     231.7,
+     448.0,
+     297.6,
+     474.2
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "el_oued",
+    "label": "El Oued",
+    "percent": 15.6,
+    "percent_label": "15,6%",
+    "value": 346.6
+   },
+   {
+    "key": "touggourt",
+    "label": "Touggourt",
+    "percent": 18.9,
+    "percent_label": "18,9%",
+    "value": 418.6
+   },
+   {
+    "key": "tamanrasset",
+    "label": "Tamanrasset",
+    "percent": 10.5,
+    "percent_label": "10,5%",
+    "value": 231.7
+   },
+   {
+    "key": "laghouat",
+    "label": "Laghouat",
+    "percent": 20.2,
+    "percent_label": "20,2%",
+    "value": 448.0
+   },
+   {
+    "key": "adrar",
+    "label": "Adrar",
+    "percent": 13.4,
+    "percent_label": "13,4%",
+    "value": 297.6
+   },
+   {
+    "key": "ouargla",
+    "label": "Ouargla",
+    "percent": 21.4,
+    "percent_label": "21,4%",
+    "value": 474.2
+   }
+  ],
+  "title": "Production de dattes par wilaya",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "el_oued",
+     "label": "El Oued",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "touggourt",
+     "label": "Touggourt",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "Tamanrasset",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "laghouat",
+     "label": "Laghouat",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "adrar",
+     "label": "Adrar",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    },
+    {
+     "key": "ouargla",
+     "label": "Ouargla",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606267,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 20.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:laghouat"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le pourcentage de « Laghouat » ?"
+  },
+  {
+   "answer": "Ouargla",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:el_oued",
+    "slice:touggourt",
+    "slice:tamanrasset",
+    "slice:laghouat",
+    "slice:adrar",
+    "slice:ouargla"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la plus grande part ?"
+  }
+ ],
+ "sample_id": "DZI2S_000189",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 560,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

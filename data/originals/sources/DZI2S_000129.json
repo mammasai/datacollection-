@@ -1,0 +1,200 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "عدد الطلبة / Nombre d'étudiants"
+   ],
+   "rows": [
+    [
+     "الهندسة المدنية / Génie civil",
+     1803.0
+    ],
+    [
+     "البيولوجيا / Biologie",
+     1986.0
+    ],
+    [
+     "الرياضيات / Mathématiques",
+     1379.0
+    ],
+    [
+     "الري / Hydraulique",
+     1364.0
+    ],
+    [
+     "الإعلام الآلي / Informatique",
+     765.0
+    ],
+    [
+     "الفيزياء / Physique",
+     1003.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "عدد الطلبة / Nombre d'étudiants",
+    "name_ar": "عدد الطلبة",
+    "name_fr": "Nombre d'étudiants",
+    "value_labels": [
+     "1,803",
+     "1,986",
+     "1,379",
+     "1,364",
+     "765",
+     "1,003"
+    ],
+    "values": [
+     1803.0,
+     1986.0,
+     1379.0,
+     1364.0,
+     765.0,
+     1003.0
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "génie_civil",
+    "label": "الهندسة المدنية / Génie civil",
+    "percent": 21.7,
+    "percent_label": "21.7%",
+    "value": 1803.0
+   },
+   {
+    "key": "biologie",
+    "label": "البيولوجيا / Biologie",
+    "percent": 23.9,
+    "percent_label": "23.9%",
+    "value": 1986.0
+   },
+   {
+    "key": "mathématiques",
+    "label": "الرياضيات / Mathématiques",
+    "percent": 16.6,
+    "percent_label": "16.6%",
+    "value": 1379.0
+   },
+   {
+    "key": "hydraulique",
+    "label": "الري / Hydraulique",
+    "percent": 16.4,
+    "percent_label": "16.4%",
+    "value": 1364.0
+   },
+   {
+    "key": "informatique",
+    "label": "الإعلام الآلي / Informatique",
+    "percent": 9.2,
+    "percent_label": "9.2%",
+    "value": 765.0
+   },
+   {
+    "key": "physique",
+    "label": "الفيزياء / Physique",
+    "percent": 12.1,
+    "percent_label": "12.1%",
+    "value": 1003.0
+   }
+  ],
+  "title": "عدد الطلبة المسجلين حسب القسم / Étudiants inscrits par département",
+  "topic": "students",
+  "unit": "students",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "génie_civil",
+     "label": "الهندسة المدنية / Génie civil",
+     "label_ar": "الهندسة المدنية",
+     "label_fr": "Génie civil"
+    },
+    {
+     "key": "biologie",
+     "label": "البيولوجيا / Biologie",
+     "label_ar": "البيولوجيا",
+     "label_fr": "Biologie"
+    },
+    {
+     "key": "mathématiques",
+     "label": "الرياضيات / Mathématiques",
+     "label_ar": "الرياضيات",
+     "label_fr": "Mathématiques"
+    },
+    {
+     "key": "hydraulique",
+     "label": "الري / Hydraulique",
+     "label_ar": "الري",
+     "label_fr": "Hydraulique"
+    },
+    {
+     "key": "informatique",
+     "label": "الإعلام الآلي / Informatique",
+     "label_ar": "الإعلام الآلي",
+     "label_fr": "Informatique"
+    },
+    {
+     "key": "physique",
+     "label": "الفيزياء / Physique",
+     "label_ar": "الفيزياء",
+     "label_fr": "Physique"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606207,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 12.1,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:physique"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «الفيزياء»؟"
+  },
+  {
+   "answer": "البيولوجيا",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:génie_civil",
+    "slice:biologie",
+    "slice:mathématiques",
+    "slice:hydraulique",
+    "slice:informatique",
+    "slice:physique"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000129",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "pie"
+}

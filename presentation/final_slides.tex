@@ -1,0 +1,117 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{default}
+\usecolortheme{dove}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\usepackage{booktabs}
+\input{../report/generated_numbers.tex}
+\graphicspath{{../report/figures/}}
+\title{DZ-I2S: Algerian Arabic--French Image-to-Structured-Data Dataset}
+\subtitle{CV Dataset Collection --- Subject 20}
+\author{Mamma Sai \and Zineb Benaceur}
+\institute{Supervisor: Dr.\ M.~A.\ Naoui --- Univ.\ Echahid Hamma Lakhdar, El Oued}
+\date{2026--2027}
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Problem and gap}
+\begin{itemize}
+\item Image $\rightarrow$ JSON for charts, tables, forms, diagrams is core to document AI.
+\item ChartQA, PlotQA: English, left-to-right. KITAB-Bench: Arabic only.
+\item Missing: \textbf{French + bilingual Arabic/French}, \textbf{mirrored RTL charts}, Arabic-Indic digits,
+Algerian months (\emph{jānfī, juwīliya}), DA amounts --- with \textbf{exact gold for every element}.
+\item Same content under \textbf{clean / degraded / simulated-capture} conditions.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Dataset at a glance}
+\begin{columns}
+\column{.48\linewidth}
+\begin{tabular}{@{}lr@{}}\toprule
+Original images & \NOrig\\
+Arabic / French / bilingual & \NAr{} / \NFr{} / \NArFr\\
+Degraded derived & \NDerived\\
+Simulated captures & \NSim\\
+Text lines (box + quad) & \NOcr\\
+Chart marks & \NMarks\\
+Table cells / form fields & \NCells{} / \NFields\\
+Graph nodes / edges & \NNodes{} / \NEdges\\
+QA pairs & \NQA\\ \bottomrule
+\end{tabular}
+\column{.5\linewidth}
+\includegraphics[width=\linewidth]{subtype_counts.png}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Pipeline}
+\begin{enumerate}
+\item Seeded generator $\rightarrow$ gold JSON (values, totals, VAT, QA answers computed)
+\item HTML/SVG page $\rightarrow$ headless Chromium $\rightarrow$ PNG + DOM boxes/quads
+\item Labels, hierarchy, manifest, splits (70/15/15, no leakage)
+\item Degraded subset and simulated phone captures, boxes projected exactly
+\item Automated QC $\rightarrow$ OCR studies $\rightarrow$ visual review (AI, 20\%) $\rightarrow$ fixes $\rightarrow$ checksums, v1.0
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Examples}
+\centering\includegraphics[width=.95\linewidth]{gallery.png}
+\end{frame}
+
+\begin{frame}{Annotation}
+\begin{columns}[T]
+\column{.5\linewidth}\centering\includegraphics[width=\linewidth,height=.68\textheight,keepaspectratio]{DZI2S_000015_overlay.png}
+\column{.5\linewidth}\centering\includegraphics[width=\linewidth,height=.68\textheight,keepaspectratio]{DZI2S_000004_overlay.png}
+\end{columns}
+\vspace{4pt}\centering\small Red: text quads (rotated labels exact). Green: marks, cells, fields.
+\end{frame}
+
+\begin{frame}{Quality: measured, not estimated}
+\small
+\begin{tabular}{@{}lr@{}}\toprule
+Regeneration identical & \NRegen/\NOrig\\
+Rendered text = gold & \NTextOK/\NTextExp\\
+Values from pixel geometry ($\le$0.5 px) & \NMarkOK/\NMarks{} (max \MaxGeomErr{} px)\\
+Invoices arithmetic / pie \% & \NInvOK/\NInv{} / \NPieOK/\NPie\\
+Clipped text / duplicates & \NClipped{} / \NContentDup\\
+Tesseract CER: Arabic vs French & \OcrAraCER{} vs \OcrFraCER\\
+QA answers recomputed & \NQAok/\NQA\\ \bottomrule
+\end{tabular}
+\end{frame}
+
+\begin{frame}{Visual review (AI, not human) found what checks could not}
+\small
+\begin{columns}[T]
+\column{.5\linewidth}
+\begin{tabular}{@{}lrr@{}}\toprule
+60 audit images & pass 1 & pass 2\\ \midrule
+Rendering & \AIaRend & \AIbRend\\
+Legibility & \AIaLeg & \AIbLeg\\
+Values & \AIaVal & \AIbVal\\
+Structure & \AIaStr & \AIbStr\\
+QA & \AIaQA & \AIbQA\\
+All OK & \AIallokA & \AIallokB\\ \bottomrule
+\end{tabular}
+\column{.48\linewidth}
+\begin{itemize}
+\item \AIfail{} images failed although every automated check passed
+\item e.g.\ exact QA on unprinted values, squeezed plot, Arabic-only edge labels
+\item \AIfixes{} fixes, full regeneration, all 60 OK
+\end{itemize}
+\end{columns}
+\end{frame}
+
+\begin{frame}{Same text, different acquisition}
+\centering\small
+\input{../report/generated_condition_table.tex}\\[6pt]
+Pages with all three versions (\CondN): CER clean \CondClean{} $\rightarrow$ degraded \CondDeg{} $\rightarrow$ simulated \CondSim
+\end{frame}
+
+\begin{frame}{Limitations and next steps}
+\begin{itemize}
+\item Small, synthetic, one font family, template QA; fictional values only.
+\item Visual review done by an AI model, not humans; captures simulated, not photographed.\item Next: human two-reviewer audit and real photographs (scripts ready).
+\item Uses: evaluate Arabic/French OCR, chart-to-table, KIE, diagram-to-graph; study RTL and capture effects.
+\end{itemize}
+\vfill\centering\Large Thank you --- \normalsize questions?
+\end{frame}
+\end{document}

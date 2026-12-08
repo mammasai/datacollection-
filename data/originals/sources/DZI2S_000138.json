@@ -1,0 +1,274 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "Alger",
+    "Oran"
+   ],
+   "rows": [
+    [
+     "mars",
+     44.1,
+     15.2
+    ],
+    [
+     "avril",
+     38.8,
+     0.7
+    ],
+    [
+     "mai",
+     38.1,
+     39.7
+    ],
+    [
+     "juin",
+     24.1,
+     38.3
+    ],
+    [
+     "juillet",
+     20.5,
+     35.8
+    ],
+    [
+     "août",
+     27.8,
+     21.8
+    ],
+    [
+     "septembre",
+     12.0,
+     35.1
+    ],
+    [
+     "octobre",
+     26.3,
+     5.5
+    ],
+    [
+     "novembre",
+     10.1,
+     3.9
+    ],
+    [
+     "décembre",
+     43.6,
+     12.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Alger",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "44,1",
+     "38,8",
+     "38,1",
+     "24,1",
+     "20,5",
+     "27,8",
+     "12,0",
+     "26,3",
+     "10,1",
+     "43,6"
+    ],
+    "values": [
+     44.1,
+     38.8,
+     38.1,
+     24.1,
+     20.5,
+     27.8,
+     12.0,
+     26.3,
+     10.1,
+     43.6
+    ]
+   },
+   {
+    "name": "Oran",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "15,2",
+     "0,7",
+     "39,7",
+     "38,3",
+     "35,8",
+     "21,8",
+     "35,1",
+     "5,5",
+     "3,9",
+     "12,4"
+    ],
+    "values": [
+     15.2,
+     0.7,
+     39.7,
+     38.3,
+     35.8,
+     21.8,
+     35.1,
+     5.5,
+     3.9,
+     12.4
+    ]
+   }
+  ],
+  "title": "Pluviométrie mensuelle",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "décembre",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 50,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "title": "Pluie (mm)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606216,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 10.1,
+   "answer_tolerance": 1.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m11"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « novembre » pour la série « Alger » ?"
+  },
+  {
+   "answer": 285.4,
+   "answer_tolerance": 10.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11",
+    "mark:0:m12"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs de « Alger » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000138",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "line"
+}

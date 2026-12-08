@@ -1,0 +1,491 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Produit",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Valeurs",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Ancien prix (DA)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Nouveau prix (DA)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Quantité",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Huile (L)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "604",
+    "value": 604
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "631",
+    "value": 631
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7",
+    "value": 7
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Dattes (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "87",
+    "value": 87
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "166",
+    "value": 166
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "6",
+    "value": 6
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Tomates (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "67",
+    "value": 67
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "134",
+    "value": 134
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "8",
+    "value": 8
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Café (250 g)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "501",
+    "value": 501
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "526",
+    "value": 526
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "6",
+    "value": 6
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Pain",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "595",
+    "value": 595
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "718",
+    "value": 718
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "8",
+    "value": 8
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "Sucre (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "874",
+    "value": 874
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "1 018",
+    "value": 1018
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "14",
+    "value": 14
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 8,
+    "rowspan": 1,
+    "text": "Lentilles (kg)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "862",
+    "value": 862
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "889",
+    "value": 889
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 8,
+    "rowspan": 1,
+    "text": "26",
+    "value": 26
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Valeurs",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "Ancien prix (DA)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "Nouveau prix (DA)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "Quantité",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 9,
+  "row_header_label": "Produit",
+  "rows": [
+   {
+    "label": "Huile (L)",
+    "label_ar": "زيت (ل)",
+    "label_fr": "Huile (L)",
+    "value_labels": [
+     "604",
+     "631",
+     "7"
+    ],
+    "values": [
+     604,
+     631,
+     7
+    ]
+   },
+   {
+    "label": "Dattes (kg)",
+    "label_ar": "تمر (كغ)",
+    "label_fr": "Dattes (kg)",
+    "value_labels": [
+     "87",
+     "166",
+     "6"
+    ],
+    "values": [
+     87,
+     166,
+     6
+    ]
+   },
+   {
+    "label": "Tomates (kg)",
+    "label_ar": "طماطم (كغ)",
+    "label_fr": "Tomates (kg)",
+    "value_labels": [
+     "67",
+     "134",
+     "8"
+    ],
+    "values": [
+     67,
+     134,
+     8
+    ]
+   },
+   {
+    "label": "Café (250 g)",
+    "label_ar": "قهوة (250غ)",
+    "label_fr": "Café (250 g)",
+    "value_labels": [
+     "501",
+     "526",
+     "6"
+    ],
+    "values": [
+     501,
+     526,
+     6
+    ]
+   },
+   {
+    "label": "Pain",
+    "label_ar": "خبز",
+    "label_fr": "Pain",
+    "value_labels": [
+     "595",
+     "718",
+     "8"
+    ],
+    "values": [
+     595,
+     718,
+     8
+    ]
+   },
+   {
+    "label": "Sucre (kg)",
+    "label_ar": "سكر (كغ)",
+    "label_fr": "Sucre (kg)",
+    "value_labels": [
+     "874",
+     "1 018",
+     "14"
+    ],
+    "values": [
+     874,
+     1018,
+     14
+    ]
+   },
+   {
+    "label": "Lentilles (kg)",
+    "label_ar": "عدس (كغ)",
+    "label_fr": "Lentilles (kg)",
+    "value_labels": [
+     "862",
+     "889",
+     "26"
+    ],
+    "values": [
+     862,
+     889,
+     26
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Comparaison des prix (données fictives)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606302,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 134,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:1"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Tomates (kg) », colonne « Nouveau prix (DA) » ?"
+  },
+  {
+   "answer": "Lentilles (kg)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2",
+    "cell:5:2",
+    "cell:6:2"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Quantité » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000224",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 15,
+  "theme": "dark_header",
+  "total_row": false,
+  "width": 860,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

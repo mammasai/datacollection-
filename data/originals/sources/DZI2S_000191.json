@@ -1,0 +1,383 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "القسم",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السنة الجامعية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2024",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2025",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2026",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "الإعلام الآلي",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "٢٬٣٨٢",
+    "value": 2382.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "١٬٨٦٤",
+    "value": 1864.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "١٬٤٤٠",
+    "value": 1440.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "الري",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "١٬٠٤٧",
+    "value": 1047.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٥٢٥",
+    "value": 525.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٢٬٠٥٤",
+    "value": 2054.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "الفلاحة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٦٤٥",
+    "value": 645.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "١٬١٤٣",
+    "value": 1143.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٨٦٤",
+    "value": 864.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "البيولوجيا",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "١٬٩٩٠",
+    "value": 1990.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "١٬٨٩٧",
+    "value": 1897.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٬٣٩٥",
+    "value": 2395.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "المجموع",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٦٬٠٦٤",
+    "value": 6064.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٥٬٤٢٩",
+    "value": 5429.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٦٬٧٥٣",
+    "value": 6753.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "السنة الجامعية",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "2024",
+    "label_ar": "2024",
+    "label_fr": "2024"
+   },
+   {
+    "label": "2025",
+    "label_ar": "2025",
+    "label_fr": "2025"
+   },
+   {
+    "label": "2026",
+    "label_ar": "2026",
+    "label_fr": "2026"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "القسم",
+  "rows": [
+   {
+    "label": "الإعلام الآلي",
+    "label_ar": "الإعلام الآلي",
+    "label_fr": "Informatique",
+    "value_labels": [
+     "٢٬٣٨٢",
+     "١٬٨٦٤",
+     "١٬٤٤٠"
+    ],
+    "values": [
+     2382.0,
+     1864.0,
+     1440.0
+    ]
+   },
+   {
+    "label": "الري",
+    "label_ar": "الري",
+    "label_fr": "Hydraulique",
+    "value_labels": [
+     "١٬٠٤٧",
+     "٥٢٥",
+     "٢٬٠٥٤"
+    ],
+    "values": [
+     1047.0,
+     525.0,
+     2054.0
+    ]
+   },
+   {
+    "label": "الفلاحة",
+    "label_ar": "الفلاحة",
+    "label_fr": "Agronomie",
+    "value_labels": [
+     "٦٤٥",
+     "١٬١٤٣",
+     "٨٦٤"
+    ],
+    "values": [
+     645.0,
+     1143.0,
+     864.0
+    ]
+   },
+   {
+    "label": "البيولوجيا",
+    "label_ar": "البيولوجيا",
+    "label_fr": "Biologie",
+    "value_labels": [
+     "١٬٩٩٠",
+     "١٬٨٩٧",
+     "٢٬٣٩٥"
+    ],
+    "values": [
+     1990.0,
+     1897.0,
+     2395.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "تطور عدد الطلبة حسب القسم",
+  "topic": "students_by_dept",
+  "total": {
+   "label": "المجموع",
+   "value_labels": [
+    "٦٬٠٦٤",
+    "٥٬٤٢٩",
+    "٦٬٧٥٣"
+   ],
+   "values": [
+    6064.0,
+    5429.0,
+    6753.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606269,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 1047.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:1:0"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «الري» والعمود «2024»؟"
+  },
+  {
+   "answer": "البيولوجيا",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «2025»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000191",
+ "style": {
+  "borders": "all",
+  "font_size": 14,
+  "theme": "pastel",
+  "total_row": true,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

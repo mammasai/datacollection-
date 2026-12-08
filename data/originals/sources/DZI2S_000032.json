@@ -1,0 +1,176 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "السنة / Année",
+    "المشتركون (بالآلاف) / Abonnés (milliers)"
+   ],
+   "rows": [
+    [
+     "2020",
+     546.6
+    ],
+    [
+     "2021",
+     74.0
+    ],
+    [
+     "2022",
+     163.1
+    ],
+    [
+     "2023",
+     254.6
+    ],
+    [
+     "2024",
+     339.0
+    ],
+    [
+     "2025",
+     286.9
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "المشتركون (بالآلاف) / Abonnés (milliers)",
+    "name_ar": "المشتركون (بالآلاف)",
+    "name_fr": "Abonnés (milliers)",
+    "value_labels": [
+     "546.6",
+     "74.0",
+     "163.1",
+     "254.6",
+     "339.0",
+     "286.9"
+    ],
+    "values": [
+     546.6,
+     74.0,
+     163.1,
+     254.6,
+     339.0,
+     286.9
+    ]
+   }
+  ],
+  "title": "مشتركو الإنترنت / Abonnés Internet",
+  "topic": "internet",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    },
+    {
+     "key": "2024",
+     "label": "2024",
+     "label_ar": "2024",
+     "label_fr": "2024"
+    },
+    {
+     "key": "2025",
+     "label": "2025",
+     "label_ar": "2025",
+     "label_fr": "2025"
+    }
+   ],
+   "title": "السنة / Année"
+  },
+  "y_axis": {
+   "max": 600,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600
+   ],
+   "title": "المشتركون (بالآلاف) / Abonnés (milliers)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606110,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 339.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2024"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « 2024 » ?"
+  },
+  {
+   "answer": "2020",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:2020",
+    "mark:0:2021",
+    "mark:0:2022",
+    "mark:0:2023",
+    "mark:0:2024",
+    "mark:0:2025"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la valeur la plus élevée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000032",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_vertical"
+}

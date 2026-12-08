@@ -1,0 +1,200 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "غرداية",
+     241.6
+    ],
+    [
+     "المغير",
+     67.7
+    ],
+    [
+     "الوادي",
+     453.0
+    ],
+    [
+     "بسكرة",
+     198.5
+    ],
+    [
+     "تقرت",
+     86.1
+    ],
+    [
+     "تمنراست",
+     402.1
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "241.6",
+     "67.7",
+     "453.0",
+     "198.5",
+     "86.1",
+     "402.1"
+    ],
+    "values": [
+     241.6,
+     67.7,
+     453.0,
+     198.5,
+     86.1,
+     402.1
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "ghardaïa",
+    "label": "غرداية",
+    "percent": 16.7,
+    "percent_label": "16.7%",
+    "value": 241.6
+   },
+   {
+    "key": "el_m'ghair",
+    "label": "المغير",
+    "percent": 4.7,
+    "percent_label": "4.7%",
+    "value": 67.7
+   },
+   {
+    "key": "el_oued",
+    "label": "الوادي",
+    "percent": 31.3,
+    "percent_label": "31.3%",
+    "value": 453.0
+   },
+   {
+    "key": "biskra",
+    "label": "بسكرة",
+    "percent": 13.7,
+    "percent_label": "13.7%",
+    "value": 198.5
+   },
+   {
+    "key": "touggourt",
+    "label": "تقرت",
+    "percent": 5.9,
+    "percent_label": "5.9%",
+    "value": 86.1
+   },
+   {
+    "key": "tamanrasset",
+    "label": "تمنراست",
+    "percent": 27.8,
+    "percent_label": "27.8%",
+    "value": 402.1
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "ghardaïa",
+     "label": "غرداية",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "el_m'ghair",
+     "label": "المغير",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    },
+    {
+     "key": "el_oued",
+     "label": "الوادي",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "biskra",
+     "label": "بسكرة",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606235,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 27.8,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:tamanrasset"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «تمنراست»؟"
+  },
+  {
+   "answer": "الوادي",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:ghardaïa",
+    "slice:el_m'ghair",
+    "slice:el_oued",
+    "slice:biskra",
+    "slice:touggourt",
+    "slice:tamanrasset"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000157",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 520,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

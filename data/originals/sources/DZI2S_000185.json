@@ -1,0 +1,127 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "استلام شخصي / Retrait en personne",
+    "label_fr": "Retrait en personne"
+   },
+   {
+    "checked": true,
+    "label": "إرسال إلكتروني / Envoi électronique",
+    "label_fr": "Envoi électronique"
+   },
+   {
+    "checked": false,
+    "label": "مستعجل / Urgent",
+    "label_fr": "Urgent"
+   }
+  ],
+  "form_type": "request_form",
+  "reference": "FICT-49410",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب / Nom et prénom",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "أمينة تجريبي / Amina ESSAI",
+      "value_normalized": "Amina ESSAI",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم الطالب / Matricule",
+      "key_ar": "رقم الطالب",
+      "key_fr": "Matricule",
+      "value": "FICT-49410",
+      "value_normalized": "FICT-49410",
+      "value_type": "id"
+     },
+     {
+      "key": "القسم / Département",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الرياضيات / Mathématiques",
+      "value_normalized": "Mathématiques",
+      "value_type": "text"
+     }
+    ],
+    "title": "صاحب الطلب / Demandeur"
+   },
+   {
+    "fields": [
+     {
+      "key": "الوثيقة المطلوبة / Document demandé",
+      "key_ar": "الوثيقة المطلوبة",
+      "key_fr": "Document demandé",
+      "value": "كشف النقاط / Relevé de notes",
+      "value_normalized": "Relevé de notes",
+      "value_type": "text"
+     },
+     {
+      "key": "عدد النسخ / Nombre de copies",
+      "key_ar": "عدد النسخ",
+      "key_fr": "Nombre de copies",
+      "value": "4",
+      "value_normalized": 4,
+      "value_type": "number"
+     },
+     {
+      "key": "تاريخ الطلب / Date de la demande",
+      "key_ar": "تاريخ الطلب",
+      "key_fr": "Date de la demande",
+      "value": "15/09/2026",
+      "value_normalized": "2026-09-15",
+      "value_type": "date"
+     }
+    ],
+    "title": "موضوع الطلب / Objet de la demande"
+   }
+  ],
+  "title": "طلب وثيقة إدارية (نموذج وهمي) / Demande de document administratif (spécimen)",
+  "watermark": "نموذج وهمي / SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606263,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "أمينة تجريبي / Amina ESSAI",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «الاسم واللقب»؟"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:2"
+   ],
+   "language": "ar",
+   "operation": "checkbox_state",
+   "question": "هل الخانة «مستعجل» مؤشر عليها؟"
+  }
+ ],
+ "sample_id": "DZI2S_000185",
+ "style": {
+  "font_size": 13,
+  "layout": "two_columns",
+  "theme": "sand",
+  "width": 760
+ },
+ "subtype": "request_form"
+}

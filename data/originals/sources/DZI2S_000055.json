@@ -1,0 +1,194 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "القسم",
+    "ورقلة",
+    "وهران"
+   ],
+   "rows": [
+    [
+     "الإعلام الآلي",
+     1358.0,
+     725.0
+    ],
+    [
+     "الهندسة المدنية",
+     1484.0,
+     2095.0
+    ],
+    [
+     "الرياضيات",
+     1677.0,
+     212.0
+    ],
+    [
+     "الري",
+     1672.0,
+     408.0
+    ],
+    [
+     "الفلاحة",
+     1365.0,
+     1887.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "ورقلة",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "1,358",
+     "1,484",
+     "1,677",
+     "1,672",
+     "1,365"
+    ],
+    "values": [
+     1358.0,
+     1484.0,
+     1677.0,
+     1672.0,
+     1365.0
+    ]
+   },
+   {
+    "name": "وهران",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "725",
+     "2,095",
+     "212",
+     "408",
+     "1,887"
+    ],
+    "values": [
+     725.0,
+     2095.0,
+     212.0,
+     408.0,
+     1887.0
+    ]
+   }
+  ],
+  "title": "عدد الطلبة المسجلين حسب القسم",
+  "topic": "students",
+  "unit": "students",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "informatique",
+     "label": "الإعلام الآلي",
+     "label_ar": "الإعلام الآلي",
+     "label_fr": "Informatique"
+    },
+    {
+     "key": "génie_civil",
+     "label": "الهندسة المدنية",
+     "label_ar": "الهندسة المدنية",
+     "label_fr": "Génie civil"
+    },
+    {
+     "key": "mathématiques",
+     "label": "الرياضيات",
+     "label_ar": "الرياضيات",
+     "label_fr": "Mathématiques"
+    },
+    {
+     "key": "hydraulique",
+     "label": "الري",
+     "label_ar": "الري",
+     "label_fr": "Hydraulique"
+    },
+    {
+     "key": "agronomie",
+     "label": "الفلاحة",
+     "label_ar": "الفلاحة",
+     "label_fr": "Agronomie"
+    }
+   ],
+   "title": "القسم"
+  },
+  "y_axis": {
+   "max": 2500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1,000",
+    "1,500",
+    "2,000",
+    "2,500"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000,
+    2500
+   ],
+   "title": "عدد الطلبة"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606133,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 1484.0,
+   "answer_tolerance": 50.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:génie_civil"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «الهندسة المدنية» في السلسلة «ورقلة»؟"
+  },
+  {
+   "answer": 7556.0,
+   "answer_tolerance": 250.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:informatique",
+    "mark:0:génie_civil",
+    "mark:0:mathématiques",
+    "mark:0:hydraulique",
+    "mark:0:agronomie"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم في «ورقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000055",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 520,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 760
+ },
+ "subtype": "bar_grouped"
+}

@@ -1,0 +1,230 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "التساقط (ملم) / Pluie (mm)"
+   ],
+   "rows": [
+    [
+     "فيفري / février",
+     19.9
+    ],
+    [
+     "مارس / mars",
+     31.2
+    ],
+    [
+     "أفريل / avril",
+     35.9
+    ],
+    [
+     "ماي / mai",
+     7.9
+    ],
+    [
+     "جوان / juin",
+     37.6
+    ],
+    [
+     "جويلية / juillet",
+     28.3
+    ],
+    [
+     "أوت / août",
+     14.7
+    ],
+    [
+     "سبتمبر / septembre",
+     34.4
+    ],
+    [
+     "أكتوبر / octobre",
+     39.1
+    ],
+    [
+     "نوفمبر / novembre",
+     25.9
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "التساقط (ملم) / Pluie (mm)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "19.9",
+     "31.2",
+     "35.9",
+     "7.9",
+     "37.6",
+     "28.3",
+     "14.7",
+     "34.4",
+     "39.1",
+     "25.9"
+    ],
+    "values": [
+     19.9,
+     31.2,
+     35.9,
+     7.9,
+     37.6,
+     28.3,
+     14.7,
+     34.4,
+     39.1,
+     25.9
+    ]
+   }
+  ],
+  "title": "التساقط الشهري / Pluviométrie mensuelle",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m02",
+     "label": "فيفري / février",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر / octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر / novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "التساقط (ملم) / Pluie (mm)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606152,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 19.9,
+   "answer_tolerance": 0.8,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m02"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « février » ?"
+  },
+  {
+   "answer": "mai",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "language": "fr",
+   "operation": "argmin",
+   "question": "Quelle catégorie a la valeur la plus faible ?"
+  }
+ ],
+ "sample_id": "DZI2S_000074",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 520,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "bar_vertical"
+}

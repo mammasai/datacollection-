@@ -1,0 +1,477 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "المادة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السعر القديم (دج)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "السعر الجديد (دج)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الكمية",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "أرز (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "694",
+    "value": 694
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "738",
+    "value": 738
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "2",
+    "value": 2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "حليب (ل)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "554",
+    "value": 554
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "603",
+    "value": 603
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "34",
+    "value": 34
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "شاي (500غ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "209",
+    "value": 209
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "246",
+    "value": 246
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "14",
+    "value": 14
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "سكر (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "261",
+    "value": 261
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "248",
+    "value": 248
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "20",
+    "value": 20
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "سميد (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "238",
+    "value": 238
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "241",
+    "value": 241
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "35",
+    "value": 35
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "عدس (كغ)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "24",
+    "value": 24
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "120",
+    "value": 120
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "18",
+    "value": 18
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "ماء معدني (1.5ل)",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "601",
+    "value": 601
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "594",
+    "value": 594
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "22",
+    "value": 22
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "السعر القديم (دج)",
+    "label_ar": "السعر القديم (دج)",
+    "label_fr": "Ancien prix (DA)"
+   },
+   {
+    "label": "السعر الجديد (دج)",
+    "label_ar": "السعر الجديد (دج)",
+    "label_fr": "Nouveau prix (DA)"
+   },
+   {
+    "label": "الكمية",
+    "label_ar": "الكمية",
+    "label_fr": "Quantité"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "المادة",
+  "rows": [
+   {
+    "label": "أرز (كغ)",
+    "label_ar": "أرز (كغ)",
+    "label_fr": "Riz (kg)",
+    "value_labels": [
+     "694",
+     "738",
+     "2"
+    ],
+    "values": [
+     694,
+     738,
+     2
+    ]
+   },
+   {
+    "label": "حليب (ل)",
+    "label_ar": "حليب (ل)",
+    "label_fr": "Lait (L)",
+    "value_labels": [
+     "554",
+     "603",
+     "34"
+    ],
+    "values": [
+     554,
+     603,
+     34
+    ]
+   },
+   {
+    "label": "شاي (500غ)",
+    "label_ar": "شاي (500غ)",
+    "label_fr": "Thé (500 g)",
+    "value_labels": [
+     "209",
+     "246",
+     "14"
+    ],
+    "values": [
+     209,
+     246,
+     14
+    ]
+   },
+   {
+    "label": "سكر (كغ)",
+    "label_ar": "سكر (كغ)",
+    "label_fr": "Sucre (kg)",
+    "value_labels": [
+     "261",
+     "248",
+     "20"
+    ],
+    "values": [
+     261,
+     248,
+     20
+    ]
+   },
+   {
+    "label": "سميد (كغ)",
+    "label_ar": "سميد (كغ)",
+    "label_fr": "Semoule (kg)",
+    "value_labels": [
+     "238",
+     "241",
+     "35"
+    ],
+    "values": [
+     238,
+     241,
+     35
+    ]
+   },
+   {
+    "label": "عدس (كغ)",
+    "label_ar": "عدس (كغ)",
+    "label_fr": "Lentilles (kg)",
+    "value_labels": [
+     "24",
+     "120",
+     "18"
+    ],
+    "values": [
+     24,
+     120,
+     18
+    ]
+   },
+   {
+    "label": "ماء معدني (1.5ل)",
+    "label_ar": "ماء معدني (1.5ل)",
+    "label_fr": "Eau minérale (1,5 L)",
+    "value_labels": [
+     "601",
+     "594",
+     "22"
+    ],
+    "values": [
+     601,
+     594,
+     22
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "مقارنة الأسعار (بيانات وهمية)",
+  "topic": "prices",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606260,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 20,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:3:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «سكر (كغ)» والعمود «الكمية»؟"
+  },
+  {
+   "answer": "سميد (كغ)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2",
+    "cell:5:2",
+    "cell:6:2"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «الكمية»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000182",
+ "style": {
+  "borders": "all",
+  "font_size": 14,
+  "theme": "classic",
+  "total_row": false,
+  "width": 960,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

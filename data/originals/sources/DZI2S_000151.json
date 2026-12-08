@@ -1,0 +1,373 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الشهر / Mois",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الدنيا (°م) / Min (°C)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القصوى (°م) / Max (°C)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "المتوسط (°م) / Moy. (°C)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "جويلية / juillet",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "26.2",
+    "value": 26.2
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "37.7",
+    "value": 37.7
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "32.0",
+    "value": 32.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "أوت / août",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "27.8",
+    "value": 27.8
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "39.1",
+    "value": 39.1
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "33.5",
+    "value": 33.5
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "سبتمبر / septembre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "21.3",
+    "value": 21.3
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "33.6",
+    "value": 33.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "27.5",
+    "value": 27.5
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "أكتوبر / octobre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "16.0",
+    "value": 16.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "27.5",
+    "value": 27.5
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "21.8",
+    "value": 21.8
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "نوفمبر / novembre",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "12.7",
+    "value": 12.7
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "23.8",
+    "value": 23.8
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "18.2",
+    "value": 18.2
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "الدنيا (°م) / Min (°C)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "القصوى (°م) / Max (°C)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "المتوسط (°م) / Moy. (°C)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "الشهر / Mois",
+  "rows": [
+   {
+    "label": "جويلية / juillet",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "26.2",
+     "37.7",
+     "32.0"
+    ],
+    "values": [
+     26.2,
+     37.7,
+     32.0
+    ]
+   },
+   {
+    "label": "أوت / août",
+    "label_ar": "أوت",
+    "label_fr": "août",
+    "value_labels": [
+     "27.8",
+     "39.1",
+     "33.5"
+    ],
+    "values": [
+     27.8,
+     39.1,
+     33.5
+    ]
+   },
+   {
+    "label": "سبتمبر / septembre",
+    "label_ar": "سبتمبر",
+    "label_fr": "septembre",
+    "value_labels": [
+     "21.3",
+     "33.6",
+     "27.5"
+    ],
+    "values": [
+     21.3,
+     33.6,
+     27.5
+    ]
+   },
+   {
+    "label": "أكتوبر / octobre",
+    "label_ar": "أكتوبر",
+    "label_fr": "octobre",
+    "value_labels": [
+     "16.0",
+     "27.5",
+     "21.8"
+    ],
+    "values": [
+     16.0,
+     27.5,
+     21.8
+    ]
+   },
+   {
+    "label": "نوفمبر / novembre",
+    "label_ar": "نوفمبر",
+    "label_fr": "novembre",
+    "value_labels": [
+     "12.7",
+     "23.8",
+     "18.2"
+    ],
+    "values": [
+     12.7,
+     23.8,
+     18.2
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "درجات الحرارة في تقرت / Températures à Touggourt",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606229,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 27.5,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:3:1"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «أكتوبر» والعمود «القصوى (°م)»؟"
+  },
+  {
+   "answer": "أوت",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1",
+    "cell:4:1"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «القصوى (°م)»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000151",
+ "style": {
+  "borders": "all",
+  "font_size": 14,
+  "theme": "pastel",
+  "total_row": false,
+  "width": 760,
+  "zebra": true
+ },
+ "subtype": "simple_table"
+}

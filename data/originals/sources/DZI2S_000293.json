@@ -1,0 +1,169 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "دفع نقدي",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "دفع بالبطاقة",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة",
+    "الكمية",
+    "سعر الوحدة (دج)",
+    "المبلغ (دج)"
+   ],
+   "items": [
+    {
+     "amount": 1029,
+     "amount_label": "1,029.00",
+     "label": "تمر (كغ)",
+     "label_fr": "Dattes (kg)",
+     "qty": 3,
+     "qty_label": "3",
+     "unit_price": 343,
+     "unit_price_label": "343.00"
+    },
+    {
+     "amount": 546,
+     "amount_label": "546.00",
+     "label": "سكر (كغ)",
+     "label_fr": "Sucre (kg)",
+     "qty": 2,
+     "qty_label": "2",
+     "unit_price": 273,
+     "unit_price_label": "273.00"
+    },
+    {
+     "amount": 1976,
+     "amount_label": "1,976.00",
+     "label": "عدس (كغ)",
+     "label_fr": "Lentilles (kg)",
+     "qty": 4,
+     "qty_label": "4",
+     "unit_price": 494,
+     "unit_price_label": "494.00"
+    },
+    {
+     "amount": 654,
+     "amount_label": "654.00",
+     "label": "خبز",
+     "label_fr": "Pain",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 109,
+     "unit_price_label": "109.00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "4,205.00",
+     "value_normalized": 4205,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19%",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "798.95",
+     "value_normalized": 798.95,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "5,003.95",
+     "value_normalized": 5003.95,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-35845",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-35845",
+      "value_normalized": "FICT-35845",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "23/01/2026",
+      "value_normalized": "2026-01-23",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "مريم فيكتيف",
+      "value_normalized": "Meriem FICTIF",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606371,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "مريم فيكتيف",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:2"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «الزبون»؟"
+  },
+  {
+   "answer": 5003.95,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هو المبلغ الإجمالي بكل الرسوم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000293",
+ "style": {
+  "font_size": 14,
+  "layout": "two_columns",
+  "theme": "classic",
+  "width": 760
+ },
+ "subtype": "invoice"
+}

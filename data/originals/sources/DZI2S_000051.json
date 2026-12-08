@@ -1,0 +1,236 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "الاستهلاك (ميغاواط ساعي) / Consommation (MWh)"
+   ],
+   "rows": [
+    [
+     "فيفري / février",
+     1777.0
+    ],
+    [
+     "مارس / mars",
+     862.0
+    ],
+    [
+     "أفريل / avril",
+     389.0
+    ],
+    [
+     "ماي / mai",
+     304.0
+    ],
+    [
+     "جوان / juin",
+     1009.0
+    ],
+    [
+     "جويلية / juillet",
+     408.0
+    ],
+    [
+     "أوت / août",
+     523.0
+    ],
+    [
+     "سبتمبر / septembre",
+     754.0
+    ],
+    [
+     "أكتوبر / octobre",
+     1017.0
+    ],
+    [
+     "نوفمبر / novembre",
+     284.0
+    ],
+    [
+     "ديسمبر / décembre",
+     361.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "الاستهلاك (ميغاواط ساعي) / Consommation (MWh)",
+    "name_ar": "الاستهلاك (ميغاواط ساعي)",
+    "name_fr": "Consommation (MWh)",
+    "value_labels": [
+     "1,777",
+     "862",
+     "389",
+     "304",
+     "1,009",
+     "408",
+     "523",
+     "754",
+     "1,017",
+     "284",
+     "361"
+    ],
+    "values": [
+     1777.0,
+     862.0,
+     389.0,
+     304.0,
+     1009.0,
+     408.0,
+     523.0,
+     754.0,
+     1017.0,
+     284.0,
+     361.0
+    ]
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري / Consommation mensuelle d'électricité",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m02",
+     "label": "فيفري / février",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر / octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر / novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "ديسمبر / décembre",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1,000",
+    "1,500",
+    "2,000"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "الاستهلاك (ميغاواط ساعي) / Consommation (MWh)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606129,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 862.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m03"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «مارس»؟"
+  },
+  {
+   "answer": 705.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m06",
+    "mark:0:m05"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "difference",
+   "question": "ما مقدار الفرق بين قيمة «جوان» وقيمة «ماي»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000051",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 520,
+  "legend": false,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "bar_vertical"
+}

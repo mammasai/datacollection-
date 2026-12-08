@@ -1,0 +1,143 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "طالب جديد",
+    "label_fr": "Nouvel inscrit"
+   },
+   {
+    "checked": true,
+    "label": "منحة",
+    "label_fr": "Boursier"
+   },
+   {
+    "checked": true,
+    "label": "إقامة جامعية",
+    "label_fr": "Résidence universitaire"
+   }
+  ],
+  "form_type": "registration_form",
+  "reference": "FICT-22321",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "ياسين فيكتيف",
+      "value_normalized": "Yacine FICTIF",
+      "value_type": "text"
+     },
+     {
+      "key": "تاريخ الميلاد",
+      "key_ar": "تاريخ الميلاد",
+      "key_fr": "Date de naissance",
+      "value": "٢٤/٠٣/٢٠٠٦",
+      "value_normalized": "2006-03-24",
+      "value_type": "date"
+     },
+     {
+      "key": "ولاية الإقامة",
+      "key_ar": "ولاية الإقامة",
+      "key_fr": "Wilaya de résidence",
+      "value": "الجزائر",
+      "value_normalized": "Alger",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم التسجيل",
+      "key_ar": "رقم التسجيل",
+      "key_fr": "N° d'inscription",
+      "value": "FICT-22321",
+      "value_normalized": "FICT-22321",
+      "value_type": "id"
+     }
+    ],
+    "title": "المعلومات الشخصية"
+   },
+   {
+    "fields": [
+     {
+      "key": "القسم",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الهندسة المدنية",
+      "value_normalized": "Génie civil",
+      "value_type": "text"
+     },
+     {
+      "key": "التخصص",
+      "key_ar": "التخصص",
+      "key_fr": "Spécialité",
+      "value": "المنشآت القاعدية",
+      "value_normalized": "Infrastructures",
+      "value_type": "text"
+     },
+     {
+      "key": "المستوى",
+      "key_ar": "المستوى",
+      "key_fr": "Niveau",
+      "value": "ماستر 2",
+      "value_normalized": "Master 2",
+      "value_type": "text"
+     },
+     {
+      "key": "معدل البكالوريا",
+      "key_ar": "معدل البكالوريا",
+      "key_fr": "Moyenne du bac",
+      "value": "١٠٫٠٢",
+      "value_normalized": 10.02,
+      "value_type": "number"
+     }
+    ],
+    "title": "المعلومات البيداغوجية"
+   }
+  ],
+  "title": "استمارة تسجيل جامعي (نموذج وهمي)",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606082,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "المنشآت القاعدية",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:5"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «التخصص»؟"
+  },
+  {
+   "answer": true,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:2"
+   ],
+   "language": "ar",
+   "operation": "checkbox_state",
+   "question": "هل الخانة «إقامة جامعية» مؤشر عليها؟"
+  }
+ ],
+ "sample_id": "DZI2S_000004",
+ "style": {
+  "font_size": 15,
+  "layout": "two_columns",
+  "theme": "dark_header",
+  "width": 900
+ },
+ "subtype": "registration_form"
+}

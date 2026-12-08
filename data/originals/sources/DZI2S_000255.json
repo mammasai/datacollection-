@@ -1,0 +1,140 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "Catégorie",
+    "Touristes (milliers)"
+   ],
+   "rows": [
+    [
+     "2020",
+     31.0
+    ],
+    [
+     "2021",
+     71.1
+    ],
+    [
+     "2022",
+     60.5
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Touristes (milliers)",
+    "name_ar": "السياح (بالآلاف)",
+    "name_fr": "Touristes (milliers)",
+    "value_labels": [
+     "31,0",
+     "71,1",
+     "60,5"
+    ],
+    "values": [
+     31.0,
+     71.1,
+     60.5
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "2020",
+    "label": "2020",
+    "percent": 19.1,
+    "percent_label": "19,1%",
+    "value": 31.0
+   },
+   {
+    "key": "2021",
+    "label": "2021",
+    "percent": 43.7,
+    "percent_label": "43,7%",
+    "value": 71.1
+   },
+   {
+    "key": "2022",
+    "label": "2022",
+    "percent": 37.2,
+    "percent_label": "37,2%",
+    "value": 60.5
+   }
+  ],
+  "title": "Arrivées touristiques",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606333,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 43.7,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:2021"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le pourcentage de « 2021 » ?"
+  },
+  {
+   "answer": "2021",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:2020",
+    "slice:2021",
+    "slice:2022"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la plus grande part ?"
+  }
+ ],
+ "sample_id": "DZI2S_000255",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

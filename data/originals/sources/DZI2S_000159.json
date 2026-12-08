@@ -1,0 +1,219 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "درجة الحرارة (°م)"
+   ],
+   "rows": [
+    [
+     "أفريل",
+     25.7
+    ],
+    [
+     "ماي",
+     26.0
+    ],
+    [
+     "جوان",
+     29.4
+    ],
+    [
+     "جويلية",
+     29.9
+    ],
+    [
+     "أوت",
+     30.6
+    ],
+    [
+     "سبتمبر",
+     27.5
+    ],
+    [
+     "أكتوبر",
+     25.4
+    ],
+    [
+     "نوفمبر",
+     23.5
+    ],
+    [
+     "ديسمبر",
+     22.6
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "درجة الحرارة (°م)",
+    "name_ar": "درجة الحرارة (°م)",
+    "name_fr": "Température (°C)",
+    "value_labels": [
+     "25.7",
+     "26.0",
+     "29.4",
+     "29.9",
+     "30.6",
+     "27.5",
+     "25.4",
+     "23.5",
+     "22.6"
+    ],
+    "values": [
+     25.7,
+     26.0,
+     29.4,
+     29.9,
+     30.6,
+     27.5,
+     25.4,
+     23.5,
+     22.6
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "ديسمبر",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "درجة الحرارة (°م)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606237,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 23.5,
+   "answer_tolerance": 0.8,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m11"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «نوفمبر»؟"
+  },
+  {
+   "answer": 240.6,
+   "answer_tolerance": 7.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11",
+    "mark:0:m12"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000159",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 560,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": false,
+  "width": 1000
+ },
+ "subtype": "bar_vertical"
+}

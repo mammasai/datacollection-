@@ -1,0 +1,234 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "التساقط (ملم) / Pluie (mm)"
+   ],
+   "rows": [
+    [
+     "مارس / mars",
+     42.7
+    ],
+    [
+     "أفريل / avril",
+     1.6
+    ],
+    [
+     "ماي / mai",
+     20.7
+    ],
+    [
+     "جوان / juin",
+     41.1
+    ],
+    [
+     "جويلية / juillet",
+     36.8
+    ],
+    [
+     "أوت / août",
+     30.2
+    ],
+    [
+     "سبتمبر / septembre",
+     22.2
+    ],
+    [
+     "أكتوبر / octobre",
+     18.4
+    ],
+    [
+     "نوفمبر / novembre",
+     1.4
+    ],
+    [
+     "ديسمبر / décembre",
+     29.5
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "التساقط (ملم) / Pluie (mm)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "42.7",
+     "1.6",
+     "20.7",
+     "41.1",
+     "36.8",
+     "30.2",
+     "22.2",
+     "18.4",
+     "1.4",
+     "29.5"
+    ],
+    "values": [
+     42.7,
+     1.6,
+     20.7,
+     41.1,
+     36.8,
+     30.2,
+     22.2,
+     18.4,
+     1.4,
+     29.5
+    ]
+   }
+  ],
+  "title": "التساقط الشهري / Pluviométrie mensuelle",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر / octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر / novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "ديسمبر / décembre",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 50,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "title": "التساقط (ملم) / Pluie (mm)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606175,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 1.6,
+   "answer_tolerance": 1.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « avril » ?"
+  },
+  {
+   "answer": 244.6,
+   "answer_tolerance": 10.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11",
+    "mark:0:m12"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs ?"
+  }
+ ],
+ "sample_id": "DZI2S_000097",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "line"
+}

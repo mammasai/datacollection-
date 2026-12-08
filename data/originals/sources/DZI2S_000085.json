@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "نعم / Oui",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "لا / Non",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "f"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "بداية / Début"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "ملء الاستمارة / Remplir le formulaire"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "دراسة الملف / Étude du dossier"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "الشروط مستوفاة؟ / Conditions remplies ?"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "قبول المنحة / Bourse accordée"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "إشعار الطالب / Notification de l'étudiant"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "رفض الطلب / Demande rejetée"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "نهاية / Fin"
+   }
+  ],
+  "title": "طلب منحة / Demande de bourse"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606163,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "دراسة الملف",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "ar",
+   "operation": "next_step",
+   "question": "ما هي الخطوة الموالية لـ «ملء الاستمارة»؟"
+  },
+  {
+   "answer": "رفض الطلب",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "ar",
+   "operation": "branch",
+   "question": "ماذا يحدث إذا كان الجواب «لا» عند «الشروط مستوفاة؟»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000085",
+ "style": {
+  "font_size": 14,
+  "node_shape": "rect",
+  "theme": "pastel",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

@@ -1,0 +1,160 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن) / Production (milliers de t)"
+   ],
+   "rows": [
+    [
+     "الوادي / El Oued",
+     252.3
+    ],
+    [
+     "تمنراست / Tamanrasset",
+     64.3
+    ],
+    [
+     "المغير / El M'Ghair",
+     139.8
+    ],
+    [
+     "غرداية / Ghardaïa",
+     176.2
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن) / Production (milliers de t)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "252.3",
+     "64.3",
+     "139.8",
+     "176.2"
+    ],
+    "values": [
+     252.3,
+     64.3,
+     139.8,
+     176.2
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "el_oued",
+    "label": "الوادي / El Oued",
+    "percent": 39.9,
+    "percent_label": "39.9%",
+    "value": 252.3
+   },
+   {
+    "key": "tamanrasset",
+    "label": "تمنراست / Tamanrasset",
+    "percent": 10.2,
+    "percent_label": "10.2%",
+    "value": 64.3
+   },
+   {
+    "key": "el_m'ghair",
+    "label": "المغير / El M'Ghair",
+    "percent": 22.1,
+    "percent_label": "22.1%",
+    "value": 139.8
+   },
+   {
+    "key": "ghardaïa",
+    "label": "غرداية / Ghardaïa",
+    "percent": 27.9,
+    "percent_label": "27.9%",
+    "value": 176.2
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية / Production de dattes par wilaya",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "el_oued",
+     "label": "الوادي / El Oued",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست / Tamanrasset",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "el_m'ghair",
+     "label": "المغير / El M'Ghair",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "غرداية / Ghardaïa",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606357,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 22.1,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:el_m'ghair"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «المغير»؟"
+  },
+  {
+   "answer": "الوادي",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:el_oued",
+    "slice:tamanrasset",
+    "slice:el_m'ghair",
+    "slice:ghardaïa"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000279",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

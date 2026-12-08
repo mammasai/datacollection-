@@ -1,0 +1,140 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن) / Production (milliers de t)"
+   ],
+   "rows": [
+    [
+     "تمنراست / Tamanrasset",
+     462.6
+    ],
+    [
+     "الوادي / El Oued",
+     21.7
+    ],
+    [
+     "تقرت / Touggourt",
+     369.5
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن) / Production (milliers de t)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "462.6",
+     "21.7",
+     "369.5"
+    ],
+    "values": [
+     462.6,
+     21.7,
+     369.5
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "tamanrasset",
+    "label": "تمنراست / Tamanrasset",
+    "percent": 54.2,
+    "percent_label": "54.2%",
+    "value": 462.6
+   },
+   {
+    "key": "el_oued",
+    "label": "الوادي / El Oued",
+    "percent": 2.5,
+    "percent_label": "2.5%",
+    "value": 21.7
+   },
+   {
+    "key": "touggourt",
+    "label": "تقرت / Touggourt",
+    "percent": 43.3,
+    "percent_label": "43.3%",
+    "value": 369.5
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية / Production de dattes par wilaya",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست / Tamanrasset",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "el_oued",
+     "label": "الوادي / El Oued",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت / Touggourt",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606125,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 43.3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:touggourt"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le pourcentage de « Touggourt » ?"
+  },
+  {
+   "answer": "Tamanrasset",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:tamanrasset",
+    "slice:el_oued",
+    "slice:touggourt"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la plus grande part ?"
+  }
+ ],
+ "sample_id": "DZI2S_000047",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "pie"
+}

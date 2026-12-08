@@ -1,0 +1,290 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "الجزائر / Alger",
+    "الوادي / El Oued"
+   ],
+   "rows": [
+    [
+     "جانفي / janvier",
+     34.8,
+     14.4
+    ],
+    [
+     "فيفري / février",
+     2.1,
+     29.8
+    ],
+    [
+     "مارس / mars",
+     29.6,
+     21.4
+    ],
+    [
+     "أفريل / avril",
+     41.8,
+     26.0
+    ],
+    [
+     "ماي / mai",
+     29.4,
+     40.0
+    ],
+    [
+     "جوان / juin",
+     0.5,
+     26.8
+    ],
+    [
+     "جويلية / juillet",
+     40.0,
+     31.9
+    ],
+    [
+     "أوت / août",
+     28.0,
+     33.7
+    ],
+    [
+     "سبتمبر / septembre",
+     18.5,
+     23.0
+    ],
+    [
+     "أكتوبر / octobre",
+     42.5,
+     3.3
+    ],
+    [
+     "نوفمبر / novembre",
+     16.3,
+     3.5
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الجزائر / Alger",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "34.8",
+     "2.1",
+     "29.6",
+     "41.8",
+     "29.4",
+     "0.5",
+     "40.0",
+     "28.0",
+     "18.5",
+     "42.5",
+     "16.3"
+    ],
+    "values": [
+     34.8,
+     2.1,
+     29.6,
+     41.8,
+     29.4,
+     0.5,
+     40.0,
+     28.0,
+     18.5,
+     42.5,
+     16.3
+    ]
+   },
+   {
+    "name": "الوادي / El Oued",
+    "name_ar": "الوادي",
+    "name_fr": "El Oued",
+    "value_labels": [
+     "14.4",
+     "29.8",
+     "21.4",
+     "26.0",
+     "40.0",
+     "26.8",
+     "31.9",
+     "33.7",
+     "23.0",
+     "3.3",
+     "3.5"
+    ],
+    "values": [
+     14.4,
+     29.8,
+     21.4,
+     26.0,
+     40.0,
+     26.8,
+     31.9,
+     33.7,
+     23.0,
+     3.3,
+     3.5
+    ]
+   }
+  ],
+  "title": "التساقط الشهري / Pluviométrie mensuelle",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m01",
+     "label": "جانفي / janvier",
+     "label_ar": "جانفي",
+     "label_fr": "janvier"
+    },
+    {
+     "key": "m02",
+     "label": "فيفري / février",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر / octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر / novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 50,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "title": "التساقط (ملم) / Pluie (mm)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606093,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 28.0,
+   "answer_tolerance": 1.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m08"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «أوت» في السلسلة «الجزائر»؟"
+  },
+  {
+   "answer": 283.5,
+   "answer_tolerance": 11.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m01",
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم في «الجزائر»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000015",
+ "style": {
+  "font_size": 15,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "line"
+}

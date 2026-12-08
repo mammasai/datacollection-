@@ -1,0 +1,179 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "دفع نقدي",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": true,
+    "label": "دفع بالبطاقة",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "المادة",
+    "الكمية",
+    "سعر الوحدة (دج)",
+    "المبلغ (دج)"
+   ],
+   "items": [
+    {
+     "amount": 2410,
+     "amount_label": "2,410.00",
+     "label": "تمر (كغ)",
+     "label_fr": "Dattes (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 482,
+     "unit_price_label": "482.00"
+    },
+    {
+     "amount": 525,
+     "amount_label": "525.00",
+     "label": "طماطم (كغ)",
+     "label_fr": "Tomates (kg)",
+     "qty": 3,
+     "qty_label": "3",
+     "unit_price": 175,
+     "unit_price_label": "175.00"
+    },
+    {
+     "amount": 354,
+     "amount_label": "354.00",
+     "label": "سميد (كغ)",
+     "label_fr": "Semoule (kg)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 59,
+     "unit_price_label": "59.00"
+    },
+    {
+     "amount": 868,
+     "amount_label": "868.00",
+     "label": "عدس (كغ)",
+     "label_fr": "Lentilles (kg)",
+     "qty": 2,
+     "qty_label": "2",
+     "unit_price": 434,
+     "unit_price_label": "434.00"
+    },
+    {
+     "amount": 2376,
+     "amount_label": "2,376.00",
+     "label": "حليب (ل)",
+     "label_fr": "Lait (L)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 396,
+     "unit_price_label": "396.00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "المجموع دون رسوم",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "6,533.00",
+     "value_normalized": 6533,
+     "value_type": "number"
+    },
+    {
+     "key": "الرسم على القيمة المضافة 19%",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "1,241.27",
+     "value_normalized": 1241.27,
+     "value_type": "number"
+    },
+    {
+     "key": "المجموع بكل الرسوم",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "7,774.27",
+     "value_normalized": 7774.27,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-38669",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "رقم الفاتورة",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-38669",
+      "value_normalized": "FICT-38669",
+      "value_type": "id"
+     },
+     {
+      "key": "التاريخ",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "13/10/2026",
+      "value_normalized": "2026-10-13",
+      "value_type": "date"
+     },
+     {
+      "key": "الزبون",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "نور الهدى فيكتيف",
+      "value_normalized": "Nour El Houda FICTIF",
+      "value_type": "text"
+     }
+    ],
+    "title": "معلومات الفاتورة"
+   }
+  ],
+  "title": "فاتورة (وهمية) — بقالة النخلة",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606083,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "13/10/2026",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:1"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «التاريخ»؟"
+  },
+  {
+   "answer": 7774.27,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هو المبلغ الإجمالي بكل الرسوم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000005",
+ "style": {
+  "font_size": 13,
+  "layout": "one_column",
+  "theme": "sand",
+  "width": 760
+ },
+ "subtype": "invoice"
+}

@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "نعم / Oui",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "لا / Non",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "b"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "بداية / Début"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "قياس رطوبة التربة / Mesure de l'humidité du sol"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "مقارنة بالعتبة / Comparaison au seuil"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "التربة جافة؟ / Sol sec ?"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "فتح صمام السقي / Ouverture de la vanne"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "تسجيل الكمية / Enregistrement du volume"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "انتظار القياس الموالي / Attendre la mesure suivante"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "نهاية / Fin"
+   }
+  ],
+  "title": "سقي النخيل / Irrigation des palmiers"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606280,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "Comparaison au seuil",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "fr",
+   "operation": "next_step",
+   "question": "Quelle étape suit « Mesure de l'humidité du sol » ?"
+  },
+  {
+   "answer": "Attendre la mesure suivante",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "fr",
+   "operation": "branch",
+   "question": "Que se passe-t-il si la réponse est « Non » à « Sol sec ? » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000202",
+ "style": {
+  "font_size": 14,
+  "node_shape": "rounded",
+  "theme": "classic",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

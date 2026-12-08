@@ -1,0 +1,13 @@
+subtype,ar,fr,ar-fr,total,derived_degraded,simulated_capture,captured_real
+bar_grouped,8,6,6,20,4,5,0
+bar_horizontal,8,6,6,20,4,5,0
+bar_vertical,12,9,9,30,6,5,0
+flowchart,10,8,7,25,5,5,0
+hierarchical_table,14,11,10,35,7,5,0
+invoice,8,6,6,20,4,5,0
+line,12,9,9,30,6,5,0
+org_tree,10,8,7,25,5,5,0
+pie,8,6,6,20,4,5,0
+registration_form,8,6,6,20,4,5,0
+request_form,8,6,6,20,4,5,0
+simple_table,14,11,10,35,7,5,0

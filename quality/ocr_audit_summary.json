@@ -1,0 +1,125 @@
+{
+ "lang": {
+  "ara": {
+   "n": 2603,
+   "mean_cer": 0.2207,
+   "exact_match_rate": 0.6758
+  },
+  "fra": {
+   "n": 4662,
+   "mean_cer": 0.0092,
+   "exact_match_rate": 0.9558
+  }
+ },
+ "role": {
+  "axis_title": {
+   "n": 260,
+   "mean_cer": 0.0393,
+   "exact_match_rate": 0.8846
+  },
+  "category_label": {
+   "n": 646,
+   "mean_cer": 0.0438,
+   "exact_match_rate": 0.9272
+  },
+  "cell_text": {
+   "n": 2556,
+   "mean_cer": 0.0807,
+   "exact_match_rate": 0.903
+  },
+  "checkbox_label": {
+   "n": 208,
+   "mean_cer": 0.1018,
+   "exact_match_rate": 0.8798
+  },
+  "edge_label": {
+   "n": 64,
+   "mean_cer": 0.099,
+   "exact_match_rate": 0.875
+  },
+  "field_key": {
+   "n": 520,
+   "mean_cer": 0.217,
+   "exact_match_rate": 0.4038
+  },
+  "field_value": {
+   "n": 454,
+   "mean_cer": 0.1391,
+   "exact_match_rate": 0.8326
+  },
+  "header_text": {
+   "n": 138,
+   "mean_cer": 0.029,
+   "exact_match_rate": 0.6304
+  },
+  "legend_label": {
+   "n": 196,
+   "mean_cer": 0.0255,
+   "exact_match_rate": 0.9643
+  },
+  "node_text": {
+   "n": 556,
+   "mean_cer": 0.0083,
+   "exact_match_rate": 0.9514
+  },
+  "note": {
+   "n": 90,
+   "mean_cer": 0.0035,
+   "exact_match_rate": 0.9222
+  },
+  "section_title": {
+   "n": 130,
+   "mean_cer": 0.0319,
+   "exact_match_rate": 0.9231
+  },
+  "signature_label": {
+   "n": 78,
+   "mean_cer": 0.0,
+   "exact_match_rate": 1.0
+  },
+  "tick_label": {
+   "n": 530,
+   "mean_cer": 0.1098,
+   "exact_match_rate": 0.8679
+  },
+  "title": {
+   "n": 388,
+   "mean_cer": 0.0578,
+   "exact_match_rate": 0.8866
+  },
+  "value_label": {
+   "n": 451,
+   "mean_cer": 0.1559,
+   "exact_match_rate": 0.8004
+  }
+ },
+ "script": {
+  "arabic": {
+   "n": 2307,
+   "mean_cer": 0.1206,
+   "exact_match_rate": 0.7612
+  },
+  "arabic_indic_digits": {
+   "n": 296,
+   "mean_cer": 1.0003,
+   "exact_match_rate": 0.0101
+  },
+  "digits_symbols": {
+   "n": 2587,
+   "mean_cer": 0.0069,
+   "exact_match_rate": 0.9799
+  },
+  "latin": {
+   "n": 2075,
+   "mean_cer": 0.0121,
+   "exact_match_rate": 0.9258
+  }
+ },
+ "overall": {
+  "n_lines": 7265,
+  "n_samples": 300,
+  "mean_cer": 0.085,
+  "exact_match_rate": 0.8555,
+  "lines_cer_gt_0.5": 534
+ }
+}

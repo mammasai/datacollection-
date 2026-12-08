@@ -1,0 +1,383 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Wilaya",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Variétés",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Degla Beida",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Ghars",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Mech Degla",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "El M'Ghair",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "6 553",
+    "value": 6553.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "5 650",
+    "value": 5650.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "2 445",
+    "value": 2445.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Biskra",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "6 318",
+    "value": 6318.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "7 966",
+    "value": 7966.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "7 837",
+    "value": 7837.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Ouargla",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "5 476",
+    "value": 5476.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "8 589",
+    "value": 8589.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "6 701",
+    "value": 6701.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Touggourt",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "8 421",
+    "value": 8421.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "5 249",
+    "value": 5249.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "4 950",
+    "value": 4950.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "Total",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "26 768",
+    "value": 26768.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "27 454",
+    "value": 27454.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "21 933",
+    "value": 21933.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Variétés",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "Degla Beida",
+    "label_ar": "دقلة بيضاء",
+    "label_fr": "Degla Beida"
+   },
+   {
+    "label": "Ghars",
+    "label_ar": "غرس",
+    "label_fr": "Ghars"
+   },
+   {
+    "label": "Mech Degla",
+    "label_ar": "مش دقلة",
+    "label_fr": "Mech Degla"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "Wilaya",
+  "rows": [
+   {
+    "label": "El M'Ghair",
+    "label_ar": "المغير",
+    "label_fr": "El M'Ghair",
+    "value_labels": [
+     "6 553",
+     "5 650",
+     "2 445"
+    ],
+    "values": [
+     6553.0,
+     5650.0,
+     2445.0
+    ]
+   },
+   {
+    "label": "Biskra",
+    "label_ar": "بسكرة",
+    "label_fr": "Biskra",
+    "value_labels": [
+     "6 318",
+     "7 966",
+     "7 837"
+    ],
+    "values": [
+     6318.0,
+     7966.0,
+     7837.0
+    ]
+   },
+   {
+    "label": "Ouargla",
+    "label_ar": "ورقلة",
+    "label_fr": "Ouargla",
+    "value_labels": [
+     "5 476",
+     "8 589",
+     "6 701"
+    ],
+    "values": [
+     5476.0,
+     8589.0,
+     6701.0
+    ]
+   },
+   {
+    "label": "Touggourt",
+    "label_ar": "تقرت",
+    "label_fr": "Touggourt",
+    "value_labels": [
+     "8 421",
+     "5 249",
+     "4 950"
+    ],
+    "values": [
+     8421.0,
+     5249.0,
+     4950.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Production de dattes par variété (t)",
+  "topic": "dates_by_wilaya",
+  "total": {
+   "label": "Total",
+   "value_labels": [
+    "26 768",
+    "27 454",
+    "21 933"
+   ],
+   "values": [
+    26768.0,
+    27454.0,
+    21933.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606291,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 4950.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:3:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Touggourt », colonne « Mech Degla » ?"
+  },
+  {
+   "answer": "Ouargla",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Ghars » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000213",
+ "style": {
+  "borders": "all",
+  "font_size": 15,
+  "theme": "sand",
+  "total_row": true,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

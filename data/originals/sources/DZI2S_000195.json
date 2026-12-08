@@ -1,0 +1,206 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "السنة",
+    "السياح (بالآلاف)"
+   ],
+   "rows": [
+    [
+     "2016",
+     23.4
+    ],
+    [
+     "2017",
+     32.8
+    ],
+    [
+     "2018",
+     48.5
+    ],
+    [
+     "2019",
+     45.7
+    ],
+    [
+     "2020",
+     17.2
+    ],
+    [
+     "2021",
+     93.8
+    ],
+    [
+     "2022",
+     83.5
+    ],
+    [
+     "2023",
+     10.2
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "السياح (بالآلاف)",
+    "name_ar": "السياح (بالآلاف)",
+    "name_fr": "Touristes (milliers)",
+    "value_labels": [
+     "23.4",
+     "32.8",
+     "48.5",
+     "45.7",
+     "17.2",
+     "93.8",
+     "83.5",
+     "10.2"
+    ],
+    "values": [
+     23.4,
+     32.8,
+     48.5,
+     45.7,
+     17.2,
+     93.8,
+     83.5,
+     10.2
+    ]
+   }
+  ],
+  "title": "عدد السياح الوافدين",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2016",
+     "label": "2016",
+     "label_ar": "2016",
+     "label_fr": "2016"
+    },
+    {
+     "key": "2017",
+     "label": "2017",
+     "label_ar": "2017",
+     "label_fr": "2017"
+    },
+    {
+     "key": "2018",
+     "label": "2018",
+     "label_ar": "2018",
+     "label_fr": "2018"
+    },
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    }
+   ],
+   "title": "السنة"
+  },
+  "y_axis": {
+   "max": 100,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "20",
+    "40",
+    "60",
+    "80",
+    "100"
+   ],
+   "ticks": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100
+   ],
+   "title": "السياح (بالآلاف)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606273,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 10.2,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2023"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «2023»؟"
+  },
+  {
+   "answer": "2021",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:2016",
+    "mark:0:2017",
+    "mark:0:2018",
+    "mark:0:2019",
+    "mark:0:2020",
+    "mark:0:2021",
+    "mark:0:2022",
+    "mark:0:2023"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة ذات القيمة الأعلى؟"
+  }
+ ],
+ "sample_id": "DZI2S_000195",
+ "style": {
+  "font_size": 14,
+  "gridlines": false,
+  "height": 480,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_horizontal"
+}

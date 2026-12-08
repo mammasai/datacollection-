@@ -1,0 +1,180 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "المغير",
+     354.4
+    ],
+    [
+     "الأغواط",
+     197.2
+    ],
+    [
+     "تقرت",
+     378.0
+    ],
+    [
+     "غرداية",
+     129.1
+    ],
+    [
+     "بسكرة",
+     53.9
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "354.4",
+     "197.2",
+     "378.0",
+     "129.1",
+     "53.9"
+    ],
+    "values": [
+     354.4,
+     197.2,
+     378.0,
+     129.1,
+     53.9
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "el_m'ghair",
+    "label": "المغير",
+    "percent": 31.9,
+    "percent_label": "31.9%",
+    "value": 354.4
+   },
+   {
+    "key": "laghouat",
+    "label": "الأغواط",
+    "percent": 17.7,
+    "percent_label": "17.7%",
+    "value": 197.2
+   },
+   {
+    "key": "touggourt",
+    "label": "تقرت",
+    "percent": 34.0,
+    "percent_label": "34.0%",
+    "value": 378.0
+   },
+   {
+    "key": "ghardaïa",
+    "label": "غرداية",
+    "percent": 11.6,
+    "percent_label": "11.6%",
+    "value": 129.1
+   },
+   {
+    "key": "biskra",
+    "label": "بسكرة",
+    "percent": 4.8,
+    "percent_label": "4.8%",
+    "value": 53.9
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "el_m'ghair",
+     "label": "المغير",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    },
+    {
+     "key": "laghouat",
+     "label": "الأغواط",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "غرداية",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "biskra",
+     "label": "بسكرة",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606285,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 17.7,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:laghouat"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «الأغواط»؟"
+  },
+  {
+   "answer": "تقرت",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:el_m'ghair",
+    "slice:laghouat",
+    "slice:touggourt",
+    "slice:ghardaïa",
+    "slice:biskra"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000207",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "pie"
+}

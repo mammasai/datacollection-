@@ -1,0 +1,143 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "طالب جديد",
+    "label_fr": "Nouvel inscrit"
+   },
+   {
+    "checked": true,
+    "label": "منحة",
+    "label_fr": "Boursier"
+   },
+   {
+    "checked": false,
+    "label": "إقامة جامعية",
+    "label_fr": "Résidence universitaire"
+   }
+  ],
+  "form_type": "registration_form",
+  "reference": "FICT-91053",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "خديجة وهمي",
+      "value_normalized": "Khadidja FANTÔME",
+      "value_type": "text"
+     },
+     {
+      "key": "تاريخ الميلاد",
+      "key_ar": "تاريخ الميلاد",
+      "key_fr": "Date de naissance",
+      "value": "١٠/٠١/١٩٩٨",
+      "value_normalized": "1998-01-10",
+      "value_type": "date"
+     },
+     {
+      "key": "ولاية الإقامة",
+      "key_ar": "ولاية الإقامة",
+      "key_fr": "Wilaya de résidence",
+      "value": "تلمسان",
+      "value_normalized": "Tlemcen",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم التسجيل",
+      "key_ar": "رقم التسجيل",
+      "key_fr": "N° d'inscription",
+      "value": "FICT-91053",
+      "value_normalized": "FICT-91053",
+      "value_type": "id"
+     }
+    ],
+    "title": "المعلومات الشخصية"
+   },
+   {
+    "fields": [
+     {
+      "key": "القسم",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الفيزياء",
+      "value_normalized": "Physique",
+      "value_type": "text"
+     },
+     {
+      "key": "التخصص",
+      "key_ar": "التخصص",
+      "key_fr": "Spécialité",
+      "value": "فيزياء المواد",
+      "value_normalized": "Physique des matériaux",
+      "value_type": "text"
+     },
+     {
+      "key": "المستوى",
+      "key_ar": "المستوى",
+      "key_fr": "Niveau",
+      "value": "ليسانس 3",
+      "value_normalized": "Licence 3",
+      "value_type": "text"
+     },
+     {
+      "key": "معدل البكالوريا",
+      "key_ar": "معدل البكالوريا",
+      "key_fr": "Moyenne du bac",
+      "value": "١٤٫٣٠",
+      "value_normalized": 14.3,
+      "value_type": "number"
+     }
+    ],
+    "title": "المعلومات البيداغوجية"
+   }
+  ],
+  "title": "استمارة تسجيل جامعي (نموذج وهمي)",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606174,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "الفيزياء",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:4"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «القسم»؟"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:2"
+   ],
+   "language": "ar",
+   "operation": "checkbox_state",
+   "question": "هل الخانة «إقامة جامعية» مؤشر عليها؟"
+  }
+ ],
+ "sample_id": "DZI2S_000096",
+ "style": {
+  "font_size": 13,
+  "layout": "two_columns",
+  "theme": "dark_header",
+  "width": 760
+ },
+ "subtype": "registration_form"
+}

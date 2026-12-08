@@ -1,0 +1,421 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القسم",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "2021",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "2022",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "2023",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الفيزياء",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "١٬٦٠٠",
+    "value": 1600.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "٢٬١٧٣",
+    "value": 2173.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "٢٬٣٧٢",
+    "value": 2372.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "الري",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "١٬٩٣٨",
+    "value": 1938.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "١٧٧",
+    "value": 177.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "١٬٤٤٧",
+    "value": 1447.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "الهندسة المدنية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "٢٠٦",
+    "value": 206.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "١٬٥١٧",
+    "value": 1517.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "١٬٢٨٧",
+    "value": 1287.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "البيولوجيا",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٢٬٢٤٧",
+    "value": 2247.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٧٤١",
+    "value": 741.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "٢٬٢٩٥",
+    "value": 2295.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "الفلاحة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٦٨٣",
+    "value": 683.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "٢٬١٢٩",
+    "value": 2129.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "١٬٨٢٨",
+    "value": 1828.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "المجموع",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٦٬٦٧٤",
+    "value": 6674.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٦٬٧٣٧",
+    "value": 6737.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "٩٬٢٢٩",
+    "value": 9229.0
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "2021",
+    "label_ar": "2021",
+    "label_fr": "2021"
+   },
+   {
+    "label": "2022",
+    "label_ar": "2022",
+    "label_fr": "2022"
+   },
+   {
+    "label": "2023",
+    "label_ar": "2023",
+    "label_fr": "2023"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "القسم",
+  "rows": [
+   {
+    "label": "الفيزياء",
+    "label_ar": "الفيزياء",
+    "label_fr": "Physique",
+    "value_labels": [
+     "١٬٦٠٠",
+     "٢٬١٧٣",
+     "٢٬٣٧٢"
+    ],
+    "values": [
+     1600.0,
+     2173.0,
+     2372.0
+    ]
+   },
+   {
+    "label": "الري",
+    "label_ar": "الري",
+    "label_fr": "Hydraulique",
+    "value_labels": [
+     "١٬٩٣٨",
+     "١٧٧",
+     "١٬٤٤٧"
+    ],
+    "values": [
+     1938.0,
+     177.0,
+     1447.0
+    ]
+   },
+   {
+    "label": "الهندسة المدنية",
+    "label_ar": "الهندسة المدنية",
+    "label_fr": "Génie civil",
+    "value_labels": [
+     "٢٠٦",
+     "١٬٥١٧",
+     "١٬٢٨٧"
+    ],
+    "values": [
+     206.0,
+     1517.0,
+     1287.0
+    ]
+   },
+   {
+    "label": "البيولوجيا",
+    "label_ar": "البيولوجيا",
+    "label_fr": "Biologie",
+    "value_labels": [
+     "٢٬٢٤٧",
+     "٧٤١",
+     "٢٬٢٩٥"
+    ],
+    "values": [
+     2247.0,
+     741.0,
+     2295.0
+    ]
+   },
+   {
+    "label": "الفلاحة",
+    "label_ar": "الفلاحة",
+    "label_fr": "Agronomie",
+    "value_labels": [
+     "٦٨٣",
+     "٢٬١٢٩",
+     "١٬٨٢٨"
+    ],
+    "values": [
+     683.0,
+     2129.0,
+     1828.0
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "تطور عدد الطلبة حسب القسم",
+  "topic": "students_by_dept",
+  "total": {
+   "label": "المجموع",
+   "value_labels": [
+    "٦٬٦٧٤",
+    "٦٬٧٣٧",
+    "٩٬٢٢٩"
+   ],
+   "values": [
+    6674.0,
+    6737.0,
+    9229.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606332,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 1938.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:1:0"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «الري» والعمود «2021»؟"
+  },
+  {
+   "answer": "الفيزياء",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «2023»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000254",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 13,
+  "theme": "mono",
+  "total_row": true,
+  "width": 960,
+  "zebra": true
+ },
+ "subtype": "simple_table"
+}

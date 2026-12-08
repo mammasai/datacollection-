@@ -1,0 +1,222 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "2023",
+    "2024"
+   ],
+   "rows": [
+    [
+     "جوان",
+     29.7,
+     24.9
+    ],
+    [
+     "جويلية",
+     30.9,
+     29.3
+    ],
+    [
+     "أوت",
+     29.2,
+     27.1
+    ],
+    [
+     "سبتمبر",
+     27.4,
+     26.4
+    ],
+    [
+     "أكتوبر",
+     26.4,
+     25.2
+    ],
+    [
+     "نوفمبر",
+     23.7,
+     22.9
+    ],
+    [
+     "ديسمبر",
+     21.9,
+     19.3
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "2023",
+    "name_ar": "2023",
+    "name_fr": "2023",
+    "value_labels": [
+     "٢٩٫٧",
+     "٣٠٫٩",
+     "٢٩٫٢",
+     "٢٧٫٤",
+     "٢٦٫٤",
+     "٢٣٫٧",
+     "٢١٫٩"
+    ],
+    "values": [
+     29.7,
+     30.9,
+     29.2,
+     27.4,
+     26.4,
+     23.7,
+     21.9
+    ]
+   },
+   {
+    "name": "2024",
+    "name_ar": "2024",
+    "name_fr": "2024",
+    "value_labels": [
+     "٢٤٫٩",
+     "٢٩٫٣",
+     "٢٧٫١",
+     "٢٦٫٤",
+     "٢٥٫٢",
+     "٢٢٫٩",
+     "١٩٫٣"
+    ],
+    "values": [
+     24.9,
+     29.3,
+     27.1,
+     26.4,
+     25.2,
+     22.9,
+     19.3
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "ديسمبر",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "٠",
+    "١٠",
+    "٢٠",
+    "٣٠",
+    "٤٠"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "درجة الحرارة (°م)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606365,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 29.2,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m08"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «أوت» في السلسلة «2023»؟"
+  },
+  {
+   "answer": "ديسمبر",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11",
+    "mark:0:m12"
+   ],
+   "language": "ar",
+   "operation": "argmin",
+   "question": "ما هي الفئة ذات القيمة الأدنى في «2023»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000287",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_grouped"
+}

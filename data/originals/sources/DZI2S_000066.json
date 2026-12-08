@@ -1,0 +1,150 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "Wilaya",
+    "Production (milliers de t)"
+   ],
+   "rows": [
+    [
+     "Biskra",
+     178.2
+    ],
+    [
+     "El M'Ghair",
+     71.1
+    ],
+    [
+     "Ouargla",
+     274.8
+    ],
+    [
+     "Ghardaïa",
+     130.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Production (milliers de t)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "178,2",
+     "71,1",
+     "274,8",
+     "130,7"
+    ],
+    "values": [
+     178.2,
+     71.1,
+     274.8,
+     130.7
+    ]
+   }
+  ],
+  "title": "Production de dattes par wilaya",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "biskra",
+     "label": "Biskra",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "el_m'ghair",
+     "label": "El M'Ghair",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    },
+    {
+     "key": "ouargla",
+     "label": "Ouargla",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "Ghardaïa",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    }
+   ],
+   "title": "Wilaya"
+  },
+  "y_axis": {
+   "max": 300,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300
+   ],
+   "title": "Production (milliers de t)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606144,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 130.7,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:ghardaïa"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Ghardaïa » ?"
+  },
+  {
+   "answer": "El M'Ghair",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:biskra",
+    "mark:0:el_m'ghair",
+    "mark:0:ouargla",
+    "mark:0:ghardaïa"
+   ],
+   "language": "fr",
+   "operation": "argmin",
+   "question": "Quelle catégorie a la valeur la plus faible ?"
+  }
+ ],
+ "sample_id": "DZI2S_000066",
+ "style": {
+  "font_size": 15,
+  "gridlines": false,
+  "height": 520,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_horizontal"
+}

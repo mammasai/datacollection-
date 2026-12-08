@@ -1,0 +1,200 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "الوادي",
+     64.1
+    ],
+    [
+     "ورقلة",
+     229.1
+    ],
+    [
+     "الأغواط",
+     226.3
+    ],
+    [
+     "تمنراست",
+     360.2
+    ],
+    [
+     "بسكرة",
+     444.6
+    ],
+    [
+     "أدرار",
+     184.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "64.1",
+     "229.1",
+     "226.3",
+     "360.2",
+     "444.6",
+     "184.4"
+    ],
+    "values": [
+     64.1,
+     229.1,
+     226.3,
+     360.2,
+     444.6,
+     184.4
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "el_oued",
+    "label": "الوادي",
+    "percent": 4.2,
+    "percent_label": "4.2%",
+    "value": 64.1
+   },
+   {
+    "key": "ouargla",
+    "label": "ورقلة",
+    "percent": 15.2,
+    "percent_label": "15.2%",
+    "value": 229.1
+   },
+   {
+    "key": "laghouat",
+    "label": "الأغواط",
+    "percent": 15.0,
+    "percent_label": "15.0%",
+    "value": 226.3
+   },
+   {
+    "key": "tamanrasset",
+    "label": "تمنراست",
+    "percent": 23.9,
+    "percent_label": "23.9%",
+    "value": 360.2
+   },
+   {
+    "key": "biskra",
+    "label": "بسكرة",
+    "percent": 29.5,
+    "percent_label": "29.5%",
+    "value": 444.6
+   },
+   {
+    "key": "adrar",
+    "label": "أدرار",
+    "percent": 12.2,
+    "percent_label": "12.2%",
+    "value": 184.4
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "el_oued",
+     "label": "الوادي",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "ouargla",
+     "label": "ورقلة",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    },
+    {
+     "key": "laghouat",
+     "label": "الأغواط",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "biskra",
+     "label": "بسكرة",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "adrar",
+     "label": "أدرار",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606090,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 15.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:laghouat"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «الأغواط»؟"
+  },
+  {
+   "answer": "بسكرة",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:el_oued",
+    "slice:ouargla",
+    "slice:laghouat",
+    "slice:tamanrasset",
+    "slice:biskra",
+    "slice:adrar"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000012",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "pie"
+}

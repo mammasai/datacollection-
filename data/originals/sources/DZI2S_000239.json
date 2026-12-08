@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "نعم / Oui",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "لا / Non",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "b"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "بداية / Début"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "إيداع الملف / Dépôt du dossier"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "مراجعة الوثائق / Vérification des pièces"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "الملف كامل؟ / Dossier complet ?"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "دفع حقوق التسجيل / Paiement des droits"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "سحب بطاقة الطالب / Retrait de la carte"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "إكمال الوثائق / Compléter le dossier"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "نهاية / Fin"
+   }
+  ],
+  "title": "التسجيل الجامعي / Inscription universitaire"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606317,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "Vérification des pièces",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "fr",
+   "operation": "next_step",
+   "question": "Quelle étape suit « Dépôt du dossier » ?"
+  },
+  {
+   "answer": "Compléter le dossier",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "fr",
+   "operation": "branch",
+   "question": "Que se passe-t-il si la réponse est « Non » à « Dossier complet ? » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000239",
+ "style": {
+  "font_size": 13,
+  "node_shape": "rounded",
+  "theme": "pastel",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

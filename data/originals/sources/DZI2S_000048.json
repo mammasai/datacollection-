@@ -1,0 +1,254 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "Température (°C)"
+   ],
+   "rows": [
+    [
+     "janvier",
+     17.4
+    ],
+    [
+     "février",
+     17.9
+    ],
+    [
+     "mars",
+     20.8
+    ],
+    [
+     "avril",
+     20.4
+    ],
+    [
+     "mai",
+     23.3
+    ],
+    [
+     "juin",
+     26.2
+    ],
+    [
+     "juillet",
+     28.0
+    ],
+    [
+     "août",
+     26.2
+    ],
+    [
+     "septembre",
+     26.6
+    ],
+    [
+     "octobre",
+     22.4
+    ],
+    [
+     "novembre",
+     21.5
+    ],
+    [
+     "décembre",
+     20.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Température (°C)",
+    "name_ar": "درجة الحرارة (°م)",
+    "name_fr": "Température (°C)",
+    "value_labels": [
+     "17,4",
+     "17,9",
+     "20,8",
+     "20,4",
+     "23,3",
+     "26,2",
+     "28,0",
+     "26,2",
+     "26,6",
+     "22,4",
+     "21,5",
+     "20,7"
+    ],
+    "values": [
+     17.4,
+     17.9,
+     20.8,
+     20.4,
+     23.3,
+     26.2,
+     28.0,
+     26.2,
+     26.6,
+     22.4,
+     21.5,
+     20.7
+    ]
+   }
+  ],
+  "title": "Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m01",
+     "label": "janvier",
+     "label_ar": "جانفي",
+     "label_fr": "janvier"
+    },
+    {
+     "key": "m02",
+     "label": "février",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "décembre",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 30,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "title": "Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606126,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 20.7,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m12"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « décembre » ?"
+  },
+  {
+   "answer": "juillet",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m01",
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11",
+    "mark:0:m12"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la valeur la plus élevée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000048",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "line"
+}

@@ -1,0 +1,279 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,xcolor,amsmath,siunitx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\input{generated_numbers.tex}
+
+\title{\textbf{DZ-I2S: An Algerian Arabic--French Image-to-Structured-Data Dataset}\\[2pt]
+\large Computer Vision Dataset Collection --- Subject 20 (Multimodal Image-to-Structured-Data)}
+\author{Mamma Sai \and Zineb Benaceur\\[2pt]
+\small Supervisor: Dr.\ Mohammed Anouar Naoui\\
+\small Department of Computer Science, University of Echahid Hamma Lakhdar -- El Oued, Algeria}
+\date{Academic year 2026--2027 \quad (dataset version v1.0, 2 December 2026)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present DZ-I2S, a dataset of \NOrig{} original images of charts, tables, fictional forms and
+diagrams in Arabic (\NAr), French (\NFr) and bilingual Arabic/French (\NArFr), each paired with the
+exact structured data it was generated from. Every image is rendered from a seeded generator through a
+browser engine, so all values are known by construction and every one of the \NOcr{} text lines,
+\NMarks{} chart marks, \NCells{} table cells, \NFields{} form fields and \NNodes{} diagram nodes carries
+a pixel-exact box. The dataset targets conventions absent from existing chart and document benchmarks:
+mirrored right-to-left chart geometry (\NRtl{} RTL images), Arabic-Indic digits, French and Arabic number
+formats, Algerian month names and Algerian Dinar amounts. A degraded subset of \NDerived{} images and a
+simulated phone-capture subset of \NSim{} images give the same ground truth under different acquisition
+conditions. Automated checks confirm byte-identical regeneration (\NRegen/\NOrig), text fidelity
+(\NTextOK/\NTextExp{} strings), value recovery from pixel geometry (\NMarkOK/\NMarks{} marks, maximum
+error \MaxGeomErr{}~px) and QA correctness (\NQAok{} answers). A visual review of a 20\% subset, performed by an
+AI model rather than by humans, found \AIfail{} images with problems invisible to the automated checks; the
+generator was fixed in \AIfixes{} places and all reviewed images then passed. Tesseract reads the same text with
+mean CER \CondClean{} on clean renders, \CondDeg{} on degraded scans and \CondSim{} on simulated captures.
+\end{abstract}
+
+\section{Introduction and problem}
+Converting an image of a chart, a table or a form into machine-readable data (``image-to-structure'')
+is a core task for document assistants and vision--language models. In Algeria, administrative and
+university documents are routinely written in Arabic, French, or both on the same page, with
+right-to-left (RTL) layouts, Arabic-Indic or Western digits, and local month names
+(\emph{janvier} is \emph{jānfī}, \emph{juillet} is \emph{juwīliya}). Existing chart benchmarks are
+English and left-to-right, and the main Arabic document benchmark does not cover French or bilingual
+layouts. We therefore build a small but exactly labelled dataset, following the six-week protocol of
+the course handbook: compare related datasets, design a schema, pilot, collect, audit and freeze.
+
+\paragraph{Contributions.} (i) 300 original images over 4 families and 12 subtypes with gold JSON exported
+at generation; (ii) a rich, unified annotation: line-level text with box and 4-point quad, chart marks,
+table cells with spans, key--value fields, checkboxes, graph nodes/edges, a structure hierarchy and
+\NQA{} question--answer pairs; (iii) a reproducible verification pipeline whose every reported number is
+computed from the submitted files; (iv) paired clean/degraded/simulated-capture versions of the same content,
+with a first measurement of how acquisition alone degrades OCR.
+
+\section{Related datasets and novelty gap}
+Table~\ref{tab:related} summarises the three required comparisons.
+ChartQA~\cite{masry2022chartqa} gathers 20{,}882 real-world charts with 9{,}608 human-written and
+23{,}111 generated questions, in English. PlotQA~\cite{methani2020plotqa} renders 224{,}377 plots from
+real data tables with 28.9~M template questions, in English. KITAB-Bench~\cite{heakl2025kitab}, the
+handbook's main reference for this subject, provides 8{,}809 Arabic samples over 9 domains and 36
+sub-domains, including chart-to-JSON and diagram-to-JSON. Older synthetic chart sets
+(FigureQA~\cite{kahou2018figureqa}, DVQA~\cite{kafle2018dvqa}) and forms (FUNSD~\cite{jaume2019funsd})
+are English.
+
+\begin{table}[h]\centering\small
+\caption{Comparison with related datasets (sizes as reported by their authors).}\label{tab:related}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright}X>{\raggedright}X>{\raggedright}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+ & ChartQA & PlotQA & KITAB-Bench & \textbf{DZ-I2S} \\ \midrule
+Language & English & English & Arabic & Arabic, French, bilingual \\
+Families & charts & charts & OCR, tables, charts, diagrams, PDF & charts, tables, forms, diagrams \\
+Direction & LTR & LTR & RTL text & mirrored RTL geometry + LTR \\
+Gold & human/generated QA, tables for part & source tables, templates & inherited, manual, LLM-assisted & exported at generation, every element boxed \\
+Acquisition & web images & renders & mixed & render + degraded + simulated capture (same gold) \\
+Size & 20{,}882 charts & 224{,}377 plots & 8{,}809 samples & \NOrig{} + \NDerived{} + \NSim \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent\textbf{Measurable gap.} No compared dataset offers French and bilingual Arabic/French structured
+images with Maghreb locale conventions, mirrored RTL chart geometry, and exact gold for every pixel element,
+paired across acquisition conditions. We do not claim superiority on size or difficulty; the claim is
+submitted to the supervisor for confirmation.
+
+\section{Dataset design}
+\paragraph{Families and sampling.} The plan fixes 120 charts (vertical, grouped and horizontal bars, lines,
+pies), 70 tables (simple and two-level headers with row/column spans, optional total row), 60 fictional forms
+(university registration, administrative request, invoice with VAT~19\%) and 50 diagrams (organisation trees
+and flowcharts with a decision and a loop). Languages are cycled per subtype (Figure~\ref{fig:dist});
+\NEast{} Arabic images use Arabic-Indic digits. Visual factors (5 themes, widths, fonts, gridlines, printed
+values in \NValuesPrinted/\NCharts{} charts, legend position, rotated labels in \NRotated{} charts, borders,
+layouts) are sampled independently.
+
+\paragraph{Record schema.} One JSON line per image (\texttt{annotations/labels.jsonl}) validated by a JSON
+Schema. Besides metadata (language, direction, digit style, style factors, split, flags), each record holds:
+\texttt{structured} (gold content), \texttt{data\_table} for charts, \texttt{ocr\_lines} (text in logical order,
+box, quad, role, script, language), \texttt{marks}, \texttt{cells}, \texttt{fields}, \texttt{checkboxes},
+\texttt{nodes}/\texttt{edges}, a \texttt{hierarchy} tree, and \texttt{questions} (answer, type, operation,
+evidence references). Splits are a deterministic 70/15/15 hash (\NTrain/\NVal/\NTest); derived images
+inherit their parent's split.
+
+\begin{table}[t]\centering\small
+\caption{Original samples per subtype and language (generated from the label file).}\label{tab:sub}
+\input{generated_subtype_table.tex}
+\end{table}
+
+\noindent Listing~1 shows an abridged record (French bar chart \texttt{DZI2S\_000023}).
+\begin{small}\begin{verbatim}
+{"sample_id": "DZI2S_000023", "family": "chart", "subtype": "bar_vertical",
+ "language": "fr", "direction": "ltr", "image_size": [840, 558], "split": "train",
+ "annotations": {
+  "data_table": {"columns": ["Annee", "Abonnes (milliers)"],
+                 "rows": [["2016", 252.0], ["2017", 450.7], ...]},
+  "ocr_lines": [{"line_id": 0, "text": "Abonnes Internet", "bbox": [326.7, 20, 186.7, 24.7],
+                 "quad": [[326.7,20],[513.3,20],[513.3,44.7],[326.7,44.7]],
+                 "role": "title", "script": "latin", "language": "fr"}, ...],
+  "marks": [{"ref": "mark:0:2016", "type": "bar", "value": 252,
+             "bbox": [107.8, 308.9, 69.9, 153.8]}, ...],
+  "questions": [{"question": "Quelle est la valeur de << 2018 >> ?", "answer": 312.7,
+                 "answer_tolerance": 12.0, "exact_from_image": false,
+                 "operation": "retrieve", "evidence_refs": ["mark:0:2018"]}]},
+ "verified": true}
+\end{verbatim}\end{small}
+\vspace{-4pt}\noindent{\footnotesize Listing 1. Abridged record; accents and guillemets simplified for printing.}
+
+\begin{figure}[t]\centering
+\includegraphics[width=.49\linewidth]{figures/subtype_counts.png}\hfill
+\includegraphics[width=.49\linewidth]{figures/script_counts.png}
+\caption{Original samples per subtype (left) and annotated text lines per script (right).}\label{fig:dist}
+\end{figure}
+
+\section{Collection methodology and rights}
+\paragraph{Generation and rendering.} A seeded Python generator draws random values for Algerian-flavoured
+topics (date production by variety, rainfall, enrolment, prices in DA\ldots) and computes every derived
+quantity (percentages, totals, means, VAT, QA answers). Each record becomes a self-contained HTML/SVG page
+rendered by headless Chromium at scale~1; the browser reports the box of every annotated element and, for
+SVG text, a quad from its transform matrix, so rotated labels are exactly localised.
+\paragraph{Derived and simulated-capture subsets.} 20\% of each subtype is degraded (scale, $\pm2.5^\circ$ rotation,
+blur, noise, brightness, JPEG~35--65) with boxes re-projected through the stored affine transform. Sixty
+further IDs (5 per subtype) follow a capture plan of five lighting/angle/surface conditions. Because no real
+photographs could be taken in the available time, these are \emph{simulated} phone captures: the page is laid
+on white paper over a synthetic table, warped by a perspective transform (keystone up to 14\%, rotation
+$\pm4^\circ$), optionally bent, lit (colour cast, vignette, hand shadow, glare) and degraded (blur, motion blur,
+sensor noise, JPEG). The forward mapping is known, so every quad is projected exactly. They are labelled
+\texttt{simulated\_capture} and never presented as photographs; a script to register real photographs
+(\texttt{register\_captures.py}, EXIF stripped) is provided and \NCaptured{} are registered.
+\paragraph{Rights.} All content is original and fictional: random numbers, non-real surnames, \texttt{FICT-}
+references, visible ``fictional specimen'' watermark, no official letterhead, no people in photographs.
+Data under CC~BY~4.0 and code under MIT are proposed, subject to department approval.
+
+\section{Annotation protocol}
+Because values are known by construction, annotation is a \emph{verification} task rather than a labelling task.
+Guidelines fix conventions (logical text order, bilingual labels as two lines, box and quad definitions,
+RTL category order, table spans, ISO-normalised form values). The protocol plans two independent human reviewers
+on a stratified random 20\% subset (60 images, seed 2026) scoring five binary criteria --- rendering,
+legibility, value agreement, structure and QA correctness --- with an overlay tool (Figure~\ref{fig:overlay}).
+\textbf{In this version the human audit was not carried out.} With the supervisor's permission as reported by the
+students, the same 60 images were reviewed visually by an AI model (Claude), each image at full resolution next to
+a print of its gold. We report this review as an AI review, give no inter-annotator agreement, and keep the
+human-audit sheet and agreement script ready for a later human pass.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.40\linewidth]{figures/DZI2S_000015_overlay.png}\hfill
+\includegraphics[width=.31\linewidth]{figures/DZI2S_000217_S1_overlay.png}\hfill
+\includegraphics[width=.27\linewidth]{figures/DZI2S_000004_overlay.png}
+\caption{Annotation overlays: bilingual RTL line chart with two-line rotated labels (left), a simulated
+phone capture (oblique, curved page) with exactly projected quads (centre), Arabic registration form with
+Arabic-Indic digits (right). Red: text quads; green: marks, cells and fields.}\label{fig:overlay}
+\end{figure}
+
+\section{Quality assurance}
+Table~\ref{tab:qc} lists the automated checks, all computed by \texttt{scripts/qc\_checks.py}.
+
+\begin{table}[h]\centering\small
+\caption{Automated verification of v1.0 (originals).}\label{tab:qc}
+\begin{tabular}{@{}lr@{}}\toprule
+Check & Result \\ \midrule
+Byte-identical regeneration of gold JSON from seed & \NRegen/\NOrig \\
+Rendered DOM text equals gold string & \NTextOK/\NTextExp \\
+Mark value recovered from pixel geometry ($\le$0.5 px) & \NMarkOK/\NMarks{} (max \MaxGeomErr{} px) \\
+Mark centre pixel shows mark colour & \NVisible/\NMarks \\
+Pie percentages consistent & \NPieOK/\NPie \\
+Invoice arithmetic (quantity $\times$ price, VAT, totals) & \NInvOK/\NInv \\
+Images with clipped text & \NClipped \\
+Images with overlapping text labels (kept, flagged) & \NOverlapS{} (\NOverlapP{} pairs) \\
+Exact image / content duplicates & \NExactDup{} / \NContentDup \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\noindent Earlier runs of the same checks detected real renderer defects (a missing axis title on horizontal bars,
+clipped tick labels, a legend overflowing the plot) and eight duplicated flowcharts; all were fixed before
+this version. Points hidden where two line series cross (\NHidden{} images) are kept as flagged hard cases.
+
+\paragraph{Independent OCR audit.} Tesseract~5~\cite{smith2007tesseract} read \OcrLines{} cropped lines
+(rotated labels excluded): mean character error rate \OcrCER{} and exact match \OcrExact. It is markedly worse on Arabic (\OcrAraN{} lines, CER \OcrAraCER) than on French and Western digits (\OcrFraN{} lines, CER
+\OcrFraCER). Split by script, Arabic words reach CER \OcrArLetCER{} (exact \OcrArLetExact), Western-digit numbers \OcrWestCER{}
+(exact \OcrWestExact), but the \OcrEastN{} lines written in Arabic-Indic digits are almost never read (CER \OcrEastCER, exact
+\OcrEastExact): the engine outputs Arabic letters or Latin symbols instead of numbers. This audit measures the engine, not the labels: it confirms the text is legible
+for a Latin-script engine and illustrates the Arabic gap the dataset is meant to expose.
+
+\paragraph{AI visual review (not a human audit).} Table~\ref{tab:ai} compares the 60 reviewed images before and after
+the fixes. In pass~1, \AIfail{} images failed at least one criterion although all of them had passed every automated
+check: numeric questions asked for exact values on charts whose values are not printed (10 images), a signed
+``difference'', a plot squeezed by rotated bilingual labels, unreadable labels on a three-series line chart, and
+bilingual flowcharts printing only the Arabic edge label. Twelve further images had minor findings (implausible
+faculty--department pairs, non-seasonal temperatures, small fallback fonts). Twelve fixes were applied to the
+generator, renderer and checks --- notably an answer tolerance and an \texttt{exact\_from\_image} flag for charts
+without printed values, and a new automated QA re-computation --- the dataset was regenerated from the seed, and all
+60 images passed in pass~2.
+
+\begin{table}[h]\centering\small
+\caption{AI visual review of the 60-image audit subset (OK counts).}\label{tab:ai}
+\begin{tabular}{@{}lrr@{}}\toprule
+Criterion & Pass 1 (v1.0-rc1) & Pass 2 (after fixes) \\ \midrule
+Rendering correct & \AIaRend/\AIn & \AIbRend/\AIn \\
+Text legible & \AIaLeg/\AIn & \AIbLeg/\AIn \\
+Values match gold & \AIaVal/\AIn & \AIbVal/\AIn \\
+Structure matches gold & \AIaStr/\AIn & \AIbStr/\AIn \\
+QA correct and answerable & \AIaQA/\AIn & \AIbQA/\AIn \\
+All five criteria & \AIallokA/\AIn & \AIallokB/\AIn \\ \bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Same text, different acquisition.} For the \CondN{} parents that exist in all three versions, Tesseract read
+every line from a crop rectified from its quad, so geometry is identical and only acquisition differs
+(Table~\ref{tab:cond}). On these parents mean CER rises from \CondClean{} (clean) to \CondDeg{} (degraded scan) and
+\CondSim{} (simulated capture); exact-match rates fall from \CondCleanEx{} to \CondDegEx{} and \CondSimEx. Per capture
+condition, every simulated condition is worse than the clean render of the same pages, and the two handheld
+conditions (low light, mixed light) are by far the hardest. These figures describe one engine on simulated images and
+are indicative only.
+
+\begin{table}[h]\centering\small
+\caption{Tesseract CER per acquisition condition, with the CER of the clean renders of the same pages.}\label{tab:cond}
+\input{generated_condition_table.tex}
+\end{table}
+
+\paragraph{Human audit.}
+\ifnum\HumanAuditDone=1
+Two reviewers agreed on rendering in \AgreeRenderingOk\% ($\kappa$=\KappaRenderingOk), legibility \AgreeTextLegible\%
+($\kappa$=\KappaTextLegible), values \AgreeValuesMatch\% ($\kappa$=\KappaValuesMatch), structure \AgreeStructureOk\%
+($\kappa$=\KappaStructureOk) and QA \AgreeQaCorrect\% ($\kappa$=\KappaQaCorrect)~\cite{cohen1960kappa}; \NFlagged{} images were
+flagged and resolved.
+\else
+Not performed in this version (see above); no human agreement statistic is reported.
+\fi
+
+\section{Dataset statistics and examples}
+The \NOrig{} originals contain \NOcr{} text lines (\NChars{} characters), \NMarks{} chart marks, \NCells{} table
+cells, \NFields{} form fields, \NCheck{} checkboxes, \NNodes{} nodes and \NEdges{} edges, and \NQA{} QA pairs
+(retrieval, argmax/argmin, difference, sum, key--value, checkbox state, parent, count, next step, branch).
+Figure~\ref{fig:gallery} shows representative samples.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/gallery.png}
+\caption{Representative samples (ID, subtype, language).}\label{fig:gallery}
+\end{figure}
+
+\section{Intended uses and limitations}
+DZ-I2S is meant for evaluating or adapting OCR, chart-to-table, table-structure, key--value and
+diagram-to-graph systems on Arabic/French, and for controlled studies of RTL mirroring, digit systems and
+capture degradation. It is small, synthetic and clean; it uses one font family and template questions; its
+vocabulary is limited; it contains no handwriting or real scanned documents; and its values are fictional and
+must never be read as statistics. Two limitations concern verification and acquisition: the visual audit was done by
+an AI model, not by two humans, so no inter-annotator agreement exists; and the capture subset is simulated, not
+photographed, so real camera effects (lens distortion, auto-exposure, paper texture) are only approximated.
+Apart from the Tesseract study, no model was evaluated, so no difficulty claim is made.
+
+\section{Conclusion}
+We delivered a reproducible, fully verified image-to-structured-data dataset that covers Arabic, French and
+bilingual Algerian conventions absent from existing benchmarks. Its value comes from verification: automated checks
+guarantee the gold, and a documented visual review exposed and removed design errors that no automated check could
+see. A human two-reviewer audit and real photographs are the natural next steps; both are already scripted, and the
+report and statistics regenerate from the files.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,127 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "استلام شخصي",
+    "label_fr": "Retrait en personne"
+   },
+   {
+    "checked": true,
+    "label": "إرسال إلكتروني",
+    "label_fr": "Envoi électronique"
+   },
+   {
+    "checked": false,
+    "label": "مستعجل",
+    "label_fr": "Urgent"
+   }
+  ],
+  "form_type": "request_form",
+  "reference": "FICT-25524",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "خديجة فيكتيف",
+      "value_normalized": "Khadidja FICTIF",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم الطالب",
+      "key_ar": "رقم الطالب",
+      "key_fr": "Matricule",
+      "value": "FICT-25524",
+      "value_normalized": "FICT-25524",
+      "value_type": "id"
+     },
+     {
+      "key": "القسم",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الفيزياء",
+      "value_normalized": "Physique",
+      "value_type": "text"
+     }
+    ],
+    "title": "صاحب الطلب"
+   },
+   {
+    "fields": [
+     {
+      "key": "الوثيقة المطلوبة",
+      "key_ar": "الوثيقة المطلوبة",
+      "key_fr": "Document demandé",
+      "value": "شهادة النجاح",
+      "value_normalized": "Attestation de réussite",
+      "value_type": "text"
+     },
+     {
+      "key": "عدد النسخ",
+      "key_ar": "عدد النسخ",
+      "key_fr": "Nombre de copies",
+      "value": "٣",
+      "value_normalized": 3,
+      "value_type": "number"
+     },
+     {
+      "key": "تاريخ الطلب",
+      "key_ar": "تاريخ الطلب",
+      "key_fr": "Date de la demande",
+      "value": "٠٩/٠٧/٢٠٢٦",
+      "value_normalized": "2026-07-09",
+      "value_type": "date"
+     }
+    ],
+    "title": "موضوع الطلب"
+   }
+  ],
+  "title": "طلب وثيقة إدارية (نموذج وهمي)",
+  "watermark": "نموذج وهمي"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606088,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "خديجة فيكتيف",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "ar",
+   "operation": "key_value",
+   "question": "ما هي قيمة الحقل «الاسم واللقب»؟"
+  },
+  {
+   "answer": true,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "ar",
+   "operation": "checkbox_state",
+   "question": "هل الخانة «استلام شخصي» مؤشر عليها؟"
+  }
+ ],
+ "sample_id": "DZI2S_000010",
+ "style": {
+  "font_size": 15,
+  "layout": "two_columns",
+  "theme": "sand",
+  "width": 820
+ },
+ "subtype": "request_form"
+}

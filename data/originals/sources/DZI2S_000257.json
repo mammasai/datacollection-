@@ -1,0 +1,171 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n3",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n5"
+   },
+   {
+    "from": "n5",
+    "label": null,
+    "to": "n6"
+   },
+   {
+    "from": "n5",
+    "label": null,
+    "to": "n7"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n8"
+   },
+   {
+    "from": "n8",
+    "label": null,
+    "to": "n9"
+   },
+   {
+    "from": "n8",
+    "label": null,
+    "to": "n10"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "Faculté des sciences exactes",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "Physique",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "Physique des matériaux",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "department",
+    "label": "Chimie",
+    "level": 1
+   },
+   {
+    "id": "n4",
+    "kind": "specialty",
+    "label": "Chimie analytique",
+    "level": 2
+   },
+   {
+    "id": "n5",
+    "kind": "department",
+    "label": "Mathématiques",
+    "level": 1
+   },
+   {
+    "id": "n6",
+    "kind": "specialty",
+    "label": "Analyse",
+    "level": 2
+   },
+   {
+    "id": "n7",
+    "kind": "specialty",
+    "label": "Statistique",
+    "level": 2
+   },
+   {
+    "id": "n8",
+    "kind": "department",
+    "label": "Informatique",
+    "level": 1
+   },
+   {
+    "id": "n9",
+    "kind": "specialty",
+    "label": "Intelligence artificielle",
+    "level": 2
+   },
+   {
+    "id": "n10",
+    "kind": "specialty",
+    "label": "Réseaux",
+    "level": 2
+   }
+  ],
+  "title": "Organigramme (exemple)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606335,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Faculté des sciences exactes",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n0->n3"
+   ],
+   "language": "fr",
+   "operation": "parent",
+   "question": "Quel est le nœud parent de « Chimie » ?"
+  },
+  {
+   "answer": 4,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n3",
+    "node:n5",
+    "node:n8"
+   ],
+   "language": "fr",
+   "operation": "count",
+   "question": "Combien de départements figurent dans l'organigramme ?"
+  }
+ ],
+ "sample_id": "DZI2S_000257",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rounded",
+  "theme": "classic",
+  "width": 1280
+ },
+ "subtype": "org_tree"
+}

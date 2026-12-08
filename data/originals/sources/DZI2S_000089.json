@@ -1,0 +1,190 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "ورقلة / Ouargla",
+    "الجزائر / Alger"
+   ],
+   "rows": [
+    [
+     "مارس / mars",
+     849.0,
+     267.0
+    ],
+    [
+     "أفريل / avril",
+     1749.0,
+     740.0
+    ],
+    [
+     "ماي / mai",
+     1890.0,
+     1769.0
+    ],
+    [
+     "جوان / juin",
+     179.0,
+     1879.0
+    ],
+    [
+     "جويلية / juillet",
+     863.0,
+     653.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "ورقلة / Ouargla",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "849",
+     "1,749",
+     "1,890",
+     "179",
+     "863"
+    ],
+    "values": [
+     849.0,
+     1749.0,
+     1890.0,
+     179.0,
+     863.0
+    ]
+   },
+   {
+    "name": "الجزائر / Alger",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "267",
+     "740",
+     "1,769",
+     "1,879",
+     "653"
+    ],
+    "values": [
+     267.0,
+     740.0,
+     1769.0,
+     1879.0,
+     653.0
+    ]
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري / Consommation mensuelle d'électricité",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1,000",
+    "1,500",
+    "2,000"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "الاستهلاك (ميغاواط ساعي) / Consommation (MWh)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606167,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 863.0,
+   "answer_tolerance": 40.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m07"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «جويلية» في السلسلة «ورقلة»؟"
+  },
+  {
+   "answer": "ماي",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة ذات القيمة الأعلى في «ورقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000089",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": false,
+  "width": 1000
+ },
+ "subtype": "line"
+}

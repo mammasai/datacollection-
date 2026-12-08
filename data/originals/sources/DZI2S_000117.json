@@ -1,0 +1,180 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الإنتاج (ألف طن)"
+   ],
+   "rows": [
+    [
+     "غرداية",
+     275.6
+    ],
+    [
+     "الوادي",
+     291.8
+    ],
+    [
+     "ورقلة",
+     278.9
+    ],
+    [
+     "الأغواط",
+     33.9
+    ],
+    [
+     "أدرار",
+     417.2
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "275.6",
+     "291.8",
+     "278.9",
+     "33.9",
+     "417.2"
+    ],
+    "values": [
+     275.6,
+     291.8,
+     278.9,
+     33.9,
+     417.2
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "ghardaïa",
+    "label": "غرداية",
+    "percent": 21.2,
+    "percent_label": "21.2%",
+    "value": 275.6
+   },
+   {
+    "key": "el_oued",
+    "label": "الوادي",
+    "percent": 22.5,
+    "percent_label": "22.5%",
+    "value": 291.8
+   },
+   {
+    "key": "ouargla",
+    "label": "ورقلة",
+    "percent": 21.5,
+    "percent_label": "21.5%",
+    "value": 278.9
+   },
+   {
+    "key": "laghouat",
+    "label": "الأغواط",
+    "percent": 2.6,
+    "percent_label": "2.6%",
+    "value": 33.9
+   },
+   {
+    "key": "adrar",
+    "label": "أدرار",
+    "percent": 32.2,
+    "percent_label": "32.2%",
+    "value": 417.2
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "ghardaïa",
+     "label": "غرداية",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "el_oued",
+     "label": "الوادي",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "ouargla",
+     "label": "ورقلة",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    },
+    {
+     "key": "laghouat",
+     "label": "الأغواط",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "adrar",
+     "label": "أدرار",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606195,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 32.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:adrar"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «أدرار»؟"
+  },
+  {
+   "answer": "أدرار",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:ghardaïa",
+    "slice:el_oued",
+    "slice:ouargla",
+    "slice:laghouat",
+    "slice:adrar"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000117",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "pie"
+}

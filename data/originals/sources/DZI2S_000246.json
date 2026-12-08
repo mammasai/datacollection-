@@ -1,0 +1,114 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n4",
+    "label": null,
+    "to": "n5"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "كلية التكنولوجيا",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "الإعلام الآلي",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "الذكاء الاصطناعي",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "specialty",
+    "label": "الأنظمة الموزعة",
+    "level": 2
+   },
+   {
+    "id": "n4",
+    "kind": "department",
+    "label": "الهندسة المدنية",
+    "level": 1
+   },
+   {
+    "id": "n5",
+    "kind": "specialty",
+    "label": "المنشآت القاعدية",
+    "level": 2
+   }
+  ],
+  "title": "الهيكل التنظيمي (نموذج)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606324,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "الإعلام الآلي",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n1->n2"
+   ],
+   "language": "ar",
+   "operation": "parent",
+   "question": "ما هو العنصر الأب لـ «الذكاء الاصطناعي»؟"
+  },
+  {
+   "answer": 2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n4"
+   ],
+   "language": "ar",
+   "operation": "count",
+   "question": "كم عدد الأقسام في المخطط؟"
+  }
+ ],
+ "sample_id": "DZI2S_000246",
+ "style": {
+  "font_size": 13,
+  "node_shape": "rect",
+  "theme": "pastel",
+  "width": 760
+ },
+ "subtype": "org_tree"
+}

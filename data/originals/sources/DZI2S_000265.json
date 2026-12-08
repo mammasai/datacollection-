@@ -1,0 +1,439 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "الشهر",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "درجة الحرارة",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "الدنيا (°م)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "القصوى (°م)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "المتوسط (°م)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "أفريل",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "15.4",
+    "value": 15.4
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "26.4",
+    "value": 26.4
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "20.9",
+    "value": 20.9
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "ماي",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "20.7",
+    "value": 20.7
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "33.3",
+    "value": 33.3
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "27.0",
+    "value": 27.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "جوان",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "26.8",
+    "value": 26.8
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "39.7",
+    "value": 39.7
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "33.2",
+    "value": 33.2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "جويلية",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "27.3",
+    "value": 27.3
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "42.3",
+    "value": 42.3
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "34.8",
+    "value": 34.8
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "أوت",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "28.0",
+    "value": 28.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "40.6",
+    "value": 40.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "34.3",
+    "value": 34.3
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "سبتمبر",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "22.7",
+    "value": 22.7
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "36.0",
+    "value": 36.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "29.4",
+    "value": 29.4
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "درجة الحرارة",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "الدنيا (°م)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "القصوى (°م)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "المتوسط (°م)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "الشهر",
+  "rows": [
+   {
+    "label": "أفريل",
+    "label_ar": "أفريل",
+    "label_fr": "avril",
+    "value_labels": [
+     "15.4",
+     "26.4",
+     "20.9"
+    ],
+    "values": [
+     15.4,
+     26.4,
+     20.9
+    ]
+   },
+   {
+    "label": "ماي",
+    "label_ar": "ماي",
+    "label_fr": "mai",
+    "value_labels": [
+     "20.7",
+     "33.3",
+     "27.0"
+    ],
+    "values": [
+     20.7,
+     33.3,
+     27.0
+    ]
+   },
+   {
+    "label": "جوان",
+    "label_ar": "جوان",
+    "label_fr": "juin",
+    "value_labels": [
+     "26.8",
+     "39.7",
+     "33.2"
+    ],
+    "values": [
+     26.8,
+     39.7,
+     33.2
+    ]
+   },
+   {
+    "label": "جويلية",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "27.3",
+     "42.3",
+     "34.8"
+    ],
+    "values": [
+     27.3,
+     42.3,
+     34.8
+    ]
+   },
+   {
+    "label": "أوت",
+    "label_ar": "أوت",
+    "label_fr": "août",
+    "value_labels": [
+     "28.0",
+     "40.6",
+     "34.3"
+    ],
+    "values": [
+     28.0,
+     40.6,
+     34.3
+    ]
+   },
+   {
+    "label": "سبتمبر",
+    "label_ar": "سبتمبر",
+    "label_fr": "septembre",
+    "value_labels": [
+     "22.7",
+     "36.0",
+     "29.4"
+    ],
+    "values": [
+     22.7,
+     36.0,
+     29.4
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "درجات الحرارة في ورقلة",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606343,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 34.3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:4:2"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي القيمة في السطر «أوت» والعمود «المتوسط (°م)»؟"
+  },
+  {
+   "answer": "أوت",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0",
+    "cell:4:0",
+    "cell:5:0"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "أي سطر يملك أكبر قيمة في العمود «الدنيا (°م)»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000265",
+ "style": {
+  "borders": "all",
+  "font_size": 15,
+  "theme": "classic",
+  "total_row": false,
+  "width": 860,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

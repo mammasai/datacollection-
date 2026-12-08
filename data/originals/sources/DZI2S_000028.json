@@ -1,0 +1,169 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "Paiement en espèces",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "Paiement par carte",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "Article",
+    "Qté",
+    "P.U. (DA)",
+    "Montant (DA)"
+   ],
+   "items": [
+    {
+     "amount": 2898,
+     "amount_label": "2 898,00",
+     "label": "Semoule (kg)",
+     "label_fr": "Semoule (kg)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 483,
+     "unit_price_label": "483,00"
+    },
+    {
+     "amount": 260,
+     "amount_label": "260,00",
+     "label": "Pain",
+     "label_fr": "Pain",
+     "qty": 1,
+     "qty_label": "1",
+     "unit_price": 260,
+     "unit_price_label": "260,00"
+    },
+    {
+     "amount": 1415,
+     "amount_label": "1 415,00",
+     "label": "Riz (kg)",
+     "label_fr": "Riz (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 283,
+     "unit_price_label": "283,00"
+    },
+    {
+     "amount": 1488,
+     "amount_label": "1 488,00",
+     "label": "Eau minérale (1,5 L)",
+     "label_fr": "Eau minérale (1,5 L)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 248,
+     "unit_price_label": "248,00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "Total HT",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "6 061,00",
+     "value_normalized": 6061,
+     "value_type": "number"
+    },
+    {
+     "key": "TVA 19 %",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "1 151,59",
+     "value_normalized": 1151.59,
+     "value_type": "number"
+    },
+    {
+     "key": "Total TTC",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "7 212,59",
+     "value_normalized": 7212.59,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-27970",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "N° de facture",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-27970",
+      "value_normalized": "FICT-27970",
+      "value_type": "id"
+     },
+     {
+      "key": "Date",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "17/09/2026",
+      "value_normalized": "2026-09-17",
+      "value_type": "date"
+     },
+     {
+      "key": "Client",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "Meriem ESSAI",
+      "value_normalized": "Meriem ESSAI",
+      "value_type": "text"
+     }
+    ],
+    "title": "Informations de la facture"
+   }
+  ],
+  "title": "Facture (fictive) — Épicerie En-Nakhla",
+  "watermark": "SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606106,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "17/09/2026",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:1"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « Date » ?"
+  },
+  {
+   "answer": 7212.59,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le montant total TTC ?"
+  }
+ ],
+ "sample_id": "DZI2S_000028",
+ "style": {
+  "font_size": 13,
+  "layout": "one_column",
+  "theme": "classic",
+  "width": 760
+ },
+ "subtype": "invoice"
+}

@@ -1,0 +1,222 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "الوادي",
+    "الجزائر"
+   ],
+   "rows": [
+    [
+     "جانفي",
+     18.3,
+     16.8
+    ],
+    [
+     "فيفري",
+     18.0,
+     17.3
+    ],
+    [
+     "مارس",
+     20.2,
+     18.7
+    ],
+    [
+     "أفريل",
+     24.2,
+     21.9
+    ],
+    [
+     "ماي",
+     26.3,
+     22.5
+    ],
+    [
+     "جوان",
+     26.4,
+     25.6
+    ],
+    [
+     "جويلية",
+     28.2,
+     25.9
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الوادي",
+    "name_ar": "الوادي",
+    "name_fr": "El Oued",
+    "value_labels": [
+     "18.3",
+     "18.0",
+     "20.2",
+     "24.2",
+     "26.3",
+     "26.4",
+     "28.2"
+    ],
+    "values": [
+     18.3,
+     18.0,
+     20.2,
+     24.2,
+     26.3,
+     26.4,
+     28.2
+    ]
+   },
+   {
+    "name": "الجزائر",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "16.8",
+     "17.3",
+     "18.7",
+     "21.9",
+     "22.5",
+     "25.6",
+     "25.9"
+    ],
+    "values": [
+     16.8,
+     17.3,
+     18.7,
+     21.9,
+     22.5,
+     25.6,
+     25.9
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m01",
+     "label": "جانفي",
+     "label_ar": "جانفي",
+     "label_fr": "janvier"
+    },
+    {
+     "key": "m02",
+     "label": "فيفري",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 30,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "title": "درجة الحرارة (°م)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606295,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 18.3,
+   "answer_tolerance": 0.6,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m01"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «جانفي» في السلسلة «الوادي»؟"
+  },
+  {
+   "answer": 161.6,
+   "answer_tolerance": 4.2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m01",
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم في «الوادي»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000217",
+ "style": {
+  "font_size": 15,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": false,
+  "width": 760
+ },
+ "subtype": "bar_grouped"
+}

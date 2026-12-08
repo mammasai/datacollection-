@@ -1,0 +1,125 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n4",
+    "label": null,
+    "to": "n5"
+   },
+   {
+    "from": "n4",
+    "label": null,
+    "to": "n6"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "كلية علوم الطبيعة والحياة / Faculté SNV",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "الكيمياء / Chimie",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "كيمياء المواد / Chimie des matériaux",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "specialty",
+    "label": "الكيمياء التحليلية / Chimie analytique",
+    "level": 2
+   },
+   {
+    "id": "n4",
+    "kind": "department",
+    "label": "الفلاحة / Agronomie",
+    "level": 1
+   },
+   {
+    "id": "n5",
+    "kind": "specialty",
+    "label": "إنتاج نباتي / Production végétale",
+    "level": 2
+   },
+   {
+    "id": "n6",
+    "kind": "specialty",
+    "label": "زراعة النخيل / Phoeniciculture",
+    "level": 2
+   }
+  ],
+  "title": "الهيكل التنظيمي (نموذج) / Organigramme (exemple)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606140,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "كلية علوم الطبيعة والحياة",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n0->n1"
+   ],
+   "language": "ar",
+   "operation": "parent",
+   "question": "ما هو العنصر الأب لـ «الكيمياء»؟"
+  },
+  {
+   "answer": 2,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n4"
+   ],
+   "language": "ar",
+   "operation": "count",
+   "question": "كم عدد الأقسام في المخطط؟"
+  }
+ ],
+ "sample_id": "DZI2S_000062",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rect",
+  "theme": "mono",
+  "width": 880
+ },
+ "subtype": "org_tree"
+}

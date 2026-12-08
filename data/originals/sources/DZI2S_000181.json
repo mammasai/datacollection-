@@ -1,0 +1,160 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الاستهلاك (ميغاواط ساعي)"
+   ],
+   "rows": [
+    [
+     "جوان",
+     1781.0
+    ],
+    [
+     "جويلية",
+     1427.0
+    ],
+    [
+     "أوت",
+     1040.0
+    ],
+    [
+     "سبتمبر",
+     1603.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "الاستهلاك (ميغاواط ساعي)",
+    "name_ar": "الاستهلاك (ميغاواط ساعي)",
+    "name_fr": "Consommation (MWh)",
+    "value_labels": [
+     "1,781",
+     "1,427",
+     "1,040",
+     "1,603"
+    ],
+    "values": [
+     1781.0,
+     1427.0,
+     1040.0,
+     1603.0
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "m06",
+    "label": "جوان",
+    "percent": 30.4,
+    "percent_label": "30.4%",
+    "value": 1781.0
+   },
+   {
+    "key": "m07",
+    "label": "جويلية",
+    "percent": 24.4,
+    "percent_label": "24.4%",
+    "value": 1427.0
+   },
+   {
+    "key": "m08",
+    "label": "أوت",
+    "percent": 17.8,
+    "percent_label": "17.8%",
+    "value": 1040.0
+   },
+   {
+    "key": "m09",
+    "label": "سبتمبر",
+    "percent": 27.4,
+    "percent_label": "27.4%",
+    "value": 1603.0
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606259,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 30.4,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:m06"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «جوان»؟"
+  },
+  {
+   "answer": "جوان",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:m06",
+    "slice:m07",
+    "slice:m08",
+    "slice:m09"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000181",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 560,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

@@ -1,0 +1,180 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "الولاية / Wilaya",
+    "الإنتاج (ألف طن) / Production (milliers de t)"
+   ],
+   "rows": [
+    [
+     "أدرار / Adrar",
+     137.5
+    ],
+    [
+     "تمنراست / Tamanrasset",
+     355.0
+    ],
+    [
+     "تقرت / Touggourt",
+     183.6
+    ],
+    [
+     "الأغواط / Laghouat",
+     227.4
+    ],
+    [
+     "بسكرة / Biskra",
+     103.0
+    ],
+    [
+     "المغير / El M'Ghair",
+     53.3
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن) / Production (milliers de t)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "137.5",
+     "355.0",
+     "183.6",
+     "227.4",
+     "103.0",
+     "53.3"
+    ],
+    "values": [
+     137.5,
+     355.0,
+     183.6,
+     227.4,
+     103.0,
+     53.3
+    ]
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية / Production de dattes par wilaya",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "adrar",
+     "label": "أدرار / Adrar",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست / Tamanrasset",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت / Touggourt",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "laghouat",
+     "label": "الأغواط / Laghouat",
+     "label_ar": "الأغواط",
+     "label_fr": "Laghouat"
+    },
+    {
+     "key": "biskra",
+     "label": "بسكرة / Biskra",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "el_m'ghair",
+     "label": "المغير / El M'Ghair",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    }
+   ],
+   "title": "الولاية / Wilaya"
+  },
+  "y_axis": {
+   "max": 400,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300,
+    400
+   ],
+   "title": "الإنتاج (ألف طن) / Production (milliers de t)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606374,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 227.4,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:laghouat"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Laghouat » ?"
+  },
+  {
+   "answer": 1059.8,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:adrar",
+    "mark:0:tamanrasset",
+    "mark:0:touggourt",
+    "mark:0:laghouat",
+    "mark:0:biskra",
+    "mark:0:el_m'ghair"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs ?"
+  }
+ ],
+ "sample_id": "DZI2S_000296",
+ "style": {
+  "font_size": 15,
+  "gridlines": true,
+  "height": 560,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_horizontal"
+}

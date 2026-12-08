@@ -1,0 +1,178 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "Produit",
+    "2022",
+    "2023"
+   ],
+   "rows": [
+    [
+     "Thé (500 g)",
+     381.0,
+     363.0
+    ],
+    [
+     "Riz (kg)",
+     541.0,
+     287.0
+    ],
+    [
+     "Lait (L)",
+     817.0,
+     877.0
+    ],
+    [
+     "Pain",
+     492.0,
+     856.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "2022",
+    "name_ar": "2022",
+    "name_fr": "2022",
+    "value_labels": [
+     "381",
+     "541",
+     "817",
+     "492"
+    ],
+    "values": [
+     381.0,
+     541.0,
+     817.0,
+     492.0
+    ]
+   },
+   {
+    "name": "2023",
+    "name_ar": "2023",
+    "name_fr": "2023",
+    "value_labels": [
+     "363",
+     "287",
+     "877",
+     "856"
+    ],
+    "values": [
+     363.0,
+     287.0,
+     877.0,
+     856.0
+    ]
+   }
+  ],
+  "title": "Prix moyens de quelques produits",
+  "topic": "prices",
+  "unit": "DZD",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "thé_(500_g)",
+     "label": "Thé (500 g)",
+     "label_ar": "شاي (500غ)",
+     "label_fr": "Thé (500 g)"
+    },
+    {
+     "key": "riz_(kg)",
+     "label": "Riz (kg)",
+     "label_ar": "أرز (كغ)",
+     "label_fr": "Riz (kg)"
+    },
+    {
+     "key": "lait_(l)",
+     "label": "Lait (L)",
+     "label_ar": "حليب (ل)",
+     "label_fr": "Lait (L)"
+    },
+    {
+     "key": "pain",
+     "label": "Pain",
+     "label_ar": "خبز",
+     "label_fr": "Pain"
+    }
+   ],
+   "title": "Produit"
+  },
+  "y_axis": {
+   "max": 1000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600",
+    "800",
+    "1 000"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+   ],
+   "title": "Prix (DA)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606348,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 541.0,
+   "answer_tolerance": 20.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:riz_(kg)"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Riz (kg) » pour la série « 2022 » ?"
+  },
+  {
+   "answer": 2231.0,
+   "answer_tolerance": 80.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:thé_(500_g)",
+    "mark:0:riz_(kg)",
+    "mark:0:lait_(l)",
+    "mark:0:pain"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs de « 2022 » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000270",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": false,
+  "width": 1000
+ },
+ "subtype": "bar_grouped"
+}

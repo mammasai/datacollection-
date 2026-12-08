@@ -1,0 +1,222 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "السنة / Année",
+    "وهران / Oran",
+    "ورقلة / Ouargla"
+   ],
+   "rows": [
+    [
+     "2019",
+     101.4,
+     553.9
+    ],
+    [
+     "2020",
+     210.0,
+     471.2
+    ],
+    [
+     "2021",
+     131.4,
+     100.2
+    ],
+    [
+     "2022",
+     638.0,
+     572.4
+    ],
+    [
+     "2023",
+     582.5,
+     229.9
+    ],
+    [
+     "2024",
+     572.8,
+     555.9
+    ],
+    [
+     "2025",
+     299.5,
+     143.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "وهران / Oran",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "101.4",
+     "210.0",
+     "131.4",
+     "638.0",
+     "582.5",
+     "572.8",
+     "299.5"
+    ],
+    "values": [
+     101.4,
+     210.0,
+     131.4,
+     638.0,
+     582.5,
+     572.8,
+     299.5
+    ]
+   },
+   {
+    "name": "ورقلة / Ouargla",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "553.9",
+     "471.2",
+     "100.2",
+     "572.4",
+     "229.9",
+     "555.9",
+     "143.7"
+    ],
+    "values": [
+     553.9,
+     471.2,
+     100.2,
+     572.4,
+     229.9,
+     555.9,
+     143.7
+    ]
+   }
+  ],
+  "title": "مشتركو الإنترنت / Abonnés Internet",
+  "topic": "internet",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    },
+    {
+     "key": "2024",
+     "label": "2024",
+     "label_ar": "2024",
+     "label_fr": "2024"
+    },
+    {
+     "key": "2025",
+     "label": "2025",
+     "label_ar": "2025",
+     "label_fr": "2025"
+    }
+   ],
+   "title": "السنة / Année"
+  },
+  "y_axis": {
+   "max": 800,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600",
+    "800"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600,
+    800
+   ],
+   "title": "المشتركون (بالآلاف) / Abonnés (milliers)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606309,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 582.5,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2023"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «2023» في السلسلة «وهران»؟"
+  },
+  {
+   "answer": "2022",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:2019",
+    "mark:0:2020",
+    "mark:0:2021",
+    "mark:0:2022",
+    "mark:0:2023",
+    "mark:0:2024",
+    "mark:0:2025"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة ذات القيمة الأعلى في «وهران»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000231",
+ "style": {
+  "font_size": 14,
+  "gridlines": false,
+  "height": 480,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "bar_grouped"
+}

@@ -1,0 +1,140 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "السياح (بالآلاف) / Touristes (milliers)"
+   ],
+   "rows": [
+    [
+     "2015",
+     111.1
+    ],
+    [
+     "2016",
+     118.0
+    ],
+    [
+     "2017",
+     60.8
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "السياح (بالآلاف) / Touristes (milliers)",
+    "name_ar": "السياح (بالآلاف)",
+    "name_fr": "Touristes (milliers)",
+    "value_labels": [
+     "111.1",
+     "118.0",
+     "60.8"
+    ],
+    "values": [
+     111.1,
+     118.0,
+     60.8
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "2015",
+    "label": "2015",
+    "percent": 38.3,
+    "percent_label": "38.3%",
+    "value": 111.1
+   },
+   {
+    "key": "2016",
+    "label": "2016",
+    "percent": 40.7,
+    "percent_label": "40.7%",
+    "value": 118.0
+   },
+   {
+    "key": "2017",
+    "label": "2017",
+    "percent": 21.0,
+    "percent_label": "21.0%",
+    "value": 60.8
+   }
+  ],
+  "title": "عدد السياح الوافدين / Arrivées touristiques",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2015",
+     "label": "2015",
+     "label_ar": "2015",
+     "label_fr": "2015"
+    },
+    {
+     "key": "2016",
+     "label": "2016",
+     "label_ar": "2016",
+     "label_fr": "2016"
+    },
+    {
+     "key": "2017",
+     "label": "2017",
+     "label_ar": "2017",
+     "label_fr": "2017"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606300,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 40.7,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:2016"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «2016»؟"
+  },
+  {
+   "answer": "2016",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:2015",
+    "slice:2016",
+    "slice:2017"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000222",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

@@ -1,0 +1,140 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "Catégorie",
+    "Nombre d'étudiants"
+   ],
+   "rows": [
+    [
+     "Chimie",
+     1313.0
+    ],
+    [
+     "Biologie",
+     1654.0
+    ],
+    [
+     "Hydraulique",
+     2211.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "Nombre d'étudiants",
+    "name_ar": "عدد الطلبة",
+    "name_fr": "Nombre d'étudiants",
+    "value_labels": [
+     "1 313",
+     "1 654",
+     "2 211"
+    ],
+    "values": [
+     1313.0,
+     1654.0,
+     2211.0
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "chimie",
+    "label": "Chimie",
+    "percent": 25.4,
+    "percent_label": "25,4%",
+    "value": 1313.0
+   },
+   {
+    "key": "biologie",
+    "label": "Biologie",
+    "percent": 31.9,
+    "percent_label": "31,9%",
+    "value": 1654.0
+   },
+   {
+    "key": "hydraulique",
+    "label": "Hydraulique",
+    "percent": 42.7,
+    "percent_label": "42,7%",
+    "value": 2211.0
+   }
+  ],
+  "title": "Étudiants inscrits par département",
+  "topic": "students",
+  "unit": "students",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "chimie",
+     "label": "Chimie",
+     "label_ar": "الكيمياء",
+     "label_fr": "Chimie"
+    },
+    {
+     "key": "biologie",
+     "label": "Biologie",
+     "label_ar": "البيولوجيا",
+     "label_fr": "Biologie"
+    },
+    {
+     "key": "hydraulique",
+     "label": "Hydraulique",
+     "label_ar": "الري",
+     "label_fr": "Hydraulique"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606245,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 25.4,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:chimie"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le pourcentage de « Chimie » ?"
+  },
+  {
+   "answer": "Hydraulique",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:chimie",
+    "slice:biologie",
+    "slice:hydraulique"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la plus grande part ?"
+  }
+ ],
+ "sample_id": "DZI2S_000167",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "pie"
+}

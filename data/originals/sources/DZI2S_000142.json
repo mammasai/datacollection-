@@ -1,0 +1,383 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "الولاية / Wilaya",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الأصناف / Variétés",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "دقلة نور / Deglet Nour",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "دقلة بيضاء / Degla Beida",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "تانتبوشت / Tantbouchte",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "تمنراست / Tamanrasset",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "2,325",
+    "value": 2325.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "1,405",
+    "value": 1405.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "5,086",
+    "value": 5086.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "ورقلة / Ouargla",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "4,568",
+    "value": 4568.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "5,926",
+    "value": 5926.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "8,435",
+    "value": 8435.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "تقرت / Touggourt",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "4,755",
+    "value": 4755.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "3,280",
+    "value": 3280.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "3,160",
+    "value": 3160.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "الأغواط / Laghouat",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "3,925",
+    "value": 3925.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "851",
+    "value": 851.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "8,199",
+    "value": 8199.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "المجموع / Total",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "15,573",
+    "value": 15573.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "11,462",
+    "value": 11462.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "24,880",
+    "value": 24880.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "الأصناف / Variétés",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "دقلة نور / Deglet Nour",
+    "label_ar": "دقلة نور",
+    "label_fr": "Deglet Nour"
+   },
+   {
+    "label": "دقلة بيضاء / Degla Beida",
+    "label_ar": "دقلة بيضاء",
+    "label_fr": "Degla Beida"
+   },
+   {
+    "label": "تانتبوشت / Tantbouchte",
+    "label_ar": "تانتبوشت",
+    "label_fr": "Tantbouchte"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 7,
+  "row_header_label": "الولاية / Wilaya",
+  "rows": [
+   {
+    "label": "تمنراست / Tamanrasset",
+    "label_ar": "تمنراست",
+    "label_fr": "Tamanrasset",
+    "value_labels": [
+     "2,325",
+     "1,405",
+     "5,086"
+    ],
+    "values": [
+     2325.0,
+     1405.0,
+     5086.0
+    ]
+   },
+   {
+    "label": "ورقلة / Ouargla",
+    "label_ar": "ورقلة",
+    "label_fr": "Ouargla",
+    "value_labels": [
+     "4,568",
+     "5,926",
+     "8,435"
+    ],
+    "values": [
+     4568.0,
+     5926.0,
+     8435.0
+    ]
+   },
+   {
+    "label": "تقرت / Touggourt",
+    "label_ar": "تقرت",
+    "label_fr": "Touggourt",
+    "value_labels": [
+     "4,755",
+     "3,280",
+     "3,160"
+    ],
+    "values": [
+     4755.0,
+     3280.0,
+     3160.0
+    ]
+   },
+   {
+    "label": "الأغواط / Laghouat",
+    "label_ar": "الأغواط",
+    "label_fr": "Laghouat",
+    "value_labels": [
+     "3,925",
+     "851",
+     "8,199"
+    ],
+    "values": [
+     3925.0,
+     851.0,
+     8199.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "إنتاج التمور حسب الصنف (طن) / Production de dattes par variété (t)",
+  "topic": "dates_by_wilaya",
+  "total": {
+   "label": "المجموع / Total",
+   "value_labels": [
+    "15,573",
+    "11,462",
+    "24,880"
+   ],
+   "values": [
+    15573.0,
+    11462.0,
+    24880.0
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606220,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 4755.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:2:0"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Touggourt », colonne « Deglet Nour » ?"
+  },
+  {
+   "answer": "Ouargla",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Degla Beida » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000142",
+ "style": {
+  "borders": "horizontal",
+  "font_size": 14,
+  "theme": "sand",
+  "total_row": true,
+  "width": 860,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

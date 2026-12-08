@@ -1,0 +1,192 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "القسم / Département",
+    "وهران / Oran",
+    "الوادي / El Oued"
+   ],
+   "rows": [
+    [
+     "الري / Hydraulique",
+     1822.0,
+     733.0
+    ],
+    [
+     "الفيزياء / Physique",
+     450.0,
+     2260.0
+    ],
+    [
+     "الكيمياء / Chimie",
+     1339.0,
+     1696.0
+    ],
+    [
+     "الفلاحة / Agronomie",
+     2319.0,
+     2054.0
+    ],
+    [
+     "الهندسة المدنية / Génie civil",
+     1596.0,
+     783.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "وهران / Oran",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "1,822",
+     "450",
+     "1,339",
+     "2,319",
+     "1,596"
+    ],
+    "values": [
+     1822.0,
+     450.0,
+     1339.0,
+     2319.0,
+     1596.0
+    ]
+   },
+   {
+    "name": "الوادي / El Oued",
+    "name_ar": "الوادي",
+    "name_fr": "El Oued",
+    "value_labels": [
+     "733",
+     "2,260",
+     "1,696",
+     "2,054",
+     "783"
+    ],
+    "values": [
+     733.0,
+     2260.0,
+     1696.0,
+     2054.0,
+     783.0
+    ]
+   }
+  ],
+  "title": "عدد الطلبة المسجلين حسب القسم / Étudiants inscrits par département",
+  "topic": "students",
+  "unit": "students",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "hydraulique",
+     "label": "الري / Hydraulique",
+     "label_ar": "الري",
+     "label_fr": "Hydraulique"
+    },
+    {
+     "key": "physique",
+     "label": "الفيزياء / Physique",
+     "label_ar": "الفيزياء",
+     "label_fr": "Physique"
+    },
+    {
+     "key": "chimie",
+     "label": "الكيمياء / Chimie",
+     "label_ar": "الكيمياء",
+     "label_fr": "Chimie"
+    },
+    {
+     "key": "agronomie",
+     "label": "الفلاحة / Agronomie",
+     "label_ar": "الفلاحة",
+     "label_fr": "Agronomie"
+    },
+    {
+     "key": "génie_civil",
+     "label": "الهندسة المدنية / Génie civil",
+     "label_ar": "الهندسة المدنية",
+     "label_fr": "Génie civil"
+    }
+   ],
+   "title": "القسم / Département"
+  },
+  "y_axis": {
+   "max": 2500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1,000",
+    "1,500",
+    "2,000",
+    "2,500"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000,
+    2500
+   ],
+   "title": "عدد الطلبة / Nombre d'étudiants"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606214,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 1596.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:génie_civil"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Génie civil » pour la série « Oran » ?"
+  },
+  {
+   "answer": "Agronomie",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:hydraulique",
+    "mark:0:physique",
+    "mark:0:chimie",
+    "mark:0:agronomie",
+    "mark:0:génie_civil"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle catégorie a la valeur la plus élevée pour « Oran » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000136",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 520,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "bar_grouped"
+}

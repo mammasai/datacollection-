@@ -1,0 +1,293 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "2021",
+    "2022",
+    "2023"
+   ],
+   "rows": [
+    [
+     "mars",
+     237.0,
+     720.0,
+     407.0
+    ],
+    [
+     "avril",
+     1293.0,
+     1582.0,
+     551.0
+    ],
+    [
+     "mai",
+     1856.0,
+     272.0,
+     1283.0
+    ],
+    [
+     "juin",
+     1747.0,
+     1726.0,
+     321.0
+    ],
+    [
+     "juillet",
+     1320.0,
+     338.0,
+     1876.0
+    ],
+    [
+     "août",
+     480.0,
+     331.0,
+     266.0
+    ],
+    [
+     "septembre",
+     1881.0,
+     1080.0,
+     825.0
+    ],
+    [
+     "octobre",
+     1388.0,
+     463.0,
+     1551.0
+    ],
+    [
+     "novembre",
+     798.0,
+     442.0,
+     1404.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "2021",
+    "name_ar": "2021",
+    "name_fr": "2021",
+    "value_labels": [
+     "237",
+     "1 293",
+     "1 856",
+     "1 747",
+     "1 320",
+     "480",
+     "1 881",
+     "1 388",
+     "798"
+    ],
+    "values": [
+     237.0,
+     1293.0,
+     1856.0,
+     1747.0,
+     1320.0,
+     480.0,
+     1881.0,
+     1388.0,
+     798.0
+    ]
+   },
+   {
+    "name": "2022",
+    "name_ar": "2022",
+    "name_fr": "2022",
+    "value_labels": [
+     "720",
+     "1 582",
+     "272",
+     "1 726",
+     "338",
+     "331",
+     "1 080",
+     "463",
+     "442"
+    ],
+    "values": [
+     720.0,
+     1582.0,
+     272.0,
+     1726.0,
+     338.0,
+     331.0,
+     1080.0,
+     463.0,
+     442.0
+    ]
+   },
+   {
+    "name": "2023",
+    "name_ar": "2023",
+    "name_fr": "2023",
+    "value_labels": [
+     "407",
+     "551",
+     "1 283",
+     "321",
+     "1 876",
+     "266",
+     "825",
+     "1 551",
+     "1 404"
+    ],
+    "values": [
+     407.0,
+     551.0,
+     1283.0,
+     321.0,
+     1876.0,
+     266.0,
+     825.0,
+     1551.0,
+     1404.0
+    ]
+   }
+  ],
+  "title": "Consommation mensuelle d'électricité",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1 000",
+    "1 500",
+    "2 000"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "Consommation (MWh)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606274,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 1881.0,
+   "answer_tolerance": 40.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m09"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « septembre » pour la série « 2021 » ?"
+  },
+  {
+   "answer": 11000.0,
+   "answer_tolerance": 360.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09",
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs de « 2021 » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000196",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 480,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "line"
+}

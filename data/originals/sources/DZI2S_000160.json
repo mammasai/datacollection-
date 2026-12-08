@@ -1,0 +1,169 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "التساقط (ملم)"
+   ],
+   "rows": [
+    [
+     "ماي",
+     10.0
+    ],
+    [
+     "جوان",
+     11.2
+    ],
+    [
+     "جويلية",
+     42.4
+    ],
+    [
+     "أوت",
+     3.6
+    ],
+    [
+     "سبتمبر",
+     20.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "التساقط (ملم)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "10.0",
+     "11.2",
+     "42.4",
+     "3.6",
+     "20.4"
+    ],
+    "values": [
+     10.0,
+     11.2,
+     42.4,
+     3.6,
+     20.4
+    ]
+   }
+  ],
+  "title": "التساقط الشهري",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 50,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "title": "التساقط (ملم)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606238,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 10.0,
+   "answer_tolerance": 1.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m05"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «ماي»؟"
+  },
+  {
+   "answer": 87.6,
+   "answer_tolerance": 5.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000160",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "line"
+}

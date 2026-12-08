@@ -1,0 +1,176 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "المقياس",
+    "نسبة النجاح (%)"
+   ],
+   "rows": [
+    [
+     "الخوارزميات",
+     74.6
+    ],
+    [
+     "التعلم الآلي",
+     56.1
+    ],
+    [
+     "الرؤية الحاسوبية",
+     50.9
+    ],
+    [
+     "الإحصاء",
+     36.5
+    ],
+    [
+     "الشبكات",
+     57.4
+    ],
+    [
+     "قواعد البيانات",
+     45.0
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "نسبة النجاح (%)",
+    "name_ar": "نسبة النجاح (%)",
+    "name_fr": "Taux de réussite (%)",
+    "value_labels": [
+     "74.6",
+     "56.1",
+     "50.9",
+     "36.5",
+     "57.4",
+     "45.0"
+    ],
+    "values": [
+     74.6,
+     56.1,
+     50.9,
+     36.5,
+     57.4,
+     45.0
+    ]
+   }
+  ],
+  "title": "نسبة النجاح حسب المقياس",
+  "topic": "pass_rate",
+  "unit": "%",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "algorithmique",
+     "label": "الخوارزميات",
+     "label_ar": "الخوارزميات",
+     "label_fr": "Algorithmique"
+    },
+    {
+     "key": "apprentissage_automatique",
+     "label": "التعلم الآلي",
+     "label_ar": "التعلم الآلي",
+     "label_fr": "Apprentissage automatique"
+    },
+    {
+     "key": "vision_par_ordinateur",
+     "label": "الرؤية الحاسوبية",
+     "label_ar": "الرؤية الحاسوبية",
+     "label_fr": "Vision par ordinateur"
+    },
+    {
+     "key": "statistique",
+     "label": "الإحصاء",
+     "label_ar": "الإحصاء",
+     "label_fr": "Statistique"
+    },
+    {
+     "key": "réseaux",
+     "label": "الشبكات",
+     "label_ar": "الشبكات",
+     "label_fr": "Réseaux"
+    },
+    {
+     "key": "bases_de_données",
+     "label": "قواعد البيانات",
+     "label_ar": "قواعد البيانات",
+     "label_fr": "Bases de données"
+    }
+   ],
+   "title": "المقياس"
+  },
+  "y_axis": {
+   "max": 80,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "20",
+    "40",
+    "60",
+    "80"
+   ],
+   "ticks": [
+    0,
+    20,
+    40,
+    60,
+    80
+   ],
+   "title": "نسبة النجاح (%)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606171,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 36.5,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:statistique"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «الإحصاء»؟"
+  },
+  {
+   "answer": 29.6,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:bases_de_données",
+    "mark:0:algorithmique"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "difference",
+   "question": "ما مقدار الفرق بين قيمة «قواعد البيانات» وقيمة «الخوارزميات»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000093",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 1000
+ },
+ "subtype": "bar_vertical"
+}

@@ -1,0 +1,163 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "Année",
+    "Abonnés (milliers)"
+   ],
+   "rows": [
+    [
+     "2020",
+     519.2
+    ],
+    [
+     "2021",
+     598.7
+    ],
+    [
+     "2022",
+     122.6
+    ],
+    [
+     "2023",
+     238.3
+    ],
+    [
+     "2024",
+     316.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Abonnés (milliers)",
+    "name_ar": "المشتركون (بالآلاف)",
+    "name_fr": "Abonnés (milliers)",
+    "value_labels": [
+     "519,2",
+     "598,7",
+     "122,6",
+     "238,3",
+     "316,7"
+    ],
+    "values": [
+     519.2,
+     598.7,
+     122.6,
+     238.3,
+     316.7
+    ]
+   }
+  ],
+  "title": "Abonnés Internet",
+  "topic": "internet",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    },
+    {
+     "key": "2024",
+     "label": "2024",
+     "label_ar": "2024",
+     "label_fr": "2024"
+    }
+   ],
+   "title": "Année"
+  },
+  "y_axis": {
+   "max": 600,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600
+   ],
+   "title": "Abonnés (milliers)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606150,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 598.7,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2021"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « 2021 » ?"
+  },
+  {
+   "answer": "2022",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:2020",
+    "mark:0:2021",
+    "mark:0:2022",
+    "mark:0:2023",
+    "mark:0:2024"
+   ],
+   "language": "fr",
+   "operation": "argmin",
+   "question": "Quelle catégorie a la valeur la plus faible ?"
+  }
+ ],
+ "sample_id": "DZI2S_000072",
+ "style": {
+  "font_size": 14,
+  "gridlines": false,
+  "height": 520,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "bar_vertical"
+}

@@ -1,0 +1,143 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "Nouvel inscrit",
+    "label_fr": "Nouvel inscrit"
+   },
+   {
+    "checked": true,
+    "label": "Boursier",
+    "label_fr": "Boursier"
+   },
+   {
+    "checked": false,
+    "label": "Résidence universitaire",
+    "label_fr": "Résidence universitaire"
+   }
+  ],
+  "form_type": "registration_form",
+  "reference": "FICT-91274",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "Nom et prénom",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "Yacine VIRTUEL",
+      "value_normalized": "Yacine VIRTUEL",
+      "value_type": "text"
+     },
+     {
+      "key": "Date de naissance",
+      "key_ar": "تاريخ الميلاد",
+      "key_fr": "Date de naissance",
+      "value": "13/02/1998",
+      "value_normalized": "1998-02-13",
+      "value_type": "date"
+     },
+     {
+      "key": "Wilaya de résidence",
+      "key_ar": "ولاية الإقامة",
+      "key_fr": "Wilaya de résidence",
+      "value": "Constantine",
+      "value_normalized": "Constantine",
+      "value_type": "text"
+     },
+     {
+      "key": "N° d'inscription",
+      "key_ar": "رقم التسجيل",
+      "key_fr": "N° d'inscription",
+      "value": "FICT-91274",
+      "value_normalized": "FICT-91274",
+      "value_type": "id"
+     }
+    ],
+    "title": "Informations personnelles"
+   },
+   {
+    "fields": [
+     {
+      "key": "Département",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "Génie civil",
+      "value_normalized": "Génie civil",
+      "value_type": "text"
+     },
+     {
+      "key": "Spécialité",
+      "key_ar": "التخصص",
+      "key_fr": "Spécialité",
+      "value": "Structures",
+      "value_normalized": "Structures",
+      "value_type": "text"
+     },
+     {
+      "key": "Niveau",
+      "key_ar": "المستوى",
+      "key_fr": "Niveau",
+      "value": "Licence 3",
+      "value_normalized": "Licence 3",
+      "value_type": "text"
+     },
+     {
+      "key": "Moyenne du bac",
+      "key_ar": "معدل البكالوريا",
+      "key_fr": "Moyenne du bac",
+      "value": "13,53",
+      "value_normalized": 13.53,
+      "value_type": "number"
+     }
+    ],
+    "title": "Informations pédagogiques"
+   }
+  ],
+  "title": "Fiche d'inscription universitaire (spécimen)",
+  "watermark": "SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606240,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Licence 3",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:6"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « Niveau » ?"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "fr",
+   "operation": "checkbox_state",
+   "question": "La case « Nouvel inscrit » est-elle cochée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000162",
+ "style": {
+  "font_size": 13,
+  "layout": "one_column",
+  "theme": "mono",
+  "width": 900
+ },
+ "subtype": "registration_form"
+}

@@ -1,0 +1,152 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "القسم",
+    "عدد الطلبة"
+   ],
+   "rows": [
+    [
+     "البيولوجيا",
+     110.0
+    ],
+    [
+     "الري",
+     1257.0
+    ],
+    [
+     "الفيزياء",
+     306.0
+    ],
+    [
+     "الرياضيات",
+     898.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "عدد الطلبة",
+    "name_ar": "عدد الطلبة",
+    "name_fr": "Nombre d'étudiants",
+    "value_labels": [
+     "١١٠",
+     "١٬٢٥٧",
+     "٣٠٦",
+     "٨٩٨"
+    ],
+    "values": [
+     110.0,
+     1257.0,
+     306.0,
+     898.0
+    ]
+   }
+  ],
+  "title": "عدد الطلبة المسجلين حسب القسم",
+  "topic": "students",
+  "unit": "students",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "biologie",
+     "label": "البيولوجيا",
+     "label_ar": "البيولوجيا",
+     "label_fr": "Biologie"
+    },
+    {
+     "key": "hydraulique",
+     "label": "الري",
+     "label_ar": "الري",
+     "label_fr": "Hydraulique"
+    },
+    {
+     "key": "physique",
+     "label": "الفيزياء",
+     "label_ar": "الفيزياء",
+     "label_fr": "Physique"
+    },
+    {
+     "key": "mathématiques",
+     "label": "الرياضيات",
+     "label_ar": "الرياضيات",
+     "label_fr": "Mathématiques"
+    }
+   ],
+   "title": "القسم"
+  },
+  "y_axis": {
+   "max": 1500,
+   "min": 0,
+   "tick_labels": [
+    "٠",
+    "٥٠٠",
+    "١٬٠٠٠",
+    "١٬٥٠٠"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500
+   ],
+   "title": "عدد الطلبة"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606098,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 898.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:mathématiques"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «الرياضيات»؟"
+  },
+  {
+   "answer": 2571.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:biologie",
+    "mark:0:hydraulique",
+    "mark:0:physique",
+    "mark:0:mathématiques"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000020",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 520,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "bar_vertical"
+}

@@ -1,0 +1,190 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "الولاية / Wilaya",
+    "الإنتاج (ألف طن) / Production (milliers de t)"
+   ],
+   "rows": [
+    [
+     "بسكرة / Biskra",
+     467.3
+    ],
+    [
+     "المغير / El M'Ghair",
+     264.2
+    ],
+    [
+     "غرداية / Ghardaïa",
+     142.9
+    ],
+    [
+     "تقرت / Touggourt",
+     304.0
+    ],
+    [
+     "الوادي / El Oued",
+     115.6
+    ],
+    [
+     "تمنراست / Tamanrasset",
+     458.5
+    ],
+    [
+     "ورقلة / Ouargla",
+     382.8
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "الإنتاج (ألف طن) / Production (milliers de t)",
+    "name_ar": "الإنتاج (ألف طن)",
+    "name_fr": "Production (milliers de t)",
+    "value_labels": [
+     "467.3",
+     "264.2",
+     "142.9",
+     "304.0",
+     "115.6",
+     "458.5",
+     "382.8"
+    ],
+    "values": [
+     467.3,
+     264.2,
+     142.9,
+     304.0,
+     115.6,
+     458.5,
+     382.8
+    ]
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية / Production de dattes par wilaya",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "biskra",
+     "label": "بسكرة / Biskra",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "el_m'ghair",
+     "label": "المغير / El M'Ghair",
+     "label_ar": "المغير",
+     "label_fr": "El M'Ghair"
+    },
+    {
+     "key": "ghardaïa",
+     "label": "غرداية / Ghardaïa",
+     "label_ar": "غرداية",
+     "label_fr": "Ghardaïa"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت / Touggourt",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "el_oued",
+     "label": "الوادي / El Oued",
+     "label_ar": "الوادي",
+     "label_fr": "El Oued"
+    },
+    {
+     "key": "tamanrasset",
+     "label": "تمنراست / Tamanrasset",
+     "label_ar": "تمنراست",
+     "label_fr": "Tamanrasset"
+    },
+    {
+     "key": "ouargla",
+     "label": "ورقلة / Ouargla",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    }
+   ],
+   "title": "الولاية / Wilaya"
+  },
+  "y_axis": {
+   "max": 500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "title": "الإنتاج (ألف طن) / Production (milliers de t)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606303,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 382.8,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:ouargla"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Ouargla » ?"
+  },
+  {
+   "answer": 121.3,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:el_m'ghair",
+    "mark:0:ghardaïa"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "difference",
+   "question": "Quel est l'écart entre « El M'Ghair » et « Ghardaïa » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000225",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 560,
+  "legend": false,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "bar_vertical"
+}

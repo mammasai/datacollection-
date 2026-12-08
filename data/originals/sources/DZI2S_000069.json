@@ -1,0 +1,143 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "طالب جديد / Nouvel inscrit",
+    "label_fr": "Nouvel inscrit"
+   },
+   {
+    "checked": false,
+    "label": "منحة / Boursier",
+    "label_fr": "Boursier"
+   },
+   {
+    "checked": false,
+    "label": "إقامة جامعية / Résidence universitaire",
+    "label_fr": "Résidence universitaire"
+   }
+  ],
+  "form_type": "registration_form",
+  "reference": "FICT-65585",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "الاسم واللقب / Nom et prénom",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "نور الهدى افتراضي / Nour El Houda VIRTUEL",
+      "value_normalized": "Nour El Houda VIRTUEL",
+      "value_type": "text"
+     },
+     {
+      "key": "تاريخ الميلاد / Date de naissance",
+      "key_ar": "تاريخ الميلاد",
+      "key_fr": "Date de naissance",
+      "value": "26/06/2005",
+      "value_normalized": "2005-06-26",
+      "value_type": "date"
+     },
+     {
+      "key": "ولاية الإقامة / Wilaya de résidence",
+      "key_ar": "ولاية الإقامة",
+      "key_fr": "Wilaya de résidence",
+      "value": "تلمسان / Tlemcen",
+      "value_normalized": "Tlemcen",
+      "value_type": "text"
+     },
+     {
+      "key": "رقم التسجيل / N° d'inscription",
+      "key_ar": "رقم التسجيل",
+      "key_fr": "N° d'inscription",
+      "value": "FICT-65585",
+      "value_normalized": "FICT-65585",
+      "value_type": "id"
+     }
+    ],
+    "title": "المعلومات الشخصية / Informations personnelles"
+   },
+   {
+    "fields": [
+     {
+      "key": "القسم / Département",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "الكيمياء / Chimie",
+      "value_normalized": "Chimie",
+      "value_type": "text"
+     },
+     {
+      "key": "التخصص / Spécialité",
+      "key_ar": "التخصص",
+      "key_fr": "Spécialité",
+      "value": "الكيمياء التحليلية / Chimie analytique",
+      "value_normalized": "Chimie analytique",
+      "value_type": "text"
+     },
+     {
+      "key": "المستوى / Niveau",
+      "key_ar": "المستوى",
+      "key_fr": "Niveau",
+      "value": "ماستر 2 / Master 2",
+      "value_normalized": "Master 2",
+      "value_type": "text"
+     },
+     {
+      "key": "معدل البكالوريا / Moyenne du bac",
+      "key_ar": "معدل البكالوريا",
+      "key_fr": "Moyenne du bac",
+      "value": "17.81",
+      "value_normalized": 17.81,
+      "value_type": "number"
+     }
+    ],
+    "title": "المعلومات البيداغوجية / Informations pédagogiques"
+   }
+  ],
+  "title": "استمارة تسجيل جامعي (نموذج وهمي) / Fiche d'inscription universitaire (spécimen)",
+  "watermark": "نموذج وهمي / SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606147,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": "الكيمياء التحليلية / Chimie analytique",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:5"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « Spécialité » ?"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "fr",
+   "operation": "checkbox_state",
+   "question": "La case « Nouvel inscrit » est-elle cochée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000069",
+ "style": {
+  "font_size": 13,
+  "layout": "two_columns",
+  "theme": "dark_header",
+  "width": 900
+ },
+ "subtype": "registration_form"
+}

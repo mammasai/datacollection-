@@ -1,0 +1,208 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "ورقلة / Ouargla",
+    "الوادي / El Oued"
+   ],
+   "rows": [
+    [
+     "أفريل / avril",
+     19.1,
+     25.0
+    ],
+    [
+     "ماي / mai",
+     19.7,
+     25.2
+    ],
+    [
+     "جوان / juin",
+     22.4,
+     27.7
+    ],
+    [
+     "جويلية / juillet",
+     23.4,
+     29.7
+    ],
+    [
+     "أوت / août",
+     24.9,
+     31.7
+    ],
+    [
+     "سبتمبر / septembre",
+     22.3,
+     28.1
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "ورقلة / Ouargla",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "19.1",
+     "19.7",
+     "22.4",
+     "23.4",
+     "24.9",
+     "22.3"
+    ],
+    "values": [
+     19.1,
+     19.7,
+     22.4,
+     23.4,
+     24.9,
+     22.3
+    ]
+   },
+   {
+    "name": "الوادي / El Oued",
+    "name_ar": "الوادي",
+    "name_fr": "El Oued",
+    "value_labels": [
+     "25.0",
+     "25.2",
+     "27.7",
+     "29.7",
+     "31.7",
+     "28.1"
+    ],
+    "values": [
+     25.0,
+     25.2,
+     27.7,
+     29.7,
+     31.7,
+     28.1
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري / Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "درجة الحرارة (°م) / Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606350,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 23.4,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m07"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « juillet » pour la série « Ouargla » ?"
+  },
+  {
+   "answer": 131.8,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08",
+    "mark:0:m09"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs de « Ouargla » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000272",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "bar_grouped"
+}

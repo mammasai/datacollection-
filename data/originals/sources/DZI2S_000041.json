@@ -1,0 +1,191 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Année",
+    "Abonnés (milliers)"
+   ],
+   "rows": [
+    [
+     "2015",
+     207.8
+    ],
+    [
+     "2016",
+     499.6
+    ],
+    [
+     "2017",
+     597.2
+    ],
+    [
+     "2018",
+     175.9
+    ],
+    [
+     "2019",
+     212.3
+    ],
+    [
+     "2020",
+     41.6
+    ],
+    [
+     "2021",
+     60.1
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "Abonnés (milliers)",
+    "name_ar": "المشتركون (بالآلاف)",
+    "name_fr": "Abonnés (milliers)",
+    "value_labels": [
+     "207,8",
+     "499,6",
+     "597,2",
+     "175,9",
+     "212,3",
+     "41,6",
+     "60,1"
+    ],
+    "values": [
+     207.8,
+     499.6,
+     597.2,
+     175.9,
+     212.3,
+     41.6,
+     60.1
+    ]
+   }
+  ],
+  "title": "Abonnés Internet",
+  "topic": "internet",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2015",
+     "label": "2015",
+     "label_ar": "2015",
+     "label_fr": "2015"
+    },
+    {
+     "key": "2016",
+     "label": "2016",
+     "label_ar": "2016",
+     "label_fr": "2016"
+    },
+    {
+     "key": "2017",
+     "label": "2017",
+     "label_ar": "2017",
+     "label_fr": "2017"
+    },
+    {
+     "key": "2018",
+     "label": "2018",
+     "label_ar": "2018",
+     "label_fr": "2018"
+    },
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    }
+   ],
+   "title": "Année"
+  },
+  "y_axis": {
+   "max": 600,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600
+   ],
+   "title": "Abonnés (milliers)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606119,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 597.2,
+   "answer_tolerance": 12.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2017"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « 2017 » ?"
+  },
+  {
+   "answer": 1794.5,
+   "answer_tolerance": 84.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2015",
+    "mark:0:2016",
+    "mark:0:2017",
+    "mark:0:2018",
+    "mark:0:2019",
+    "mark:0:2020",
+    "mark:0:2021"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs ?"
+  }
+ ],
+ "sample_id": "DZI2S_000041",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 560,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "line"
+}

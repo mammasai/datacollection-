@@ -1,0 +1,180 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "السياح (بالآلاف) / Touristes (milliers)"
+   ],
+   "rows": [
+    [
+     "2019",
+     58.4
+    ],
+    [
+     "2020",
+     27.3
+    ],
+    [
+     "2021",
+     109.6
+    ],
+    [
+     "2022",
+     36.3
+    ],
+    [
+     "2023",
+     21.6
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "السياح (بالآلاف) / Touristes (milliers)",
+    "name_ar": "السياح (بالآلاف)",
+    "name_fr": "Touristes (milliers)",
+    "value_labels": [
+     "58.4",
+     "27.3",
+     "109.6",
+     "36.3",
+     "21.6"
+    ],
+    "values": [
+     58.4,
+     27.3,
+     109.6,
+     36.3,
+     21.6
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "2019",
+    "label": "2019",
+    "percent": 23.1,
+    "percent_label": "23.1%",
+    "value": 58.4
+   },
+   {
+    "key": "2020",
+    "label": "2020",
+    "percent": 10.8,
+    "percent_label": "10.8%",
+    "value": 27.3
+   },
+   {
+    "key": "2021",
+    "label": "2021",
+    "percent": 43.3,
+    "percent_label": "43.3%",
+    "value": 109.6
+   },
+   {
+    "key": "2022",
+    "label": "2022",
+    "percent": 14.3,
+    "percent_label": "14.3%",
+    "value": 36.3
+   },
+   {
+    "key": "2023",
+    "label": "2023",
+    "percent": 8.5,
+    "percent_label": "8.5%",
+    "value": 21.6
+   }
+  ],
+  "title": "عدد السياح الوافدين / Arrivées touristiques",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606276,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 14.3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:2022"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «2022»؟"
+  },
+  {
+   "answer": "2021",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:2019",
+    "slice:2020",
+    "slice:2021",
+    "slice:2022",
+    "slice:2023"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000198",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 560,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "dark_header",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "pie"
+}

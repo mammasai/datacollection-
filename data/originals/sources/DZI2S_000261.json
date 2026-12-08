@@ -1,0 +1,127 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": false,
+    "label": "Retrait en personne",
+    "label_fr": "Retrait en personne"
+   },
+   {
+    "checked": false,
+    "label": "Envoi électronique",
+    "label_fr": "Envoi électronique"
+   },
+   {
+    "checked": false,
+    "label": "Urgent",
+    "label_fr": "Urgent"
+   }
+  ],
+  "form_type": "request_form",
+  "reference": "FICT-36982",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "Nom et prénom",
+      "key_ar": "الاسم واللقب",
+      "key_fr": "Nom et prénom",
+      "value": "Sara VIRTUEL",
+      "value_normalized": "Sara VIRTUEL",
+      "value_type": "text"
+     },
+     {
+      "key": "Matricule",
+      "key_ar": "رقم الطالب",
+      "key_fr": "Matricule",
+      "value": "FICT-36982",
+      "value_normalized": "FICT-36982",
+      "value_type": "id"
+     },
+     {
+      "key": "Département",
+      "key_ar": "القسم",
+      "key_fr": "Département",
+      "value": "Mathématiques",
+      "value_normalized": "Mathématiques",
+      "value_type": "text"
+     }
+    ],
+    "title": "Demandeur"
+   },
+   {
+    "fields": [
+     {
+      "key": "Document demandé",
+      "key_ar": "الوثيقة المطلوبة",
+      "key_fr": "Document demandé",
+      "value": "Certificat de scolarité",
+      "value_normalized": "Certificat de scolarité",
+      "value_type": "text"
+     },
+     {
+      "key": "Nombre de copies",
+      "key_ar": "عدد النسخ",
+      "key_fr": "Nombre de copies",
+      "value": "1",
+      "value_normalized": 1,
+      "value_type": "number"
+     },
+     {
+      "key": "Date de la demande",
+      "key_ar": "تاريخ الطلب",
+      "key_fr": "Date de la demande",
+      "value": "08/04/2026",
+      "value_normalized": "2026-04-08",
+      "value_type": "date"
+     }
+    ],
+    "title": "Objet de la demande"
+   }
+  ],
+  "title": "Demande de document administratif (spécimen)",
+  "watermark": "SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606339,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "FICT-36982",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:1"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « Matricule » ?"
+  },
+  {
+   "answer": false,
+   "answer_type": "boolean",
+   "evidence_refs": [
+    "checkbox:0"
+   ],
+   "language": "fr",
+   "operation": "checkbox_state",
+   "question": "La case « Retrait en personne » est-elle cochée ?"
+  }
+ ],
+ "sample_id": "DZI2S_000261",
+ "style": {
+  "font_size": 14,
+  "layout": "two_columns",
+  "theme": "classic",
+  "width": 760
+ },
+ "subtype": "request_form"
+}

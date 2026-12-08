@@ -1,0 +1,189 @@
+{
+ "content": {
+  "checkboxes": [
+   {
+    "checked": true,
+    "label": "Paiement en espèces",
+    "label_fr": "Paiement en espèces"
+   },
+   {
+    "checked": false,
+    "label": "Paiement par carte",
+    "label_fr": "Paiement par carte"
+   }
+  ],
+  "form_type": "invoice",
+  "line_items": {
+   "columns": [
+    "Article",
+    "Qté",
+    "P.U. (DA)",
+    "Montant (DA)"
+   ],
+   "items": [
+    {
+     "amount": 1503,
+     "amount_label": "1 503,00",
+     "label": "Café (250 g)",
+     "label_fr": "Café (250 g)",
+     "qty": 3,
+     "qty_label": "3",
+     "unit_price": 501,
+     "unit_price_label": "501,00"
+    },
+    {
+     "amount": 318,
+     "amount_label": "318,00",
+     "label": "Thé (500 g)",
+     "label_fr": "Thé (500 g)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 53,
+     "unit_price_label": "53,00"
+    },
+    {
+     "amount": 1760,
+     "amount_label": "1 760,00",
+     "label": "Sucre (kg)",
+     "label_fr": "Sucre (kg)",
+     "qty": 5,
+     "qty_label": "5",
+     "unit_price": 352,
+     "unit_price_label": "352,00"
+    },
+    {
+     "amount": 1383,
+     "amount_label": "1 383,00",
+     "label": "Tomates (kg)",
+     "label_fr": "Tomates (kg)",
+     "qty": 3,
+     "qty_label": "3",
+     "unit_price": 461,
+     "unit_price_label": "461,00"
+    },
+    {
+     "amount": 198,
+     "amount_label": "198,00",
+     "label": "Lentilles (kg)",
+     "label_fr": "Lentilles (kg)",
+     "qty": 2,
+     "qty_label": "2",
+     "unit_price": 99,
+     "unit_price_label": "99,00"
+    },
+    {
+     "amount": 1794,
+     "amount_label": "1 794,00",
+     "label": "Semoule (kg)",
+     "label_fr": "Semoule (kg)",
+     "qty": 6,
+     "qty_label": "6",
+     "unit_price": 299,
+     "unit_price_label": "299,00"
+    }
+   ],
+   "totals": [
+    {
+     "key": "Total HT",
+     "key_ar": "المجموع دون رسوم",
+     "key_fr": "Total HT",
+     "value": "6 956,00",
+     "value_normalized": 6956,
+     "value_type": "number"
+    },
+    {
+     "key": "TVA 19 %",
+     "key_ar": "الرسم على القيمة المضافة 19%",
+     "key_fr": "TVA 19 %",
+     "value": "1 321,64",
+     "value_normalized": 1321.64,
+     "value_type": "number"
+    },
+    {
+     "key": "Total TTC",
+     "key_ar": "المجموع بكل الرسوم",
+     "key_fr": "Total TTC",
+     "value": "8 277,64",
+     "value_normalized": 8277.64,
+     "value_type": "number"
+    }
+   ]
+  },
+  "reference": "FICT-44706",
+  "sections": [
+   {
+    "fields": [
+     {
+      "key": "N° de facture",
+      "key_ar": "رقم الفاتورة",
+      "key_fr": "N° de facture",
+      "value": "FICT-44706",
+      "value_normalized": "FICT-44706",
+      "value_type": "id"
+     },
+     {
+      "key": "Date",
+      "key_ar": "التاريخ",
+      "key_fr": "Date",
+      "value": "01/06/2026",
+      "value_normalized": "2026-06-01",
+      "value_type": "date"
+     },
+     {
+      "key": "Client",
+      "key_ar": "الزبون",
+      "key_fr": "Client",
+      "value": "Ishak ESSAI",
+      "value_normalized": "Ishak ESSAI",
+      "value_type": "text"
+     }
+    ],
+    "title": "Informations de la facture"
+   }
+  ],
+  "title": "Facture (fictive) — Épicerie En-Nakhla",
+  "watermark": "SPÉCIMEN FICTIF"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "form",
+ "generator": {
+  "sample_seed": 202606338,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "FICT-44706",
+   "answer_type": "text",
+   "evidence_refs": [
+    "field:0"
+   ],
+   "language": "fr",
+   "operation": "key_value",
+   "question": "Quelle est la valeur du champ « N° de facture » ?"
+  },
+  {
+   "answer": 8277.64,
+   "answer_type": "number",
+   "evidence_refs": [
+    "total:2"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quel est le montant total TTC ?"
+  }
+ ],
+ "sample_id": "DZI2S_000260",
+ "style": {
+  "font_size": 15,
+  "layout": "two_columns",
+  "theme": "classic",
+  "width": 900
+ },
+ "subtype": "invoice"
+}

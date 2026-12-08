@@ -1,0 +1,373 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الشهر / Mois",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "الدنيا (°م) / Min (°C)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "القصوى (°م) / Max (°C)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "المتوسط (°م) / Moy. (°C)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "مارس / mars",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "11.3",
+    "value": 11.3
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "23.4",
+    "value": 23.4
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 1,
+    "rowspan": 1,
+    "text": "17.4",
+    "value": 17.4
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "أفريل / avril",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "15.3",
+    "value": 15.3
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "31.0",
+    "value": 31.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "23.1",
+    "value": 23.1
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "ماي / mai",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "22.0",
+    "value": 22.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "36.2",
+    "value": 36.2
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "29.1",
+    "value": 29.1
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "جوان / juin",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "27.4",
+    "value": 27.4
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "39.4",
+    "value": 39.4
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "33.4",
+    "value": 33.4
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "جويلية / juillet",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "28.6",
+    "value": 28.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "39.7",
+    "value": 39.7
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "34.2",
+    "value": 34.2
+   }
+  ],
+  "column_groups": [],
+  "columns": [
+   {
+    "label": "الدنيا (°م) / Min (°C)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "القصوى (°م) / Max (°C)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "المتوسط (°م) / Moy. (°C)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "الشهر / Mois",
+  "rows": [
+   {
+    "label": "مارس / mars",
+    "label_ar": "مارس",
+    "label_fr": "mars",
+    "value_labels": [
+     "11.3",
+     "23.4",
+     "17.4"
+    ],
+    "values": [
+     11.3,
+     23.4,
+     17.4
+    ]
+   },
+   {
+    "label": "أفريل / avril",
+    "label_ar": "أفريل",
+    "label_fr": "avril",
+    "value_labels": [
+     "15.3",
+     "31.0",
+     "23.1"
+    ],
+    "values": [
+     15.3,
+     31.0,
+     23.1
+    ]
+   },
+   {
+    "label": "ماي / mai",
+    "label_ar": "ماي",
+    "label_fr": "mai",
+    "value_labels": [
+     "22.0",
+     "36.2",
+     "29.1"
+    ],
+    "values": [
+     22.0,
+     36.2,
+     29.1
+    ]
+   },
+   {
+    "label": "جوان / juin",
+    "label_ar": "جوان",
+    "label_fr": "juin",
+    "value_labels": [
+     "27.4",
+     "39.4",
+     "33.4"
+    ],
+    "values": [
+     27.4,
+     39.4,
+     33.4
+    ]
+   },
+   {
+    "label": "جويلية / juillet",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "28.6",
+     "39.7",
+     "34.2"
+    ],
+    "values": [
+     28.6,
+     39.7,
+     34.2
+    ]
+   }
+  ],
+  "table_type": "simple_table",
+  "title": "درجات الحرارة في ورقلة / Températures à Ouargla",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606326,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 23.4,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:0:1"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « mars », colonne « Max (°C) » ?"
+  },
+  {
+   "answer": "juillet",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:1",
+    "cell:1:1",
+    "cell:2:1",
+    "cell:3:1",
+    "cell:4:1"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Max (°C) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000248",
+ "style": {
+  "borders": "all",
+  "font_size": 13,
+  "theme": "classic",
+  "total_row": false,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "simple_table"
+}

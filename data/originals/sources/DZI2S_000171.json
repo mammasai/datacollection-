@@ -1,0 +1,195 @@
+{
+ "content": {
+  "chart_type": "bar_vertical",
+  "data_table": {
+   "columns": [
+    "المقياس / Module",
+    "نسبة النجاح (%) / Taux de réussite (%)"
+   ],
+   "rows": [
+    [
+     "التعلم الآلي / Apprentissage automatique",
+     42.4
+    ],
+    [
+     "اللغة الإنجليزية / Anglais",
+     52.7
+    ],
+    [
+     "الخوارزميات / Algorithmique",
+     97.6
+    ],
+    [
+     "الرؤية الحاسوبية / Vision par ordinateur",
+     89.7
+    ],
+    [
+     "الشبكات / Réseaux",
+     79.5
+    ],
+    [
+     "الإحصاء / Statistique",
+     78.5
+    ],
+    [
+     "قواعد البيانات / Bases de données",
+     86.7
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "نسبة النجاح (%) / Taux de réussite (%)",
+    "name_ar": "نسبة النجاح (%)",
+    "name_fr": "Taux de réussite (%)",
+    "value_labels": [
+     "42.4",
+     "52.7",
+     "97.6",
+     "89.7",
+     "79.5",
+     "78.5",
+     "86.7"
+    ],
+    "values": [
+     42.4,
+     52.7,
+     97.6,
+     89.7,
+     79.5,
+     78.5,
+     86.7
+    ]
+   }
+  ],
+  "title": "نسبة النجاح حسب المقياس / Taux de réussite par module",
+  "topic": "pass_rate",
+  "unit": "%",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "apprentissage_automatique",
+     "label": "التعلم الآلي / Apprentissage automatique",
+     "label_ar": "التعلم الآلي",
+     "label_fr": "Apprentissage automatique"
+    },
+    {
+     "key": "anglais",
+     "label": "اللغة الإنجليزية / Anglais",
+     "label_ar": "اللغة الإنجليزية",
+     "label_fr": "Anglais"
+    },
+    {
+     "key": "algorithmique",
+     "label": "الخوارزميات / Algorithmique",
+     "label_ar": "الخوارزميات",
+     "label_fr": "Algorithmique"
+    },
+    {
+     "key": "vision_par_ordinateur",
+     "label": "الرؤية الحاسوبية / Vision par ordinateur",
+     "label_ar": "الرؤية الحاسوبية",
+     "label_fr": "Vision par ordinateur"
+    },
+    {
+     "key": "réseaux",
+     "label": "الشبكات / Réseaux",
+     "label_ar": "الشبكات",
+     "label_fr": "Réseaux"
+    },
+    {
+     "key": "statistique",
+     "label": "الإحصاء / Statistique",
+     "label_ar": "الإحصاء",
+     "label_fr": "Statistique"
+    },
+    {
+     "key": "bases_de_données",
+     "label": "قواعد البيانات / Bases de données",
+     "label_ar": "قواعد البيانات",
+     "label_fr": "Bases de données"
+    }
+   ],
+   "title": "المقياس / Module"
+  },
+  "y_axis": {
+   "max": 100,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "20",
+    "40",
+    "60",
+    "80",
+    "100"
+   ],
+   "ticks": [
+    0,
+    20,
+    40,
+    60,
+    80,
+    100
+   ],
+   "title": "نسبة النجاح (%) / Taux de réussite (%)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606249,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 89.7,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:vision_par_ordinateur"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «الرؤية الحاسوبية»؟"
+  },
+  {
+   "answer": 527.1,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:apprentissage_automatique",
+    "mark:0:anglais",
+    "mark:0:algorithmique",
+    "mark:0:vision_par_ordinateur",
+    "mark:0:réseaux",
+    "mark:0:statistique",
+    "mark:0:bases_de_données"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم؟"
+  }
+ ],
+ "sample_id": "DZI2S_000171",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 560,
+  "legend": false,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "bar_vertical"
+}

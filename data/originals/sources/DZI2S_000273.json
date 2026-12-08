@@ -1,0 +1,132 @@
+{
+ "content": {
+  "diagram_type": "flowchart",
+  "edges": [
+   {
+    "from": "s",
+    "label": null,
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "label": null,
+    "to": "b"
+   },
+   {
+    "from": "b",
+    "label": null,
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "label": "Oui",
+    "to": "c"
+   },
+   {
+    "from": "d",
+    "label": "Non",
+    "to": "x"
+   },
+   {
+    "from": "c",
+    "label": null,
+    "to": "e"
+   },
+   {
+    "from": "e",
+    "label": null,
+    "to": "f"
+   },
+   {
+    "from": "x",
+    "label": null,
+    "to": "f"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "s",
+    "kind": "terminal",
+    "label": "Début"
+   },
+   {
+    "id": "a",
+    "kind": "process",
+    "label": "Saisie de l'identifiant"
+   },
+   {
+    "id": "b",
+    "kind": "process",
+    "label": "Saisie du code"
+   },
+   {
+    "id": "d",
+    "kind": "decision",
+    "label": "Code correct ?"
+   },
+   {
+    "id": "c",
+    "kind": "process",
+    "label": "Ouverture du compte"
+   },
+   {
+    "id": "e",
+    "kind": "process",
+    "label": "Affichage des cours"
+   },
+   {
+    "id": "x",
+    "kind": "process",
+    "label": "Message d'erreur"
+   },
+   {
+    "id": "f",
+    "kind": "terminal",
+    "label": "Fin"
+   }
+  ],
+  "title": "Connexion à la plateforme"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606351,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Saisie du code",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:a->b"
+   ],
+   "language": "fr",
+   "operation": "next_step",
+   "question": "Quelle étape suit « Saisie de l'identifiant » ?"
+  },
+  {
+   "answer": "Message d'erreur",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:d->x"
+   ],
+   "language": "fr",
+   "operation": "branch",
+   "question": "Que se passe-t-il si la réponse est « Non » à « Code correct ? » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000273",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rounded",
+  "theme": "classic",
+  "width": 820
+ },
+ "subtype": "flowchart"
+}

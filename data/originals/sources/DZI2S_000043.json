@@ -1,0 +1,335 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Wilaya",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Variétés",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Degla Beida",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Tantbouchte",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Ghars",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "Biskra",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "3 353",
+    "value": 3353.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "3 952",
+    "value": 3952.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "8 532",
+    "value": 8532.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "Laghouat",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "1 104",
+    "value": 1104.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "4 611",
+    "value": 4611.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "5 087",
+    "value": 5087.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "Ghardaïa",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "3 278",
+    "value": 3278.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "1 897",
+    "value": 1897.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "3 412",
+    "value": 3412.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "Tamanrasset",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "6 566",
+    "value": 6566.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "8 705",
+    "value": 8705.0
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "8 472",
+    "value": 8472.0
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Variétés",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "Degla Beida",
+    "label_ar": "دقلة بيضاء",
+    "label_fr": "Degla Beida"
+   },
+   {
+    "label": "Tantbouchte",
+    "label_ar": "تانتبوشت",
+    "label_fr": "Tantbouchte"
+   },
+   {
+    "label": "Ghars",
+    "label_ar": "غرس",
+    "label_fr": "Ghars"
+   }
+  ],
+  "decimals": 0,
+  "n_cols": 4,
+  "n_rows": 6,
+  "row_header_label": "Wilaya",
+  "rows": [
+   {
+    "label": "Biskra",
+    "label_ar": "بسكرة",
+    "label_fr": "Biskra",
+    "value_labels": [
+     "3 353",
+     "3 952",
+     "8 532"
+    ],
+    "values": [
+     3353.0,
+     3952.0,
+     8532.0
+    ]
+   },
+   {
+    "label": "Laghouat",
+    "label_ar": "الأغواط",
+    "label_fr": "Laghouat",
+    "value_labels": [
+     "1 104",
+     "4 611",
+     "5 087"
+    ],
+    "values": [
+     1104.0,
+     4611.0,
+     5087.0
+    ]
+   },
+   {
+    "label": "Ghardaïa",
+    "label_ar": "غرداية",
+    "label_fr": "Ghardaïa",
+    "value_labels": [
+     "3 278",
+     "1 897",
+     "3 412"
+    ],
+    "values": [
+     3278.0,
+     1897.0,
+     3412.0
+    ]
+   },
+   {
+    "label": "Tamanrasset",
+    "label_ar": "تمنراست",
+    "label_fr": "Tamanrasset",
+    "value_labels": [
+     "6 566",
+     "8 705",
+     "8 472"
+    ],
+    "values": [
+     6566.0,
+     8705.0,
+     8472.0
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Production de dattes par variété (t)",
+  "topic": "dates_by_wilaya",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606121,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 3353.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:0:0"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « Biskra », colonne « Degla Beida » ?"
+  },
+  {
+   "answer": "Tamanrasset",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:0",
+    "cell:1:0",
+    "cell:2:0",
+    "cell:3:0"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Degla Beida » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000043",
+ "style": {
+  "borders": "all",
+  "font_size": 15,
+  "theme": "sand",
+  "total_row": false,
+  "width": 860,
+  "zebra": true
+ },
+ "subtype": "hierarchical_table"
+}

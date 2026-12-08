@@ -1,0 +1,140 @@
+{
+ "content": {
+  "chart_type": "pie",
+  "data_table": {
+   "columns": [
+    "الفئة",
+    "الاستهلاك (ميغاواط ساعي)"
+   ],
+   "rows": [
+    [
+     "ماي",
+     1413.0
+    ],
+    [
+     "جوان",
+     283.0
+    ],
+    [
+     "جويلية",
+     1375.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "الاستهلاك (ميغاواط ساعي)",
+    "name_ar": "الاستهلاك (ميغاواط ساعي)",
+    "name_fr": "Consommation (MWh)",
+    "value_labels": [
+     "1,413",
+     "283",
+     "1,375"
+    ],
+    "values": [
+     1413.0,
+     283.0,
+     1375.0
+    ]
+   }
+  ],
+  "slices": [
+   {
+    "key": "m05",
+    "label": "ماي",
+    "percent": 46.0,
+    "percent_label": "46.0%",
+    "value": 1413.0
+   },
+   {
+    "key": "m06",
+    "label": "جوان",
+    "percent": 9.2,
+    "percent_label": "9.2%",
+    "value": 283.0
+   },
+   {
+    "key": "m07",
+    "label": "جويلية",
+    "percent": 44.8,
+    "percent_label": "44.8%",
+    "value": 1375.0
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    }
+   ]
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606325,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 44.8,
+   "answer_type": "number",
+   "evidence_refs": [
+    "slice:m07"
+   ],
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي النسبة المئوية لـ «جويلية»؟"
+  },
+  {
+   "answer": "ماي",
+   "answer_type": "category",
+   "evidence_refs": [
+    "slice:m05",
+    "slice:m06",
+    "slice:m07"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة صاحبة أكبر حصة؟"
+  }
+ ],
+ "sample_id": "DZI2S_000247",
+ "style": {
+  "font_size": 15,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 760
+ },
+ "subtype": "pie"
+}

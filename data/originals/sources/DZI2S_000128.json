@@ -1,0 +1,190 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "El Oued",
+    "Alger"
+   ],
+   "rows": [
+    [
+     "mars",
+     19.2,
+     19.5
+    ],
+    [
+     "avril",
+     21.7,
+     21.5
+    ],
+    [
+     "mai",
+     24.2,
+     23.3
+    ],
+    [
+     "juin",
+     26.1,
+     25.3
+    ],
+    [
+     "juillet",
+     26.5,
+     27.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "El Oued",
+    "name_ar": "الوادي",
+    "name_fr": "El Oued",
+    "value_labels": [
+     "19,2",
+     "21,7",
+     "24,2",
+     "26,1",
+     "26,5"
+    ],
+    "values": [
+     19.2,
+     21.7,
+     24.2,
+     26.1,
+     26.5
+    ]
+   },
+   {
+    "name": "Alger",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "19,5",
+     "21,5",
+     "23,3",
+     "25,3",
+     "27,4"
+    ],
+    "values": [
+     19.5,
+     21.5,
+     23.3,
+     25.3,
+     27.4
+    ]
+   }
+  ],
+  "title": "Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 30,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "title": "Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606206,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 26.5,
+   "answer_tolerance": 0.6,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m07"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « juillet » pour la série « El Oued » ?"
+  },
+  {
+   "answer": 117.7,
+   "answer_tolerance": 3.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs de « El Oued » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000128",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 520,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "classic",
+  "values_printed": false,
+  "width": 1000
+ },
+ "subtype": "bar_grouped"
+}

@@ -1,0 +1,224 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "السنة",
+    "ورقلة",
+    "الجزائر"
+   ],
+   "rows": [
+    [
+     "2017",
+     19.7,
+     45.0
+    ],
+    [
+     "2018",
+     110.9,
+     94.0
+    ],
+    [
+     "2019",
+     33.3,
+     102.0
+    ],
+    [
+     "2020",
+     102.2,
+     84.8
+    ],
+    [
+     "2021",
+     76.1,
+     91.1
+    ],
+    [
+     "2022",
+     51.3,
+     110.4
+    ],
+    [
+     "2023",
+     27.4,
+     112.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "ورقلة",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "19.7",
+     "110.9",
+     "33.3",
+     "102.2",
+     "76.1",
+     "51.3",
+     "27.4"
+    ],
+    "values": [
+     19.7,
+     110.9,
+     33.3,
+     102.2,
+     76.1,
+     51.3,
+     27.4
+    ]
+   },
+   {
+    "name": "الجزائر",
+    "name_ar": "الجزائر",
+    "name_fr": "Alger",
+    "value_labels": [
+     "45.0",
+     "94.0",
+     "102.0",
+     "84.8",
+     "91.1",
+     "110.4",
+     "112.4"
+    ],
+    "values": [
+     45.0,
+     94.0,
+     102.0,
+     84.8,
+     91.1,
+     110.4,
+     112.4
+    ]
+   }
+  ],
+  "title": "عدد السياح الوافدين",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2017",
+     "label": "2017",
+     "label_ar": "2017",
+     "label_fr": "2017"
+    },
+    {
+     "key": "2018",
+     "label": "2018",
+     "label_ar": "2018",
+     "label_fr": "2018"
+    },
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    }
+   ],
+   "title": "السنة"
+  },
+  "y_axis": {
+   "max": 125.0,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "25",
+    "50",
+    "75",
+    "100",
+    "125"
+   ],
+   "ticks": [
+    0.0,
+    25.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0
+   ],
+   "title": "السياح (بالآلاف)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606190,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 110.9,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2018"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «2018» في السلسلة «ورقلة»؟"
+  },
+  {
+   "answer": "2018",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:2017",
+    "mark:0:2018",
+    "mark:0:2019",
+    "mark:0:2020",
+    "mark:0:2021",
+    "mark:0:2022",
+    "mark:0:2023"
+   ],
+   "language": "ar",
+   "operation": "argmax",
+   "question": "ما هي الفئة ذات القيمة الأعلى في «ورقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000112",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "bar_grouped"
+}

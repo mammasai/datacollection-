@@ -1,0 +1,148 @@
+{
+ "content": {
+  "diagram_type": "org_tree",
+  "edges": [
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n1"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n2"
+   },
+   {
+    "from": "n1",
+    "label": null,
+    "to": "n3"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n4"
+   },
+   {
+    "from": "n4",
+    "label": null,
+    "to": "n5"
+   },
+   {
+    "from": "n0",
+    "label": null,
+    "to": "n6"
+   },
+   {
+    "from": "n6",
+    "label": null,
+    "to": "n7"
+   },
+   {
+    "from": "n6",
+    "label": null,
+    "to": "n8"
+   }
+  ],
+  "nodes": [
+   {
+    "id": "n0",
+    "kind": "faculty",
+    "label": "Faculté de technologie",
+    "level": 0
+   },
+   {
+    "id": "n1",
+    "kind": "department",
+    "label": "Hydraulique",
+    "level": 1
+   },
+   {
+    "id": "n2",
+    "kind": "specialty",
+    "label": "Ressources hydriques",
+    "level": 2
+   },
+   {
+    "id": "n3",
+    "kind": "specialty",
+    "label": "Assainissement",
+    "level": 2
+   },
+   {
+    "id": "n4",
+    "kind": "department",
+    "label": "Physique",
+    "level": 1
+   },
+   {
+    "id": "n5",
+    "kind": "specialty",
+    "label": "Énergies renouvelables",
+    "level": 2
+   },
+   {
+    "id": "n6",
+    "kind": "department",
+    "label": "Informatique",
+    "level": 1
+   },
+   {
+    "id": "n7",
+    "kind": "specialty",
+    "label": "Intelligence artificielle",
+    "level": 2
+   },
+   {
+    "id": "n8",
+    "kind": "specialty",
+    "label": "Systèmes distribués",
+    "level": 2
+   }
+  ],
+  "title": "Organigramme (exemple)"
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "diagram",
+ "generator": {
+  "sample_seed": 202606201,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": "Hydraulique",
+   "answer_type": "text",
+   "evidence_refs": [
+    "edge:n1->n2"
+   ],
+   "language": "fr",
+   "operation": "parent",
+   "question": "Quel est le nœud parent de « Ressources hydriques » ?"
+  },
+  {
+   "answer": 3,
+   "answer_type": "number",
+   "evidence_refs": [
+    "node:n1",
+    "node:n4",
+    "node:n6"
+   ],
+   "language": "fr",
+   "operation": "count",
+   "question": "Combien de départements figurent dans l'organigramme ?"
+  }
+ ],
+ "sample_id": "DZI2S_000123",
+ "style": {
+  "font_size": 12,
+  "node_shape": "rounded",
+  "theme": "pastel",
+  "width": 1080
+ },
+ "subtype": "org_tree"
+}

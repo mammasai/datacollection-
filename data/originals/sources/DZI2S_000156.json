@@ -1,0 +1,178 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "الولاية",
+    "2021",
+    "2022"
+   ],
+   "rows": [
+    [
+     "ورقلة",
+     72.8,
+     403.1
+    ],
+    [
+     "بسكرة",
+     455.6,
+     140.9
+    ],
+    [
+     "تقرت",
+     444.2,
+     31.3
+    ],
+    [
+     "أدرار",
+     60.4,
+     116.2
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "2021",
+    "name_ar": "2021",
+    "name_fr": "2021",
+    "value_labels": [
+     "72.8",
+     "455.6",
+     "444.2",
+     "60.4"
+    ],
+    "values": [
+     72.8,
+     455.6,
+     444.2,
+     60.4
+    ]
+   },
+   {
+    "name": "2022",
+    "name_ar": "2022",
+    "name_fr": "2022",
+    "value_labels": [
+     "403.1",
+     "140.9",
+     "31.3",
+     "116.2"
+    ],
+    "values": [
+     403.1,
+     140.9,
+     31.3,
+     116.2
+    ]
+   }
+  ],
+  "title": "إنتاج التمور حسب الولاية",
+  "topic": "date_production",
+  "unit": "kt",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "ouargla",
+     "label": "ورقلة",
+     "label_ar": "ورقلة",
+     "label_fr": "Ouargla"
+    },
+    {
+     "key": "biskra",
+     "label": "بسكرة",
+     "label_ar": "بسكرة",
+     "label_fr": "Biskra"
+    },
+    {
+     "key": "touggourt",
+     "label": "تقرت",
+     "label_ar": "تقرت",
+     "label_fr": "Touggourt"
+    },
+    {
+     "key": "adrar",
+     "label": "أدرار",
+     "label_ar": "أدرار",
+     "label_fr": "Adrar"
+    }
+   ],
+   "title": "الولاية"
+  },
+  "y_axis": {
+   "max": 500,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "100",
+    "200",
+    "300",
+    "400",
+    "500"
+   ],
+   "ticks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "title": "الإنتاج (ألف طن)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606234,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 444.2,
+   "answer_tolerance": 10.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:touggourt"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «تقرت» في السلسلة «2021»؟"
+  },
+  {
+   "answer": 1033.0,
+   "answer_tolerance": 40.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:ouargla",
+    "mark:0:biskra",
+    "mark:0:touggourt",
+    "mark:0:adrar"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم في «2021»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000156",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": true,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": false,
+  "width": 920
+ },
+ "subtype": "bar_grouped"
+}

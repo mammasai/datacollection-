@@ -1,0 +1,274 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "السنة",
+    "ورقلة",
+    "وهران",
+    "الوادي"
+   ],
+   "rows": [
+    [
+     "2016",
+     55.4,
+     32.6,
+     112.3
+    ],
+    [
+     "2017",
+     30.9,
+     108.4,
+     82.7
+    ],
+    [
+     "2018",
+     60.7,
+     65.3,
+     67.1
+    ],
+    [
+     "2019",
+     39.3,
+     103.4,
+     26.1
+    ],
+    [
+     "2020",
+     90.5,
+     84.1,
+     84.5
+    ],
+    [
+     "2021",
+     16.8,
+     67.3,
+     46.8
+    ],
+    [
+     "2022",
+     56.6,
+     119.9,
+     12.7
+    ],
+    [
+     "2023",
+     87.1,
+     10.1,
+     10.0
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "ورقلة",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "55.4",
+     "30.9",
+     "60.7",
+     "39.3",
+     "90.5",
+     "16.8",
+     "56.6",
+     "87.1"
+    ],
+    "values": [
+     55.4,
+     30.9,
+     60.7,
+     39.3,
+     90.5,
+     16.8,
+     56.6,
+     87.1
+    ]
+   },
+   {
+    "name": "وهران",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "32.6",
+     "108.4",
+     "65.3",
+     "103.4",
+     "84.1",
+     "67.3",
+     "119.9",
+     "10.1"
+    ],
+    "values": [
+     32.6,
+     108.4,
+     65.3,
+     103.4,
+     84.1,
+     67.3,
+     119.9,
+     10.1
+    ]
+   },
+   {
+    "name": "الوادي",
+    "name_ar": "الوادي",
+    "name_fr": "El Oued",
+    "value_labels": [
+     "112.3",
+     "82.7",
+     "67.1",
+     "26.1",
+     "84.5",
+     "46.8",
+     "12.7",
+     "10.0"
+    ],
+    "values": [
+     112.3,
+     82.7,
+     67.1,
+     26.1,
+     84.5,
+     46.8,
+     12.7,
+     10.0
+    ]
+   }
+  ],
+  "title": "عدد السياح الوافدين",
+  "topic": "tourism",
+  "unit": "k",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "2016",
+     "label": "2016",
+     "label_ar": "2016",
+     "label_fr": "2016"
+    },
+    {
+     "key": "2017",
+     "label": "2017",
+     "label_ar": "2017",
+     "label_fr": "2017"
+    },
+    {
+     "key": "2018",
+     "label": "2018",
+     "label_ar": "2018",
+     "label_fr": "2018"
+    },
+    {
+     "key": "2019",
+     "label": "2019",
+     "label_ar": "2019",
+     "label_fr": "2019"
+    },
+    {
+     "key": "2020",
+     "label": "2020",
+     "label_ar": "2020",
+     "label_fr": "2020"
+    },
+    {
+     "key": "2021",
+     "label": "2021",
+     "label_ar": "2021",
+     "label_fr": "2021"
+    },
+    {
+     "key": "2022",
+     "label": "2022",
+     "label_ar": "2022",
+     "label_fr": "2022"
+    },
+    {
+     "key": "2023",
+     "label": "2023",
+     "label_ar": "2023",
+     "label_fr": "2023"
+    }
+   ],
+   "title": "السنة"
+  },
+  "y_axis": {
+   "max": 125.0,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "25",
+    "50",
+    "75",
+    "100",
+    "125"
+   ],
+   "ticks": [
+    0.0,
+    25.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0
+   ],
+   "title": "السياح (بالآلاف)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606157,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 30.9,
+   "answer_tolerance": 2.5,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:2017"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «2017» في السلسلة «ورقلة»؟"
+  },
+  {
+   "answer": "2021",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:2016",
+    "mark:0:2017",
+    "mark:0:2018",
+    "mark:0:2019",
+    "mark:0:2020",
+    "mark:0:2021",
+    "mark:0:2022",
+    "mark:0:2023"
+   ],
+   "language": "ar",
+   "operation": "argmin",
+   "question": "ما هي الفئة ذات القيمة الأدنى في «ورقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000079",
+ "style": {
+  "font_size": 13,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "line"
+}

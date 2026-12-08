@@ -1,0 +1,192 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "ورقلة",
+    "وهران"
+   ],
+   "rows": [
+    [
+     "فيفري",
+     440.0,
+     1866.0
+    ],
+    [
+     "مارس",
+     1704.0,
+     746.0
+    ],
+    [
+     "أفريل",
+     468.0,
+     1100.0
+    ],
+    [
+     "ماي",
+     720.0,
+     201.0
+    ],
+    [
+     "جوان",
+     1192.0,
+     883.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "ورقلة",
+    "name_ar": "ورقلة",
+    "name_fr": "Ouargla",
+    "value_labels": [
+     "440",
+     "1,704",
+     "468",
+     "720",
+     "1,192"
+    ],
+    "values": [
+     440.0,
+     1704.0,
+     468.0,
+     720.0,
+     1192.0
+    ]
+   },
+   {
+    "name": "وهران",
+    "name_ar": "وهران",
+    "name_fr": "Oran",
+    "value_labels": [
+     "1,866",
+     "746",
+     "1,100",
+     "201",
+     "883"
+    ],
+    "values": [
+     1866.0,
+     746.0,
+     1100.0,
+     201.0,
+     883.0
+    ]
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m02",
+     "label": "فيفري",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1,000",
+    "1,500",
+    "2,000"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "الاستهلاك (ميغاواط ساعي)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606084,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 440.0,
+   "answer_tolerance": 40.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m02"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «فيفري» في السلسلة «ورقلة»؟"
+  },
+  {
+   "answer": 4524.0,
+   "answer_tolerance": 200.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06"
+   ],
+   "exact_from_image": false,
+   "language": "ar",
+   "operation": "sum",
+   "question": "ما مجموع كل القيم في «ورقلة»؟"
+  }
+ ],
+ "sample_id": "DZI2S_000006",
+ "style": {
+  "font_size": 12,
+  "gridlines": false,
+  "height": 560,
+  "legend": true,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": false,
+  "width": 840
+ },
+ "subtype": "line"
+}

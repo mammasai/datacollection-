@@ -1,0 +1,152 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "الشهر",
+    "الاستهلاك (ميغاواط ساعي)"
+   ],
+   "rows": [
+    [
+     "أفريل",
+     1630.0
+    ],
+    [
+     "ماي",
+     199.0
+    ],
+    [
+     "جوان",
+     1246.0
+    ],
+    [
+     "جويلية",
+     871.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "الاستهلاك (ميغاواط ساعي)",
+    "name_ar": "الاستهلاك (ميغاواط ساعي)",
+    "name_fr": "Consommation (MWh)",
+    "value_labels": [
+     "١٬٦٣٠",
+     "١٩٩",
+     "١٬٢٤٦",
+     "٨٧١"
+    ],
+    "values": [
+     1630.0,
+     199.0,
+     1246.0,
+     871.0
+    ]
+   }
+  ],
+  "title": "استهلاك الكهرباء الشهري",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m04",
+     "label": "أفريل",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    }
+   ],
+   "title": "الشهر"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "٠",
+    "٥٠٠",
+    "١٬٠٠٠",
+    "١٬٥٠٠",
+    "٢٬٠٠٠"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "الاستهلاك (ميغاواط ساعي)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "eastern",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606378,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 1630.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m04"
+   ],
+   "exact_from_image": true,
+   "language": "ar",
+   "operation": "retrieve",
+   "question": "ما هي قيمة «أفريل»؟"
+  },
+  {
+   "answer": "ماي",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07"
+   ],
+   "language": "ar",
+   "operation": "argmin",
+   "question": "ما هي الفئة ذات القيمة الأدنى؟"
+  }
+ ],
+ "sample_id": "DZI2S_000300",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 520,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 920
+ },
+ "subtype": "bar_horizontal"
+}

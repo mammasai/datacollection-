@@ -1,0 +1,200 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "Mois",
+    "Consommation (MWh)"
+   ],
+   "rows": [
+    [
+     "mars",
+     1228.0
+    ],
+    [
+     "avril",
+     1519.0
+    ],
+    [
+     "mai",
+     757.0
+    ],
+    [
+     "juin",
+     855.0
+    ],
+    [
+     "juillet",
+     1720.0
+    ],
+    [
+     "août",
+     1399.0
+    ],
+    [
+     "septembre",
+     150.0
+    ],
+    [
+     "octobre",
+     1295.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "Consommation (MWh)",
+    "name_ar": "الاستهلاك (ميغاواط ساعي)",
+    "name_fr": "Consommation (MWh)",
+    "value_labels": [
+     "1 228",
+     "1 519",
+     "757",
+     "855",
+     "1 720",
+     "1 399",
+     "150",
+     "1 295"
+    ],
+    "values": [
+     1228.0,
+     1519.0,
+     757.0,
+     855.0,
+     1720.0,
+     1399.0,
+     150.0,
+     1295.0
+    ]
+   }
+  ],
+  "title": "Consommation mensuelle d'électricité",
+  "topic": "electricity",
+  "unit": "MWh",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m03",
+     "label": "mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    }
+   ],
+   "title": "Mois"
+  },
+  "y_axis": {
+   "max": 2000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "500",
+    "1 000",
+    "1 500",
+    "2 000"
+   ],
+   "ticks": [
+    0,
+    500,
+    1000,
+    1500,
+    2000
+   ],
+   "title": "Consommation (MWh)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606160,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 757.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m05"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « mai » ?"
+  },
+  {
+   "answer": 67.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m10",
+    "mark:0:m03"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "difference",
+   "question": "Quel est l'écart entre « octobre » et « mars » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000082",
+ "style": {
+  "font_size": 14,
+  "gridlines": true,
+  "height": 480,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "line"
+}

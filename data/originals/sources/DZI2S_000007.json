@@ -1,0 +1,439 @@
+{
+ "content": {
+  "cells": [
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 2,
+    "text": "Mois",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 3,
+    "is_header": true,
+    "row": 0,
+    "rowspan": 1,
+    "text": "Température",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Min (°C)",
+    "value": null
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Max (°C)",
+    "value": null
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": true,
+    "row": 1,
+    "rowspan": 1,
+    "text": "Moy. (°C)",
+    "value": null
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 2,
+    "rowspan": 1,
+    "text": "février",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "7,6",
+    "value": 7.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "23,2",
+    "value": 23.2
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 2,
+    "rowspan": 1,
+    "text": "15,4",
+    "value": 15.4
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 3,
+    "rowspan": 1,
+    "text": "mars",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "12,6",
+    "value": 12.6
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "28,4",
+    "value": 28.4
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 3,
+    "rowspan": 1,
+    "text": "20,5",
+    "value": 20.5
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 4,
+    "rowspan": 1,
+    "text": "avril",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "15,8",
+    "value": 15.8
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "27,5",
+    "value": 27.5
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 4,
+    "rowspan": 1,
+    "text": "21,6",
+    "value": 21.6
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 5,
+    "rowspan": 1,
+    "text": "mai",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "22,7",
+    "value": 22.7
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "33,8",
+    "value": 33.8
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 5,
+    "rowspan": 1,
+    "text": "28,2",
+    "value": 28.2
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 6,
+    "rowspan": 1,
+    "text": "juin",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "27,4",
+    "value": 27.4
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "42,6",
+    "value": 42.6
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 6,
+    "rowspan": 1,
+    "text": "35,0",
+    "value": 35.0
+   },
+   {
+    "col": 0,
+    "colspan": 1,
+    "is_header": true,
+    "row": 7,
+    "rowspan": 1,
+    "text": "juillet",
+    "value": null
+   },
+   {
+    "col": 1,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "26,0",
+    "value": 26.0
+   },
+   {
+    "col": 2,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "39,1",
+    "value": 39.1
+   },
+   {
+    "col": 3,
+    "colspan": 1,
+    "is_header": false,
+    "row": 7,
+    "rowspan": 1,
+    "text": "32,5",
+    "value": 32.5
+   }
+  ],
+  "column_groups": [
+   {
+    "label": "Température",
+    "span": 3
+   }
+  ],
+  "columns": [
+   {
+    "label": "Min (°C)",
+    "label_ar": "الدنيا (°م)",
+    "label_fr": "Min (°C)"
+   },
+   {
+    "label": "Max (°C)",
+    "label_ar": "القصوى (°م)",
+    "label_fr": "Max (°C)"
+   },
+   {
+    "label": "Moy. (°C)",
+    "label_ar": "المتوسط (°م)",
+    "label_fr": "Moy. (°C)"
+   }
+  ],
+  "decimals": 1,
+  "n_cols": 4,
+  "n_rows": 8,
+  "row_header_label": "Mois",
+  "rows": [
+   {
+    "label": "février",
+    "label_ar": "فيفري",
+    "label_fr": "février",
+    "value_labels": [
+     "7,6",
+     "23,2",
+     "15,4"
+    ],
+    "values": [
+     7.6,
+     23.2,
+     15.4
+    ]
+   },
+   {
+    "label": "mars",
+    "label_ar": "مارس",
+    "label_fr": "mars",
+    "value_labels": [
+     "12,6",
+     "28,4",
+     "20,5"
+    ],
+    "values": [
+     12.6,
+     28.4,
+     20.5
+    ]
+   },
+   {
+    "label": "avril",
+    "label_ar": "أفريل",
+    "label_fr": "avril",
+    "value_labels": [
+     "15,8",
+     "27,5",
+     "21,6"
+    ],
+    "values": [
+     15.8,
+     27.5,
+     21.6
+    ]
+   },
+   {
+    "label": "mai",
+    "label_ar": "ماي",
+    "label_fr": "mai",
+    "value_labels": [
+     "22,7",
+     "33,8",
+     "28,2"
+    ],
+    "values": [
+     22.7,
+     33.8,
+     28.2
+    ]
+   },
+   {
+    "label": "juin",
+    "label_ar": "جوان",
+    "label_fr": "juin",
+    "value_labels": [
+     "27,4",
+     "42,6",
+     "35,0"
+    ],
+    "values": [
+     27.4,
+     42.6,
+     35.0
+    ]
+   },
+   {
+    "label": "juillet",
+    "label_ar": "جويلية",
+    "label_fr": "juillet",
+    "value_labels": [
+     "26,0",
+     "39,1",
+     "32,5"
+    ],
+    "values": [
+     26.0,
+     39.1,
+     32.5
+    ]
+   }
+  ],
+  "table_type": "hierarchical_table",
+  "title": "Températures à Biskra",
+  "topic": "temp_by_month",
+  "total": null
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "table",
+ "generator": {
+  "sample_seed": 202606085,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 39.1,
+   "answer_type": "number",
+   "evidence_refs": [
+    "cell:5:1"
+   ],
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur à la ligne « juillet », colonne « Max (°C) » ?"
+  },
+  {
+   "answer": "juin",
+   "answer_type": "category",
+   "evidence_refs": [
+    "cell:0:2",
+    "cell:1:2",
+    "cell:2:2",
+    "cell:3:2",
+    "cell:4:2",
+    "cell:5:2"
+   ],
+   "language": "fr",
+   "operation": "argmax",
+   "question": "Quelle ligne a la plus grande valeur dans la colonne « Moy. (°C) » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000007",
+ "style": {
+  "borders": "all",
+  "font_size": 15,
+  "theme": "sand",
+  "total_row": false,
+  "width": 760,
+  "zebra": false
+ },
+ "subtype": "hierarchical_table"
+}

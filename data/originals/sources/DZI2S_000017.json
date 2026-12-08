@@ -1,0 +1,176 @@
+{
+ "content": {
+  "chart_type": "bar_grouped",
+  "data_table": {
+   "columns": [
+    "Produit",
+    "2025",
+    "2026"
+   ],
+   "rows": [
+    [
+     "Sucre (kg)",
+     734.0,
+     885.0
+    ],
+    [
+     "Tomates (kg)",
+     132.0,
+     211.0
+    ],
+    [
+     "Eau minérale (1,5 L)",
+     103.0,
+     140.0
+    ],
+    [
+     "Pain",
+     303.0,
+     806.0
+    ]
+   ]
+  },
+  "decimals": 0,
+  "series": [
+   {
+    "name": "2025",
+    "name_ar": "2025",
+    "name_fr": "2025",
+    "value_labels": [
+     "734",
+     "132",
+     "103",
+     "303"
+    ],
+    "values": [
+     734.0,
+     132.0,
+     103.0,
+     303.0
+    ]
+   },
+   {
+    "name": "2026",
+    "name_ar": "2026",
+    "name_fr": "2026",
+    "value_labels": [
+     "885",
+     "211",
+     "140",
+     "806"
+    ],
+    "values": [
+     885.0,
+     211.0,
+     140.0,
+     806.0
+    ]
+   }
+  ],
+  "title": "Prix moyens de quelques produits",
+  "topic": "prices",
+  "unit": "DZD",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "sucre_(kg)",
+     "label": "Sucre (kg)",
+     "label_ar": "سكر (كغ)",
+     "label_fr": "Sucre (kg)"
+    },
+    {
+     "key": "tomates_(kg)",
+     "label": "Tomates (kg)",
+     "label_ar": "طماطم (كغ)",
+     "label_fr": "Tomates (kg)"
+    },
+    {
+     "key": "eau_minérale_(1,5_l)",
+     "label": "Eau minérale (1,5 L)",
+     "label_ar": "ماء معدني (1.5ل)",
+     "label_fr": "Eau minérale (1,5 L)"
+    },
+    {
+     "key": "pain",
+     "label": "Pain",
+     "label_ar": "خبز",
+     "label_fr": "Pain"
+    }
+   ],
+   "title": "Produit"
+  },
+  "y_axis": {
+   "max": 1000,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "200",
+    "400",
+    "600",
+    "800",
+    "1 000"
+   ],
+   "ticks": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+   ],
+   "title": "Prix (DA)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "ltr",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606095,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "fr",
+ "number_locale": "fr",
+ "qa": [
+  {
+   "answer": 103.0,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:eau_minérale_(1,5_l)"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « Eau minérale (1,5 L) » pour la série « 2025 » ?"
+  },
+  {
+   "answer": "Eau minérale (1,5 L)",
+   "answer_type": "category",
+   "evidence_refs": [
+    "mark:0:sucre_(kg)",
+    "mark:0:tomates_(kg)",
+    "mark:0:eau_minérale_(1,5_l)",
+    "mark:0:pain"
+   ],
+   "language": "fr",
+   "operation": "argmin",
+   "question": "Quelle catégorie a la valeur la plus faible pour « 2025 » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000017",
+ "style": {
+  "font_size": 12,
+  "gridlines": true,
+  "height": 480,
+  "legend": true,
+  "legend_position": "top",
+  "rotate_x_labels": false,
+  "theme": "mono",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "bar_grouped"
+}

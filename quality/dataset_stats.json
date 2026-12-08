@@ -1,0 +1,182 @@
+{
+ "originals": 300,
+ "derived_degraded": 60,
+ "simulated_capture": 60,
+ "captured": 0,
+ "usable_originals": 300,
+ "by_family": {
+  "table": 70,
+  "chart": 120,
+  "form": 60,
+  "diagram": 50
+ },
+ "by_subtype": {
+  "hierarchical_table": 35,
+  "simple_table": 35,
+  "bar_grouped": 20,
+  "registration_form": 20,
+  "invoice": 20,
+  "line": 30,
+  "request_form": 20,
+  "pie": 20,
+  "bar_vertical": 30,
+  "org_tree": 25,
+  "bar_horizontal": 20,
+  "flowchart": 25
+ },
+ "by_language": {
+  "ar": 120,
+  "fr": 92,
+  "ar-fr": 88
+ },
+ "by_direction": {
+  "rtl": 208,
+  "ltr": 92
+ },
+ "by_digit_style": {
+  "western": 262,
+  "eastern": 38
+ },
+ "by_split": {
+  "train": 214,
+  "val": 33,
+  "test": 53
+ },
+ "by_theme": {
+  "mono": 61,
+  "pastel": 65,
+  "classic": 61,
+  "dark_header": 59,
+  "sand": 54
+ },
+ "subtype_x_language": {
+  "hierarchical_table": {
+   "ar": 14,
+   "fr": 11,
+   "ar-fr": 10
+  },
+  "simple_table": {
+   "ar": 14,
+   "fr": 11,
+   "ar-fr": 10
+  },
+  "bar_grouped": {
+   "ar": 8,
+   "fr": 6,
+   "ar-fr": 6
+  },
+  "registration_form": {
+   "ar": 8,
+   "fr": 6,
+   "ar-fr": 6
+  },
+  "invoice": {
+   "ar": 8,
+   "fr": 6,
+   "ar-fr": 6
+  },
+  "line": {
+   "ar": 12,
+   "fr": 9,
+   "ar-fr": 9
+  },
+  "request_form": {
+   "ar": 8,
+   "fr": 6,
+   "ar-fr": 6
+  },
+  "pie": {
+   "ar": 8,
+   "fr": 6,
+   "ar-fr": 6
+  },
+  "bar_vertical": {
+   "ar": 12,
+   "fr": 9,
+   "ar-fr": 9
+  },
+  "org_tree": {
+   "ar": 10,
+   "fr": 8,
+   "ar-fr": 7
+  },
+  "bar_horizontal": {
+   "ar": 8,
+   "fr": 6,
+   "ar-fr": 6
+  },
+  "flowchart": {
+   "ar": 10,
+   "fr": 8,
+   "ar-fr": 7
+  }
+ },
+ "ocr_lines": 7504,
+ "ocr_by_script": {
+  "arabic": 2420,
+  "digits_symbols": 2587,
+  "arabic_indic_digits": 296,
+  "latin": 2201
+ },
+ "ocr_by_role": {
+  "title": 388,
+  "cell_text": 2556,
+  "note": 90,
+  "tick_label": 530,
+  "axis_title": 260,
+  "category_label": 825,
+  "value_label": 451,
+  "legend_label": 196,
+  "watermark": 60,
+  "header_text": 138,
+  "section_title": 130,
+  "field_key": 520,
+  "field_value": 454,
+  "checkbox_label": 208,
+  "signature_label": 78,
+  "node_text": 556,
+  "edge_label": 64
+ },
+ "chars_total": 68477,
+ "marks": 1050,
+ "table_cells": 1907,
+ "invoice_item_cells": 424,
+ "form_fields": 400,
+ "checkboxes": 160,
+ "graph_nodes": 407,
+ "graph_edges": 382,
+ "questions": 599,
+ "questions_by_language": {
+  "ar": 329,
+  "fr": 270
+ },
+ "questions_by_operation": {
+  "retrieve": 210,
+  "argmax": 110,
+  "key_value": 60,
+  "checkbox_state": 40,
+  "sum": 35,
+  "argmin": 24,
+  "difference": 20,
+  "parent": 25,
+  "count": 25,
+  "next_step": 25,
+  "branch": 25
+ },
+ "values_printed_charts": 70,
+ "charts": 120,
+ "rotated_label_charts": 17,
+ "quality_flags": {
+  "text_overlap": 5,
+  "mark_partly_hidden": 6
+ },
+ "missing_annotation_rate": 0.0,
+ "image_width_range": [
+  760,
+  1480
+ ],
+ "image_height_range": [
+  256,
+  866
+ ]
+}

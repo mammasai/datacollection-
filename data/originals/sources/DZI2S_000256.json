@@ -1,0 +1,166 @@
+{
+ "content": {
+  "chart_type": "bar_horizontal",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "التساقط (ملم) / Pluie (mm)"
+   ],
+   "rows": [
+    [
+     "أوت / août",
+     4.4
+    ],
+    [
+     "سبتمبر / septembre",
+     44.8
+    ],
+    [
+     "أكتوبر / octobre",
+     2.1
+    ],
+    [
+     "نوفمبر / novembre",
+     42.3
+    ],
+    [
+     "ديسمبر / décembre",
+     4.3
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "التساقط (ملم) / Pluie (mm)",
+    "name_ar": "التساقط (ملم)",
+    "name_fr": "Pluie (mm)",
+    "value_labels": [
+     "4.4",
+     "44.8",
+     "2.1",
+     "42.3",
+     "4.3"
+    ],
+    "values": [
+     4.4,
+     44.8,
+     2.1,
+     42.3,
+     4.3
+    ]
+   }
+  ],
+  "title": "التساقط الشهري / Pluviométrie mensuelle",
+  "topic": "rainfall",
+  "unit": "mm",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    },
+    {
+     "key": "m09",
+     "label": "سبتمبر / septembre",
+     "label_ar": "سبتمبر",
+     "label_fr": "septembre"
+    },
+    {
+     "key": "m10",
+     "label": "أكتوبر / octobre",
+     "label_ar": "أكتوبر",
+     "label_fr": "octobre"
+    },
+    {
+     "key": "m11",
+     "label": "نوفمبر / novembre",
+     "label_ar": "نوفمبر",
+     "label_fr": "novembre"
+    },
+    {
+     "key": "m12",
+     "label": "ديسمبر / décembre",
+     "label_ar": "ديسمبر",
+     "label_fr": "décembre"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 50,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40",
+    "50"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+   ],
+   "title": "التساقط (ملم) / Pluie (mm)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606334,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 4.4,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m08"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « août » ?"
+  },
+  {
+   "answer": 40.2,
+   "answer_tolerance": 0.0,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m10",
+    "mark:0:m11"
+   ],
+   "exact_from_image": true,
+   "language": "fr",
+   "operation": "difference",
+   "question": "Quel est l'écart entre « octobre » et « novembre » ?"
+  }
+ ],
+ "sample_id": "DZI2S_000256",
+ "style": {
+  "font_size": 15,
+  "gridlines": false,
+  "height": 480,
+  "legend": false,
+  "legend_position": "bottom",
+  "rotate_x_labels": false,
+  "theme": "pastel",
+  "values_printed": true,
+  "width": 840
+ },
+ "subtype": "bar_horizontal"
+}

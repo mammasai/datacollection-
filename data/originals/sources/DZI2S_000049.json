@@ -1,0 +1,193 @@
+{
+ "content": {
+  "chart_type": "line",
+  "data_table": {
+   "columns": [
+    "الشهر / Mois",
+    "درجة الحرارة (°م) / Température (°C)"
+   ],
+   "rows": [
+    [
+     "فيفري / février",
+     20.0
+    ],
+    [
+     "مارس / mars",
+     22.4
+    ],
+    [
+     "أفريل / avril",
+     23.0
+    ],
+    [
+     "ماي / mai",
+     27.8
+    ],
+    [
+     "جوان / juin",
+     27.5
+    ],
+    [
+     "جويلية / juillet",
+     30.1
+    ],
+    [
+     "أوت / août",
+     31.4
+    ]
+   ]
+  },
+  "decimals": 1,
+  "series": [
+   {
+    "name": "درجة الحرارة (°م) / Température (°C)",
+    "name_ar": "درجة الحرارة (°م)",
+    "name_fr": "Température (°C)",
+    "value_labels": [
+     "20.0",
+     "22.4",
+     "23.0",
+     "27.8",
+     "27.5",
+     "30.1",
+     "31.4"
+    ],
+    "values": [
+     20.0,
+     22.4,
+     23.0,
+     27.8,
+     27.5,
+     30.1,
+     31.4
+    ]
+   }
+  ],
+  "title": "متوسط درجة الحرارة الشهري / Température moyenne mensuelle",
+  "topic": "temperature",
+  "unit": "°C",
+  "x_axis": {
+   "categories": [
+    {
+     "key": "m02",
+     "label": "فيفري / février",
+     "label_ar": "فيفري",
+     "label_fr": "février"
+    },
+    {
+     "key": "m03",
+     "label": "مارس / mars",
+     "label_ar": "مارس",
+     "label_fr": "mars"
+    },
+    {
+     "key": "m04",
+     "label": "أفريل / avril",
+     "label_ar": "أفريل",
+     "label_fr": "avril"
+    },
+    {
+     "key": "m05",
+     "label": "ماي / mai",
+     "label_ar": "ماي",
+     "label_fr": "mai"
+    },
+    {
+     "key": "m06",
+     "label": "جوان / juin",
+     "label_ar": "جوان",
+     "label_fr": "juin"
+    },
+    {
+     "key": "m07",
+     "label": "جويلية / juillet",
+     "label_ar": "جويلية",
+     "label_fr": "juillet"
+    },
+    {
+     "key": "m08",
+     "label": "أوت / août",
+     "label_ar": "أوت",
+     "label_fr": "août"
+    }
+   ],
+   "title": "الشهر / Mois"
+  },
+  "y_axis": {
+   "max": 40,
+   "min": 0,
+   "tick_labels": [
+    "0",
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "ticks": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "title": "درجة الحرارة (°م) / Température (°C)"
+  }
+ },
+ "content_is_fictional": true,
+ "created_on": "2026-12-02",
+ "digit_style": "western",
+ "direction": "rtl",
+ "family": "chart",
+ "generator": {
+  "sample_seed": 202606127,
+  "script": "scripts/generate_sources.py",
+  "seed": 2026
+ },
+ "language": "ar-fr",
+ "number_locale": "ar",
+ "qa": [
+  {
+   "answer": 27.8,
+   "answer_tolerance": 0.8,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m05"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "retrieve",
+   "question": "Quelle est la valeur de « mai » ?"
+  },
+  {
+   "answer": 182.2,
+   "answer_tolerance": 5.6,
+   "answer_type": "number",
+   "evidence_refs": [
+    "mark:0:m02",
+    "mark:0:m03",
+    "mark:0:m04",
+    "mark:0:m05",
+    "mark:0:m06",
+    "mark:0:m07",
+    "mark:0:m08"
+   ],
+   "exact_from_image": false,
+   "language": "fr",
+   "operation": "sum",
+   "question": "Quelle est la somme de toutes les valeurs ?"
+  }
+ ],
+ "sample_id": "DZI2S_000049",
+ "style": {
+  "font_size": 13,
+  "gridlines": false,
+  "height": 560,
+  "legend": false,
+  "legend_position": "side",
+  "rotate_x_labels": false,
+  "theme": "sand",
+  "values_printed": false,
+  "width": 760
+ },
+ "subtype": "line"
+}
