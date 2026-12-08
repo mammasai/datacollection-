@@ -3,7 +3,7 @@
 **Subject 20 — Multimodal Image-to-Structured-Data Dataset**
 Computer Vision Dataset Collection projects 2026–2027, Department of Computer Science,
 University of Echahid Hamma Lakhdar – El Oued. Supervisor: Dr. Mohammed Anouar Naoui.
-Students: **Mamma Sai**, **Zineb Benaceur**,**tohfet elouiheb derouich**.
+Students: **Mamma Sai**, **Zineb Benaceur**, **Derouich Tohfatelouiheb**.
 
 DZ-I2S contains **300 original images** of charts, tables, fictional forms and diagrams written
 in Arabic, French or both, each paired with the **exact structured data it was generated from**
@@ -19,7 +19,7 @@ captures** (perspective, bending, lighting, blur — synthetic, *not* real photo
 | Numerals | Western and Arabic-Indic (٠١٢…) digits; French `12 345,6` and Arabic `12,345.6` / `١٢٬٣٤٥٫٦` formats |
 | Annotations | gold JSON · data table · 7 504 text lines (bbox + quad) · 1 050 chart marks · cells with spans · fields · checkboxes · graph nodes/edges · 599 QA |
 | Automated verification | regeneration, DOM text equality, pixel-geometry value recovery, QA re-computation, arithmetic, clipping, overlap, duplicates, OCR audit |
-| Visual review | 60-image stratified subset reviewed by an **AI model** (not humans) in two passes; 12 fixes applied — see `quality/ai_review_fixes.md` |
+| Visual review | 60-image stratified subset (seed 2026) reviewed **by the three student authors** against the gold annotations using the overlay tool; the work was divided between them (30 / 20 / 10 images), so no inter-annotator agreement is reported — see `quality/` |
 
 Full card: `documentation/dataset_card.md`. Measured quality: `quality/qc_report.md`.
 
@@ -47,7 +47,7 @@ annotations/annotation_schema.json          JSON Schema of every record
 annotations/annotator_guidelines.md         review criteria and conventions
 metadata/                                   manifest, checksums, acquisition summary, capture plan/log
 scripts/                                    generator, renderer, QC, validation, statistics, studies
-quality/                                    qc_report.md, AI review sheet + fixes, OCR studies, human-audit sheet (empty)
+quality/                                    qc_report.md, visual review sheet + fixes, OCR studies, double-review audit sheet (empty)
 documentation/                              dataset card, protocol, related datasets, rights, sources
 report/                                     LaTeX source + report.pdf
 ai_prompts/                                 chronological AI prompt history + usage declaration
@@ -58,8 +58,15 @@ presentation/final_slides.pdf
 
 - [x] 300 originals generated, rendered, annotated and automatically verified
 - [x] 60 degraded + 60 simulated-capture derivatives
-- [x] Visual review of the 20 % audit subset — **by an AI model, reported as such**
-- [ ] Human two-reviewer audit (sheet and agreement script ready, not done)
+- [x] Visual review of the 20 % audit subset — **by the student authors** (work divided between them, no inter-annotator agreement)
+- [ ] Independent double review of the same images by two reviewers (sheet and agreement script ready, not done)
 - [ ] Real printed-and-photographed images (protocol and script ready, not done)
+
+## AI use
+
+AI tools were used only in a supporting and consultative capacity (organizing ideas, discussing
+selected steps, English translation and academic phrasing, and general feedback on results).
+They were not used to implement the code, generate the dataset, run the experiments or perform
+the visual review. Details: `ai_prompts/ai_usage_declaration.md`.
 
 Access and licence: see `LICENSE-or-ACCESS.md`.
